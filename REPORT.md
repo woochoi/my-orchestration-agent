@@ -25,7 +25,7 @@ python test_graph.py          # API 를 부르지 않는 테스트
 | [graph.py](graph.py) | 기획, 워커, 점검, 종합 노드 |
 | [tools.py](tools.py) | 웹 검색(Exa)과 영상 자막 읽기 |
 | [baseline.py](baseline.py) | 같은 조건의 단일 에이전트 |
-| [compare.py](compare.py) | 지표 계산과 비교 |
+| [compare.py](compare.py), [metrics.py](metrics.py) | 비교 실행과 지표 계산 |
 | [app.py](app.py) | 데모 화면 |
 | [office_view.py](office_view.py) | 픽셀 오피스를 데모 화면에 넣고, 저장된 실행을 다시 볼 기록으로 바꿈 |
 | [agent_visualizer.py](agent_visualizer.py), [office.html](office.html) | 실행 기록과 오피스 화면. 아래 스킬에서 복사했다 |
@@ -158,7 +158,7 @@ flowchart TD
 | `single_claim` | 100% / 100% | 100% / 90% | 5 / 4.5 | 85% / 100% | 42,762 / 35,016 | 49초 / 29초 | **단일** |
 | 전체 | 100% / 80% | 96% / 92% | 12 / 6.2 | 78% / 95% | 81,260 / 43,120 | 78초 / 46초 | |
 
-기관 자료는 정부, 통계·연구 기관, 국제기구, 대학, 논문이다. 분류한 도메인은 [data/official_sources.json](data/official_sources.json)에 있고 `compare.py`가 센다. 원본 결과 16개는 [output/compare/](output/compare/)에 있다.
+기관 자료는 정부, 통계·연구 기관, 국제기구, 대학, 논문이다. 분류한 도메인은 [data/official_sources.json](data/official_sources.json)에 있고 `metrics.py`가 센다. 원본 결과 16개는 [output/compare/](output/compare/)에 있다.
 
 ### 직접 읽고 내린 판단
 
@@ -209,7 +209,7 @@ flowchart TD
 
 ![다시 맡긴 워커가 있는 시간 막대](output/screenshots/6_redo.jpg)
 
-**7) 단일 에이전트와 비교.** 질문별 판단, 지표별 평균과 회차별 값을 보여 준다. 아래쪽에서 질문을 고르면 회차별 수치와 두 방식의 답변을 나란히 볼 수 있다.
+**7) 단일 에이전트와 비교.** 질문별 판단, 지표별 평균과 회차별 값을 보여 준다. 아래쪽에서 질문을 고르면 회차별 수치와 두 방식의 답변을 나란히 볼 수 있다. 새로 실행한 질문도 버튼을 누르면 단일 에이전트에게 시켜 견줄 수 있으며, 그 결과는 이 보고서의 수치에 넣지 않았다.
 
 ![비교 화면](output/screenshots/7_compare.jpg)
 

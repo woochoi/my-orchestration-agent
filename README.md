@@ -44,6 +44,8 @@ streamlit run app.py
 
 브라우저에서 http://localhost:8501 이 열린다. 왼쪽에서 질문을 고르거나 직접 써서 **팀 실행**을 누른다. 한 번에 1분쯤 걸리고 API 비용이 든다.
 
+실행이 끝난 뒤 **같은 질문을 단일 에이전트에게도 시키기**를 누르면 두 방식의 지표와 답변을 나란히 볼 수 있다. 이때도 API 비용이 든다.
+
 **키가 없어도 둘러볼 수 있다.** 왼쪽 아래 "저장된 실행 보기"에서 기록을 불러오면 API를 부르지 않고 결과를 볼 수 있다.
 
 ## 화면
@@ -100,6 +102,7 @@ streamlit run app.py
 | [graph.py](graph.py) | 기획, 워커, 점검, 종합 노드 |
 | [tools.py](tools.py) | 웹 검색과 영상 자막 읽기 |
 | [baseline.py](baseline.py), [compare.py](compare.py) | 단일 에이전트와 비교 |
+| [metrics.py](metrics.py) | 비교 지표 계산 |
 | [app.py](app.py) | 데모 화면 |
 | [office_view.py](office_view.py), [agent_visualizer.py](agent_visualizer.py), [office.html](office.html) | 픽셀 오피스 |
 | [data/](data/) | 입력, 코디네이터용 브리프, 비교 판단 |

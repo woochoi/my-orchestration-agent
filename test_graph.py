@@ -97,6 +97,8 @@ def test_final():
     ok = {"answer": "13퍼센트 줄었다 [1].", "strategies": []}
     assert not g.check_final(ok, [card(support=[A])])
     assert len(g.check_final({"answer": "31퍼센트 [2].", "strategies": []}, [card(support=[A])])) == 2
+    mine = {"answer": "55세 이상의 효과는 확인되지 않았다 [1].", "strategies": []}
+    assert g.check_final(mine, [card(support=[A])]) and not g.check_final(mine, [card(support=[A])], "나는 55살이다")   # 질문에 쓴 수치
 
 
 def test_settle():

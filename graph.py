@@ -573,25 +573,25 @@ def mismatches(answer: str, cards: list) -> list[str]:
     return bad
 
 
-def check_final(f: dict, cards: list) -> list[str]:
-    """종합이 없는 주장 번호나 수치를 만들지 않았는지 확인한다."""
+def check_final(f: dict, cards: list, question: str = "") -> list[str]:
+    """종합이 없는 주장 번호나 수치를 만들지 않았는지 확인한다. 사용자가 질문에 쓴 수치는 괜찮다."""
     ids, warn = {c["idx"] + 1 for c in cards}, []
     refs = {int(n) for n in re.findall(r"\[(\d+)\]", f["answer"])} | {r for s in f["strategies"] for r in s["refs"]}
     if refs - ids:
         warn.append(f"없는 주장 번호: {sorted(refs - ids)}")
     text = " ".join([f["answer"]] + [s["action"] + " " + s["reason"] for s in f["strategies"]])
-    if extra := numbers(text) - backed_numbers(cards):
+    if extra := numbers(text) - backed_numbers(cards) - numbers(question):
         warn.append(f"근거에 없는 수치: {sorted(extra)}")
     return warn + mismatches(f["answer"], cards)
 
 
-def finish(f: dict, cards: list) -> dict:
+def finish(f: dict, cards: list, question: str = "") -> dict:
     """확실한 판정이 하나도 없는 전략을 불확실로 표시하고, 답변을 점검한다."""
     verdicts = {c["idx"] + 1: c["verdict"] for c in cards}
     strategies = [{**s, "uncertain": all(verdicts.get(r, "판단 보류") == "판단 보류" for r in s["refs"])}
                   for s in f["strategies"]]
     f = {"answer": f["answer"], "strategies": strategies}
-    return {**f, "cards": cards, "warnings": check_final(f, cards)}
+    return {**f, "cards": cards, "warnings": check_final(f, cards, question)}
 
 
 FIX_PROMPT = """답변에서 지적받은 문장만 판정에 맞게 고치고, 나머지 문장과 주장 번호는 그대로 둔다.
@@ -602,13 +602,13 @@ FIX_PROMPT = """답변에서 지적받은 문장만 판정에 맞게 고치고, 
 
 def settle(question: str, f: dict, cards: list) -> dict:
     """답변을 점검하고, 판정과 다른 문장이 있으면 한 번만 고쳐 쓰게 한다. 단일 에이전트도 같은 함수를 쓴다."""
-    result = finish(f, cards)
+    result = finish(f, cards, question)
     if not (bad := mismatches(f["answer"], cards)):
         return result
     new = ask(Answer, [
         {"role": "system", "content": FIX_PROMPT},
         {"role": "user", "content": f"[사용자 입력] {question}\n\n{summary(cards)}\n\n[답변] {f['answer']}\n\n[지적]\n" + "\n".join(bad)}])
-    fixed = finish({**f, "answer": new.answer}, cards)
+    fixed = finish({**f, "answer": new.answer}, cards, question)
     # 고친 답변에 다른 문제가 생기면 처음 답변을 경고와 함께 쓴다
     return {**fixed, "revised": bad, "first_answer": f["answer"]} if len(fixed["warnings"]) < len(result["warnings"]) else result
 

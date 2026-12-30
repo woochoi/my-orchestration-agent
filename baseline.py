@@ -78,4 +78,4 @@ def run_single(question: str, search: int, video: int, model: str = g.LEAD_MODEL
     return {"question": question, "result": result,
             "stats": {"tokens": sum(u["total_tokens"] for u in cb.usage_metadata.values()),
                       "seconds": round(time.time() - t0, 1), "calls": calls,
-                      "budget": {"search_web": search, "read_video": video}, "models": {"single": model}}}
+                      "budget": {"search_web": search, "read_video": video}, "models": {"single": model, "used": sorted(cb.usage_metadata)}}}

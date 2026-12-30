@@ -10,11 +10,14 @@ import streamlit as st
 
 import graph as g
 import office_view
+from baseline import run_single
+from metrics import measure
 
 COLOR = {"사실": "green", "과장": "orange", "사실 아님": "red", "판단 보류": "gray"}
 ROLE = {"코디네이터": "#64748b", "워커": "#2563eb", "추가한 워커": "#0d9488", "다시 맡은 워커": "#ea580c"}
 STEP = {"plan": "① 기획", "review": "③ 점검", "synthesize": "④ 종합"}
 DEMO = g.ROOT / "output" / "demo"
+TABS = ["팀 실행", "단일 에이전트와 비교"]
 OFFICE = os.environ.get("AGENT_VISUALIZER", "1") != "0"   # 0 이면 픽셀 오피스를 끈다
 INPUTS = json.loads((g.ROOT / "data" / "inputs.json").read_text(encoding="utf-8"))["inputs"]
 
@@ -148,7 +151,7 @@ def show_result(out: dict):
         st.info(f"실행 중 OpenAI 한도에 걸려 Claude로 이어서 처리했습니다. ({', '.join(claude)})")
     cols = st.columns(4)
     for col, (k, v) in zip(cols, {"워커": f"{len(out['cards'])}명", "검색": f"{s['calls']['search_web']}번",
-                                  "토큰": f"{s['tokens'] / 10000:.1f}만", "걸린 시간": f"{s['seconds']:.0f}초"}.items()):
+                                  "토큰": f"{s['tokens'] / 10000:.1f}만", "걸린 시간": num(s['seconds'], "시간(초)", "초")}.items()):
         col.metric(k, v)
     st.subheader("주장 검증표")
     for c in r["cards"]:
@@ -195,7 +198,9 @@ def run_live(question: str) -> dict:
         if office:
             office.close()
     DEMO.mkdir(parents=True, exist_ok=True)
-    (DEMO / f"{time.strftime('%m%d_%H%M%S')}.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+    path = DEMO / f"{time.strftime('%m%d_%H%M%S')}.json"
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+    st.session_state.path = path
     return out
 
 
@@ -277,7 +282,7 @@ def score_chart(data: list, order: list, key: str):
 def show_side(out: dict, label: str):
     r = out["result"]
     st.markdown(f"#### {label}")
-    st.caption(f"{out['stats']['tokens']:,} 토큰 · {out['stats']['seconds']:.0f}초 · 검색 {out['stats']['calls']['search_web']}번")
+    st.caption(f"{out['stats']['tokens']:,} 토큰 · {num(out['stats']['seconds'], '시간(초)')}초 · 검색 {out['stats']['calls']['search_web']}번")
     st.markdown("**판정한 주장**")
     for c in r["cards"]:
         st.markdown(f"{c['idx'] + 1}. {esc(c['claim'])} :{COLOR[c['verdict']]}-badge[{c['verdict']}]  \n"
@@ -288,6 +293,51 @@ def show_side(out: dict, label: str):
         st.markdown("**전략**")
         for s in r["strategies"]:
             st.markdown(f"- {esc(s['who'])}{' (' + esc(s['when']) + ')' if s['when'] else ''}: {esc(s['action'])}")
+
+
+def solo_path(path):
+    """팀 실행 파일과 짝이 되는 단일 에이전트 결과의 자리"""
+    return DEMO / "single" / path.name if path.parent == DEMO else path.with_name(path.name.replace("_team", "_single"))
+
+
+def run_solo(out: dict, path):
+    """불러온 팀 실행과 같은 질문을 단일 에이전트에게 시킨다. 호출 예산은 compare.py 와 같은 방식으로 정한다."""
+    st.subheader(esc(out["question"]))
+    calls = out["stats"]["calls"]
+    with st.status("단일 에이전트가 혼자 나누고 조사하고 답하는 중 (1분쯤 걸립니다)"):
+        solo = run_single(out["question"], max(calls["search_web"], 1), max(calls["read_video"], g.VIDEO_BUDGET))
+    solo_path(path).parent.mkdir(parents=True, exist_ok=True)
+    solo_path(path).write_text(json.dumps(solo, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def solo_button(key: str):
+    st.button("같은 질문을 단일 에이전트에게도 시키기", key=key, on_click=lambda: st.session_state.update(solo=True),
+              help="API 비용이 듭니다. 끝나면 '단일 에이전트와 비교' 탭에 결과가 나옵니다.")
+
+
+def model_names(out: dict) -> str:
+    m = out["stats"]["models"]
+    return ", ".join(m.get("used") or dict.fromkeys(v for v in m.values() if isinstance(v, str)))
+
+
+def show_pair(out: dict, path):
+    """지금 보고 있는 질문 하나를 팀과 단일로 비교한다."""
+    st.subheader("이번 질문 비교")
+    st.markdown(f"**{esc(out['question'])}**")
+    if not solo_path(path).exists():
+        st.info("이 질문은 아직 팀만 실행했습니다. 단일 에이전트에게도 시키면 두 결과를 비교할 수 있습니다.")
+        solo_button("solo_compare")
+        return
+    solo = json.loads(solo_path(path).read_text(encoding="utf-8"))
+    team, single = measure(out), measure(solo)
+    units = {k: (unit, hint) for k, unit, hint in SCORES}
+    st.table([{"지표": k, "팀": f"**{num(team[k], k, units.get(k, ('',))[0])}**", "단일": f"**{num(single[k], k, units.get(k, ('',))[0])}**",
+               "팀이 단일보다": gap(team[k], single[k], k), "읽는 법": units.get(k, ("", ""))[1]} for k in team])
+    st.caption(f"모델: 팀 {model_names(out)} / 단일 {model_names(solo)}. 한 번씩 실행한 결과라 작은 차이는 우연일 수 있습니다. "
+               "기관 자료는 data/official_sources.json 에 있는 도메인만 세므로, 새 질문에서는 실제보다 낮게 나올 수 있습니다.")
+    for col, label, o in zip(st.columns(2, gap="large"), ("팀", "단일 에이전트"), (out, solo)):
+        with col.container(border=True):
+            show_side(o, label)
 
 
 def show_compare():
@@ -311,7 +361,8 @@ def show_compare():
             return 100 * a / b if b else None
         return mean(v for i in which for v in values(i, side, key))
 
-    st.subheader("한눈에 보기")
+    st.subheader("미리 돌려 둔 실험")
+    st.caption(f"정해 둔 질문 {len(ids)}개를 팀과 단일에 두 번씩 시킨 기록입니다. 새로 실행한 질문과 상관없이 바뀌지 않습니다.")
     st.markdown("넓은 질문에서는 **팀**이 근거를 더 넓게 모으고 찬반을 모두 챙겼습니다. "
                 "좁은 질문에서는 **단일 에이전트**가 더 적은 비용으로 비슷한 답을 냈습니다.")
     st.table([{"질문": question.get(i, i), "더 나은 쪽": f"**{read[i]['better']}**", "이유": read[i]["why"]} for i in ids if i in read])
@@ -374,7 +425,7 @@ st.set_page_config(page_title="AI 초격차 시대의 권력·계급 재편과 �
 st.html("<style>h1 {font-size: 2.1rem !important; word-break: keep-all}</style>")   # 긴 제목이 단어 중간에서 끊기지 않게 한다
 st.title("AI 초격차 시대의 권력·계급 재편과 한국 및 개인의 생존 전략")
 st.caption("AI에 대한 경고와 전망을 주장으로 나누고, 워커들이 동시에 찬반 근거를 찾아 판정합니다.")
-busy = bool(st.session_state.get("running"))
+busy = bool(st.session_state.get("running") or st.session_state.get("solo"))
 
 with st.sidebar:
     st.header("새로 실행")
@@ -387,12 +438,17 @@ with st.sidebar:
     runs = saved()
     name = st.selectbox("실행 기록", list(runs), index=None, placeholder="고르세요", disabled=busy, key="record")
     if st.button("불러오기", width="stretch", disabled=busy or not name):
-        st.session_state.out = json.loads(runs[name].read_text(encoding="utf-8"))
+        st.session_state.update(out=json.loads(runs[name].read_text(encoding="utf-8")), path=runs[name], tab=TABS[0])
         st.toast("'팀 실행' 탭에 불러왔습니다")
 
 if busy:
+    solo = st.session_state.pop("solo", False)
     try:
-        st.session_state.out = run_live(st.session_state.running)
+        if solo:
+            run_solo(st.session_state.out, st.session_state.path)
+        else:
+            st.session_state.out = run_live(st.session_state.running)
+        st.session_state.tab = TABS[1 if solo else 0]
         st.session_state.pop("error", None)
     except Exception as e:
         st.session_state.error = f"{type(e).__name__}: {str(e)[:300]}"
@@ -402,10 +458,12 @@ if busy:
 if st.session_state.get("error"):
     st.error("실행하지 못했습니다. " + esc(st.session_state.pop("error")))
 
-tab_run, tab_compare = st.tabs(["팀 실행", "단일 에이전트와 비교"])
+tab_run, tab_compare = st.tabs(TABS, default=st.session_state.get("tab", TABS[0]))
 with tab_run:
     if out := st.session_state.get("out"):
         st.subheader(esc(out["question"]))
+        if (path := st.session_state.get("path")) and not solo_path(path).exists():
+            solo_button("solo_run")
         if OFFICE and st.toggle("🏢 픽셀 오피스로 다시 보기", key="replay", help="저장된 기록을 재생합니다. API를 다시 부르지 않습니다."):
             st.iframe(office_view.replay_html(out), height=office_view.HEIGHT)
         result, process = st.columns([1, 1], gap="large")
@@ -418,4 +476,7 @@ with tab_run:
     else:
         st.info("왼쪽에서 질문을 골라 '팀 실행'을 누르거나, 저장된 실행을 불러오세요.")
 with tab_compare:
+    if (out := st.session_state.get("out")) and (path := st.session_state.get("path")):
+        show_pair(out, path)
+        st.divider()
     show_compare()
