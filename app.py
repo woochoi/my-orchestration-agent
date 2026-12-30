@@ -303,16 +303,13 @@ def show_compare():
     runs = {i: [r for r in d["rows"] if r["input"] == i] for i in ids}
 
     def values(i: str, side: str, key: str) -> list:
-        if key == OFFICIAL:   # 회차별로 나누지 않고 센 값이다
-            a, b = read.get(i, {}).get("official", {}).get(side, (0, 0))
-            return [100 * a / b] if b else []
         return [r[side][key] for r in runs[i] if r[side][key] is not None]
 
-    def total(side: str, key: str) -> float | None:
-        if key == OFFICIAL:
-            pairs = [read[i]["official"][side] for i in ids if i in read]
-            return 100 * sum(a for a, _ in pairs) / sum(b for _, b in pairs) if pairs else None
-        return mean(v for i in ids for v in values(i, side, key))
+    def average(side: str, key: str, which: list) -> float | None:
+        if key == OFFICIAL:   # 회차마다 근거 수가 달라서, 모두 합쳐 비율을 낸다
+            a, b = (sum(v for i in which for v in values(i, side, k)) for k in ("기관 자료 수", "영상을 뺀 근거 수"))
+            return 100 * a / b if b else None
+        return mean(v for i in which for v in values(i, side, key))
 
     st.subheader("한눈에 보기")
     st.markdown("넓은 질문에서는 **팀**이 근거를 더 넓게 모으고 찬반을 모두 챙겼습니다. "
@@ -326,7 +323,7 @@ def show_compare():
     for start_at in (0, 3):
         for col, (key, unit, hint) in zip(st.columns(3, gap="large"), SCORES[start_at:start_at + 3]):
             with col.container(border=True):
-                a, b = total("team", key), total("single", key)
+                a, b = average("team", key, ids), average("single", key, ids)
                 st.markdown(f"**{key.partition('(')[0]}**")
                 st.caption(hint)
                 st.markdown(f"전체 &nbsp; 팀 **{num(a, key, unit)}** · 단일 **{num(b, key, unit)}** ({gap(a, b, key)})")
@@ -334,22 +331,22 @@ def show_compare():
                 for i in ids:
                     for side, label in SIDES.items():
                         if v := values(i, side, key):
-                            data.append({"질문": name[i], "방식": label, "평균": mean(v), "값": v, "끝": max(v),
-                                         "평균 표시": num(mean(v), key, unit), "회차별": " / ".join(num(x, key, unit) for x in v)})
+                            data.append({"질문": name[i], "방식": label, "평균": (m := average(side, key, [i])), "값": v, "끝": max(v),
+                                         "평균 표시": num(m, key, unit), "회차별": " / ".join(num(x, key, unit) for x in v)})
                 if data:
                     score_chart(data, [name[i] for i in ids], key)
-    st.caption("괄호 안은 단일과 견준 팀의 값입니다. 기관 자료는 회차를 나누지 않고 도메인으로 대략 센 값이라 점이 하나입니다.")
+    st.caption("괄호 안은 단일과 견준 팀의 값입니다. 기관 자료는 data/official_sources.json 의 목록으로 셌고, 평균은 두 회차의 근거를 합쳐 냈습니다.")
 
     st.subheader("질문별로 자세히 보기")
     pick = st.segmented_control("질문", ids, default=ids[0], required=True, format_func=name.get, key="compare_input")
     st.markdown(f"**{esc(question.get(pick, pick))}**")
     rows = []
-    for key in [*runs[pick][0]["team"], OFFICIAL]:
+    for key in runs[pick][0]["team"]:
         row, avg = {"지표": key}, {}
         for side, label in SIDES.items():
             for r in runs[pick]:
-                row[f"{label} {r['run']}회"] = "–" if key == OFFICIAL else num(r[side][key], key)
-            avg[side] = mean(values(pick, side, key))
+                row[f"{label} {r['run']}회"] = num(r[side][key], key)
+            avg[side] = average(side, key, [pick])
             row[f"{label} 평균"] = f"**{num(avg[side], key)}**"
         rows.append(row | {"팀이 단일보다": gap(avg["team"], avg["single"], key)})
     st.table(rows)
@@ -365,7 +362,7 @@ def show_compare():
     with st.expander("비교 조건과 해석할 때 주의할 점"):
         st.markdown(f"- 팀과 단일 에이전트 모두 `{d['model']}`을 쓰고, 도구와 규칙, 점검 코드도 같습니다.\n"
                     "- 단일 에이전트의 검색 예산은 같은 회차의 팀이 실제로 쓴 횟수입니다.\n"
-                    f"- 단일은 검색을 평균 {num(total('single', '검색'), '')}번, 팀은 {num(total('team', '검색'), '')}번 썼습니다. 출처 수 차이의 일부는 여기서 나옵니다.\n"
+                    f"- 단일은 검색을 평균 {num(average('single', '검색', ids), '')}번, 팀은 {num(average('team', '검색', ids), '')}번 썼습니다. 출처 수 차이의 일부는 여기서 나옵니다.\n"
                     f"- 질문마다 {len(runs[ids[0]])}번뿐이라 작은 차이는 우연일 수 있습니다.")
 
 

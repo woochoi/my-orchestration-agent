@@ -1,0 +1,15 @@
+{
+  "note": "기관 자료로 세는 출처다. compare.py 가 도메인 끝부분을 견준다. output/compare 의 16회 실행에 나온 도메인으로 만들었으므로, 비교를 새로 돌리면 compare.py 가 출력하는 '기관 자료로 세지 않은 도메인'을 보고 빠진 곳을 더한다. 영상은 세지 않는다.",
+  "domains": {
+    "정부": ["go.kr", "gov", "gov.uk", "gov.kr", "korea.kr"],
+    "한국의 공공·연구 기관": ["re.kr", "bok.or.kr", "keis.or.kr", "nia.or.kr", "spri.kr"],
+    "국제기구": ["oecd.org", "imf.org", "ilo.org", "weforum.org", "amro-asia.org"],
+    "대학": ["edu", "ac.kr", "ac.uk", "hai-production.s3.amazonaws.com"],
+    "해외 연구 기관·중앙은행": ["nber.org", "newyorkfed.org"],
+    "논문": ["doi.org", "hdl.handle.net", "arxiv.org", "acm.org", "academic.oup.com", "science.org", "pnas.org", "informs.org", "tandfonline.com", "kcse.sigsoft.or.kr", "ekjm.org"]
+  },
+  "reposts": {
+    "https://t1.kakaocdn.net/brunch/service/user/4eWH/file/njyAh5WMBfdbv-6rFjKO2XULc7g.pdf": "한국은행 보고서를 다시 올린 것",
+    "https://repokr.github.io/doc/GenAI2024.pdf": "공정거래위원회 보고서를 다시 올린 것"
+  }
+}
