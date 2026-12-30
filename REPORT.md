@@ -169,7 +169,7 @@ flowchart TD
 
 **나누는 것이 도움이 된 때는** 서로 다른 분야를 넓게 확인하거나 반대 근거까지 챙겨야 하는 질문이었다. 질문이 좁으면 나눈 만큼 비용만 늘었다.
 
-이 판단은 Claude가 결과물 16개를 읽고 쓴 초안을 바탕으로 한다. 더 자세한 메모는 [docs/compare_notes.md](docs/compare_notes.md)에 있다.
+이 판단은 Claude가 결과물 16개를 읽고 초안을 썼고, 내가 결과물을 직접 읽고 확인했다. 더 자세한 메모는 [docs/compare_notes.md](docs/compare_notes.md)에 있다.
 
 ### 해석할 때 주의할 점
 

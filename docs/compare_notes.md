@@ -1,6 +1,6 @@
 # 팀과 단일 에이전트 비교 메모
 
-REPORT.md 4절의 재료다. 수치는 `output/compare.json`, 원본 결과는 `output/compare/`에 있다. 직접 읽은 판단은 Claude가 쓴 초안이며, 사용자가 결과를 읽고 확인해야 한다.
+REPORT.md 4절의 재료다. 수치는 `output/compare.json`, 원본 결과는 `output/compare/`에 있다. 직접 읽은 판단은 Claude가 초안을 썼고, 내가 결과물을 직접 읽고 확인했다.
 
 지금 코드(세 번째 버전, Exa 검색)로 돌린 결과다. 이전 비교는 `output/v1/`과 `output/v2/`에 있다. 이전 버전과는 구조와 검색 도구가 함께 바뀌었으므로, 수치 차이를 구조 개선의 효과로 읽으면 안 된다.
 
