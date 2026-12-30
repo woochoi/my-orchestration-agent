@@ -9,7 +9,7 @@ LangGraph로 만든 오케스트레이터-워커 구조다. 모두의연구소 �
 ## 하는 일
 
 ```mermaid
-flowchart LR
+flowchart TD
     Q([질문]) --> P["① 기획<br/>주장으로 나눔"]
     P -->|"Send"| W["② 워커 1~6명<br/>동시에 찬반 근거 조사"]
     W --> R["③ 점검<br/>코드 + 코디네이터"]
