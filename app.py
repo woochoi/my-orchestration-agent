@@ -132,7 +132,8 @@ def show_review(out: dict):
         why = c["order"].partition("[고칠 점] ")[2].partition("\n")[0]
         old = next(o for o in out["cards"] if o["idx"] == c["idx"] and o["round"] < c["round"])
         st.markdown(f"- 워커 {c['idx'] + 1}: {esc(why)} → 판정 {old['verdict']}에서 {c['verdict']}, "
-                    + ("다시 점검에 걸림" if c["problems"] or c["error"] else "점검 통과"))
+                    + ("다시 점검에 걸림" if c["problems"] or c["error"] else "점검 통과")
+                    + ("" if c in g.latest(out["cards"]) else ". 더 나빠져 처음 결과를 씀"))
 
 
 def show_result(out: dict):

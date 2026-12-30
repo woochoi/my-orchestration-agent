@@ -283,10 +283,12 @@ def check_card(card: dict) -> dict:
 
 
 def latest(cards: list) -> list:
-    """과제마다 마지막 결과를 고른다. 다시 맡긴 워커가 실패했으면 처음 결과를 쓴다."""
+    """과제마다 쓸 결과를 고른다. 다시 맡긴 결과가 처음보다 나쁘면 처음 결과를 쓴다."""
+    def flaws(c):   # 작을수록 좋다: 워커 실패, 점검에 걸린 수, 남은 근거가 적은 순서로 본다
+        return bool(c["error"]), len(c["problems"]), -len(c["support"] + c["against"])
     best = {}
     for c in sorted(cards, key=lambda c: c["round"]):
-        if c["idx"] not in best or not c["error"]:
+        if c["idx"] not in best or flaws(c) <= flaws(best[c["idx"]]):
             best[c["idx"]] = c
     return [best[i] for i in sorted(best)]
 

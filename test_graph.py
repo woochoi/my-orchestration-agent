@@ -86,6 +86,12 @@ def test_problems():
 def test_final():
     redo_fail = [card(support=[A], against=[B]), card(round=2, error="Timeout", problems=["실패"])]
     assert g.latest(redo_fail)[0]["round"] == 1                          # 다시 맡긴 워커가 실패하면 처음 결과를 쓴다
+    first, pick = card(support=[A], problems=["출처 부족"]), lambda *cs: g.latest(list(cs))[0]["round"]
+    assert pick(first, card(round=2, problems=["출처 부족", "근거 없음"])) == 1      # 다시 한 결과가 더 많이 걸리면 처음 결과를 쓴다
+    assert pick(first, card(round=2, problems=["출처 부족"])) == 1                   # 똑같이 걸리고 근거만 줄어도 처음 결과를 쓴다
+    assert pick(first, card(round=2, support=[A], against=[B])) == 2                 # 나아졌으면 다시 한 결과를 쓴다
+    assert pick(first, card(round=2, verdict="판단 보류")) == 2                      # 근거가 부족하다고 스스로 밝힌 결과는 통과다
+    assert pick(first, card(round=2, support=[B], problems=["출처 부족"])) == 2      # 우열이 없으면 다시 한 결과를 쓴다
     f = g.finalize([card(problems=["출처 부족"])])[0]
     assert f["verdict"] == "판단 보류" and f["changed_from"] == "과장"
     ok = {"answer": "13퍼센트 줄었다 [1].", "strategies": []}
