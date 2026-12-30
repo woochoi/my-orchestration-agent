@@ -1,0 +1,689 @@
+{
+  "question": "\"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?",
+  "plan_reason": "발언의 출처 확인과 그 전망의 실증적 타당성은 필요한 자료와 판정 기준이 다르므로 분리한다.",
+  "checks": [
+    "‘모든 일자리가 사라진다’고 발언한 사람이 누구이며, 해당 발언의 원문·맥락은 무엇인가?",
+    "AI 때문에 모든 일자리가 사라진다는 전망을 뒷받침하거나 반박하는 노동시장 연구·국제기구 전망이 있는가?"
+  ],
+  "saw_videos": true,
+  "wants_strategy": false,
+  "tasks": [
+    {
+      "title": "‘모든 일자리’ 발언의 화자와 맥락 확인",
+      "kind": "발언 확인",
+      "claim": "모 가댓은 AI로 인해 ‘모든 일자리가 사라진다’고 말했다.",
+      "brief": "V07을 출발점으로 해당 표현의 실제 화자, 원 발언의 정확한 문구와 맥락을 확인하라. 번역 자막만으로 단정하지 말고 가능하면 원영상·원문 인터뷰 등 직접 출처를 찾으라.",
+      "exclude": "AI가 실제로 모든 일자리를 없앨지에 대한 예측의 타당성은 판단하지 않는다.",
+      "videos": [
+        7
+      ]
+    },
+    {
+      "title": "AI가 모든 일자리를 없앤다는 전망의 근거 검증",
+      "kind": "주장 검증",
+      "claim": "AI 때문에 모든 일자리가 사라진다.",
+      "brief": "이 주장을 문자 그대로 검증하라. ILO·OECD·IMF 등 국제기구, 노동경제 연구, 직업별 자동화·보완 효과 자료를 통해 AI가 일자리 전체를 소멸시킨다는 근거와 반대 근거를 함께 찾아 ‘사실·과장·사실 아님·판단 보류’ 중 하나로 판정하라. 직무 과업의 자동화와 직업 자체의 소멸을 구별하고, 예측에 확정된 시점이 없으면 그 한계도 명시하라.",
+      "exclude": "모 가댓이 실제로 이 말을 했는지의 출처 확인, 개인에게 필요한 대응 전략은 다루지 않는다.",
+      "videos": [
+        7
+      ]
+    },
+    {
+      "title": "모 가댓의 블루칼라 일자리 지속 발언 확인",
+      "kind": "발언 확인",
+      "claim": "모 가댓은 2026년 인터뷰에서 블루칼라 일자리는 매우 오래 남을 것이라고 말했다.",
+      "brief": "제시된 YouTube 인터뷰의 원어 발언, 화자, 앞뒤 맥락을 확인하라. ‘매우 오래’가 어떤 직업·시간 범위와 조건을 가리키는지도 원문에 근거해 정리하라.",
+      "exclude": "AI가 실제로 블루칼라 일자리를 대체하는지에 관한 노동시장 연구의 일반적 검증과, ‘모든 일자리’ 전망 전체의 재판정은 다루지 않는다.",
+      "videos": [
+        7,
+        6
+      ]
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 2,
+  "cards": [
+    {
+      "verdict": "사실",
+      "reason": "모 가댓은 참고 영상에서 실제로 “All of the jobs are going away”라고 말했고, 이는 ‘모든 일자리가 사라진다’에 해당하는 정확한 원문 표현이다. 다만 발언은 AI가 인간보다 모든 일을 훨씬 잘하게 될 경우를 전제로, ‘새로운 대체 일자리가 생길 것’이라는 견해에 반박하면서 한 말이며, 곧바로 매우 가까운 미래는 혼란스럽고 중기적 미래의 경제상을 말하는 맥락으로 이어진다.",
+      "support": [
+        {
+          "text": "영상 자막에는 모 가댓이 “All of the jobs are going away”라고 말한 것으로 나온다.",
+          "quote": "They'll put tech executives in a room and they'll ask them, what happens then? And they'll say, no, no, no, there will be replacement jobs. This happened before, you know. Those jobs will go away and humanity will create new jobs. I'm saying not gonna happen. Okay? All of the jobs are going away.",
+          "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+          "year": 2026
+        },
+        {
+          "text": "공식 행사 페이지는 모 가댓이 2026년 6월 3일 소피아의 Green Transition Forum 6.0에 강연자로 참여한다고 확인한다.",
+          "quote": "On June 3, 2026, world-renowned technology leader, author and global speaker Mo Gawdat will visit Bulgaria for the first time as a special guest of Green Transition Forum 6.0.",
+          "url": "https://greentransition.bg/en/speaker/mo-gawdat",
+          "year": 2026
+        },
+        {
+          "text": "공개된 전문은 해당 문장을 모 가댓의 발언으로 제시하며, 대체 일자리론을 부정하는 대목을 함께 기록한다.",
+          "quote": "And then they’ll put tech executives in a room and they’ll ask them what happens then. And they’ll say, “No, no, no, there will be replacement jobs. This happened before. Those jobs will go away and humanity will create new jobs.” I’m saying, not going to happen. Okay? All of the jobs are going away.",
+          "url": "https://singjupost.com/transcript-all-jobs-are-going-away-this-is-what-i-would-learn-w-mo-gawdat/",
+          "year": 2026
+        }
+      ],
+      "against": [],
+      "missing": "참고 영상의 자막과 공개 전문으로는 발언자와 문구는 확인되지만, 검색된 자료만으로는 Green Transition Forum의 행사 주최 측이 제공한 전체 원본 영상 또는 공식 녹취 원문은 확인하지 못했다. 따라서 문구 자체는 영상·전문으로 교차 확인했으나, 원본 행사 영상의 편집 여부까지는 확인하지 못했다.",
+      "leads": "모 가댓은 같은 2026년 인터뷰에서 ‘블루칼라 일자리는 매우 오래 남을 것’이라고 말했으므로, 이 발언의 ‘모든 일자리’는 즉시 모든 직업이 한꺼번에 사라진다는 뜻으로 단순화해 인용하기보다, AI가 인간이 하는 모든 일을 능가하고 대체 일자리가 생기지 않는다는 가정 아래의 중·장기 전망으로 소개하는 것이 정확하다. 출처: https://www.youtube.com/watch?v=RwlgFC6S-OE",
+      "dropped": [
+        {
+          "text": "다른 인터뷰에서 모 가댓은 모든 직종이 즉시 사라진다고 단정하기보다, 블루칼라 일자리는 매우 오래 남고 특히 초급 지식노동이 먼저 큰 영향을 받을 것이라고 말했다.",
+          "quote": "Actually, I think blue collar jobs will stay for a very long time. >> Give me an an example of a blue collar job for someone. >> I'm a carpenter. Okay. You know, you know, I love to restore classic cars. So, you know, there isn't a robot that can do that yet. Okay.",
+          "url": "https://www.youtube.com/watch?v=RwlgFC6S-OE",
+          "year": 2026,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        },
+        {
+          "text": "따라서 ‘모든 일자리가 사라진다’는 문장은 그의 발언 중 하나이지만, 다른 발언에서는 일자리 소멸의 시기와 직종별 범위를 구분한다.",
+          "quote": "I think that's what they said. >> Um and that started to correlate with what I was I was observing. And this is when I thought, \"Oh my gosh, yes.\" No, this is this is going to cause a lot of job disruption, especially at the entry level level. >> I think you're spot on with that. Not the not the blue collar, but but the entry level knowledge work.",
+          "url": "https://thediaryofaceo.podspun.com/episodes/tech-whistleblower-you-only-have-3-years-left-before-this-hits-mo-gawdat",
+          "year": 2026,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 0,
+      "title": "‘모든 일자리’ 발언의 화자와 맥락 확인",
+      "kind": "발언 확인",
+      "claim": "모 가댓은 AI로 인해 ‘모든 일자리가 사라진다’고 말했다.",
+      "round": 1,
+      "order": "[사용자 입력] \"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?\n[과제 종류] 발언 확인\n[맡은 주장] 모 가댓은 AI로 인해 ‘모든 일자리가 사라진다’고 말했다.\n[지시] V07을 출발점으로 해당 표현의 실제 화자, 원 발언의 정확한 문구와 맥락을 확인하라. 번역 자막만으로 단정하지 말고 가능하면 원영상·원문 인터뷰 등 직접 출처를 찾으라.\n[다루지 않을 범위] AI가 실제로 모든 일자리를 없앨지에 대한 예측의 타당성은 판단하지 않는다.\n[다른 워커가 맡은 과제] AI가 모든 일자리를 없앤다는 전망의 근거 검증\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 7번: 모 가댓: \"모든 일자리가 사라진다\". AI 활용, 민첩성, 윤리 등 익힐 능력 5가지 제시",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 1
+      },
+      "pages": 13,
+      "tokens": 18848,
+      "start": 1798614922.0531359,
+      "end": 1798614940.131219,
+      "problems": [],
+      "loose_numbers": [
+        "6"
+      ]
+    },
+    {
+      "verdict": "사실 아님",
+      "reason": "국제기구와 노동시장 연구는 AI가 일부 직무 과업을 자동화하거나 일부 직업의 고용을 줄일 가능성은 인정하지만, 모든 직업이 사라진다고 보지는 않는다. ILO는 생성형 AI의 주된 효과가 직업 전체의 자동화보다 직무 내 과업의 자동화와 인간 노동의 보완이라고 분석했고, OECD의 실제 도입 사례에서도 고용 수준이 대체로 유지됐다고 보고했다. 또한 제시된 연구들은 미래 영향의 가능성을 추정할 뿐, 모든 일자리가 사라질 확정된 시점도 제시하지 않는다.",
+      "support": [
+        {
+          "text": "IMF 연구는 전 세계 고용의 거의 40%가 AI에 노출될 수 있고, 그중 일부 일자리는 사라질 수 있다고 설명한다.",
+          "quote": "Almost 40 percent of global employment is exposed to AI, with advanced economies at greater risk but also better poised to exploit AI benefits than emerging market and developing economies. In advanced economies, about 60 percent of jobs are exposed to AI, due to prevalence of cognitive-task-oriented jobs. A new measure of potential AI complementarity suggests that, of these, about half may be negatively affected by AI, while the rest could benefit from enhanced productivity through AI integration.",
+          "url": "https://www.elibrary.imf.org/view/journals/006/2024/001/article-A001-en.xml",
+          "year": 2024
+        },
+        {
+          "text": "한국은행은 국내 근로자의 27%가 AI로 대체되거나 소득이 감소할 가능성이 큰 고노출·저보완 그룹이라고 추정한다.",
+          "quote": "전체 근로자의 24%가 AI로 인해 생산성 혜택을 받을 수 있는 “높은 노출도, 높은 보완도” 그룹에 속하며, 27%가 AI에 의해 대체되거나 소득이 감소할 가능성이 큰 “높은 노출도, 낮은 보완도” 그룹이다.",
+          "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?menuNo=200433&nttId=10089704",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "ILO는 생성형 AI의 주된 효과가 직업 전체를 대체하는 것보다 직업 안의 일부 과업을 자동화해 일을 보완하는 것일 가능성이 크다고 분석한다.",
+          "quote": "As a result, the most important impact of the technology is likely to be of augmenting work – automating some tasks within an occupation while leaving time for other duties – as opposed to fully automating occupations.",
+          "url": "https://webapps.ilo.org/static/english/intserv/working-papers/wp096/index.html",
+          "year": null
+        },
+        {
+          "text": "OECD의 8개국 금융·제조업 사례 연구에서는 AI 도입에도 고용 수준이 유지됐고, AI와 관련된 해고의 증거는 제한적이었다.",
+          "quote": "To date, the case studies suggest that employment levels have remained steady in the face of AI adoption, though there is evidence of slowed job growth. The case studies show limited evidence of redundancies linked to AI.",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/03/the-impact-of-ai-on-the-workplace-evidence-from-oecd-case-studies-of-ai-implementation_b4c2c6ee/2247ce58-en.pdf",
+          "year": null
+        }
+      ],
+      "missing": "AI가 장기적으로 모든 직업을 소멸시킬 것이라는 실증적 근거나, 그렇게 될 확정된 시점은 찾지 못했다. IMF와 한국은행 자료의 ‘노출’·‘대체 가능성’은 잠재적 영향 추정이지, 모든 직업의 실제 소멸을 뜻하지 않는다.",
+      "leads": "",
+      "dropped": [
+        {
+          "text": "ILO는 생성형 AI에 노출된 일자리의 결과로 직업 대체보다 변형이 더 가능성이 크다고 설명한다.",
+          "quote": "The report’s key findings include:\n\n- New “exposure gradients”, which cluster occupations according to their level of exposure to GenAI, help policymakers distinguish between jobs at high risk of full automation and those more likely to evolve through task transformation.\n- 25 per cent of global employment falls within occupations potentially exposed to GenAI, with higher shares in high-income countries (34 per cent).\n- Exposure among women continues to be significantly higher. In high-income countries, jobs at the highest risk of automation make up 9.6 per cent of female employment - a stark contrast to 3.5 per cent of such jobs among men.\n- Clerical jobs face the highest exposure of all, due to GenAI’s theoretical ability to automate many of their tasks. However, the expanding abilities of GenAI result in an increased exposure of some highly digitized cognitive jobs in media-, software- and finance-related occupations.\n- Full job automation, however, remains limited, since many tasks, though done more efficiently, continue to require human involvement.",
+          "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows?utm=",
+          "year": null,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 1,
+      "title": "AI가 모든 일자리를 없앤다는 전망의 근거 검증",
+      "kind": "주장 검증",
+      "claim": "AI 때문에 모든 일자리가 사라진다.",
+      "round": 1,
+      "order": "[사용자 입력] \"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 때문에 모든 일자리가 사라진다.\n[지시] 이 주장을 문자 그대로 검증하라. ILO·OECD·IMF 등 국제기구, 노동경제 연구, 직업별 자동화·보완 효과 자료를 통해 AI가 일자리 전체를 소멸시킨다는 근거와 반대 근거를 함께 찾아 ‘사실·과장·사실 아님·판단 보류’ 중 하나로 판정하라. 직무 과업의 자동화와 직업 자체의 소멸을 구별하고, 예측에 확정된 시점이 없으면 그 한계도 명시하라.\n[다루지 않을 범위] 모 가댓이 실제로 이 말을 했는지의 출처 확인, 개인에게 필요한 대응 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] ‘모든 일자리’ 발언의 화자와 맥락 확인\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 7번: 모 가댓: \"모든 일자리가 사라진다\". AI 활용, 민첩성, 윤리 등 익힐 능력 5가지 제시",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 12127,
+      "start": 1798614922.054222,
+      "end": 1798614934.8101141,
+      "problems": [],
+      "loose_numbers": [
+        "8"
+      ]
+    },
+    {
+      "verdict": "사실",
+      "reason": "모 가댓은 2026년 6월 1일 공개된 인터뷰에서 진행자의 ‘일자리 대체가 아래층부터 시작하느냐’는 맥락에 답하며 “blue-collar jobs will stay for a very long time”이라고 직접 말했다. 다만 ‘매우 오래’는 모든 블루칼라 직업이 영구적으로 안전하다는 뜻이 아니라, 수작업·물리적 동작을 수행하는 직업이 컴퓨터 기반의 단순 지식노동보다 늦게 대체된다는 상대적 전망이다.",
+      "support": [
+        {
+          "text": "모 가댓은 블루칼라 일자리가 매우 오래 남을 것이라고 말했다.",
+          "quote": "Actually, I think blue-collar jobs will stay for a very long time, right?",
+          "url": "https://www.youtube.com/watch?v=RwlgFC6S-OE",
+          "year": 2026
+        },
+        {
+          "text": "그 발언의 비교 대상은 수작업이 아니라 컴퓨터 클릭·전화 응대 같은 단순 지식노동이며, 그는 이런 일이 빨리 사라질 수 있다고 말했다.",
+          "quote": "This, however, you know, any anything that is call center agent, assistant, travel agent, you know, anything that you can do with a few clicks and is mundane, uh is going to disappear very quickly.",
+          "url": "https://www.youtube.com/watch?v=RwlgFC6S-OE",
+          "year": 2026
+        }
+      ],
+      "against": [
+        {
+          "text": "모 가댓은 블루칼라 일자리가 영원히 유지된다고 말하지 않았고, 물리적 수작업의 대체가 가능해지는 데 4~5년이 걸린 뒤에도 로봇 제조·보급 주기가 추가로 필요하다고 설명했다.",
+          "quote": "the replacement of physical manual labor is going to take four to five years before it's possible at you know at at the quality of the AI replacing mental labor now and when that happens it's going to take a long cycle to manufacture enough robots so that they replace all of those jobs.",
+          "url": "https://readthebit.com/v/S9a1nLw70p0/ex-google-exec-what-happens-between-now-and-2037-will-shock-you-mo-gawdat",
+          "year": 2025
+        },
+        {
+          "text": "그는 결론을 ‘블루칼라가 더 오래 남는다’고 표현했으므로, ‘매우 오래’는 물리노동의 상대적으로 늦은 대체를 뜻한다.",
+          "quote": "that cycle will take longer. Blue collar will stay longer.",
+          "url": "https://readthebit.com/v/S9a1nLw70p0/ex-google-exec-what-happens-between-now-and-2037-will-shock-you-mo-gawdat",
+          "year": 2025
+        }
+      ],
+      "missing": "2026년 인터뷰 원문에는 ‘매우 오래’가 정확히 몇 년인지에 대한 숫자가 없다. 따라서 이 발언만으로 특정 직업군 전체의 존속 기간이나 영구적 안전을 확정할 수는 없다.",
+      "leads": "",
+      "dropped": [
+        {
+          "text": "그는 블루칼라의 예로 목수를 들고, 고전 자동차 복원처럼 아직 로봇이 하지 못하는 일을 설명했다.",
+          "quote": "Give me a an example of a blue-collar job, someone that's Um a carpenter. Okay? You know, I you know, I love to restore classic cars. So, you know, there isn't a robot that can do that yet.",
+          "url": "https://thediaryofaceo.podspun.com/episodes/tech-whistleblower-you-only-have-3-years-left-before-this-hits-mo-gawdat",
+          "year": 2026,
+          "side": "support",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 2,
+      "title": "모 가댓의 블루칼라 일자리 지속 발언 확인",
+      "kind": "발언 확인",
+      "claim": "모 가댓은 2026년 인터뷰에서 블루칼라 일자리는 매우 오래 남을 것이라고 말했다.",
+      "round": 2,
+      "order": "[사용자 입력] \"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?\n[과제 종류] 발언 확인\n[맡은 주장] 모 가댓은 2026년 인터뷰에서 블루칼라 일자리는 매우 오래 남을 것이라고 말했다.\n[지시] 제시된 YouTube 인터뷰의 원어 발언, 화자, 앞뒤 맥락을 확인하라. ‘매우 오래’가 어떤 직업·시간 범위와 조건을 가리키는지도 원문에 근거해 정리하라.\n[다루지 않을 범위] AI가 실제로 블루칼라 일자리를 대체하는지에 관한 노동시장 연구의 일반적 검증과, ‘모든 일자리’ 전망 전체의 재판정은 다루지 않는다.\n[다른 워커가 맡은 과제] ‘모든 일자리’ 발언의 화자와 맥락 확인, AI가 모든 일자리를 없앤다는 전망의 근거 검증\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 7번: 모 가댓: \"모든 일자리가 사라진다\". AI 활용, 민첩성, 윤리 등 익힐 능력 5가지 제시\n- 6번: 모 가댓: 2027년부터 12~15년간 디스토피아를 거친 뒤 유토피아가 온다. 새 일자리가 생긴다는 말은 믿지 않는다. 신입 채용이 먼저 줄고, 소비할 사람이 없어지면 경제도 무너진다",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 1
+      },
+      "pages": 18,
+      "tokens": 21599,
+      "start": 1798614952.021,
+      "end": 1798614966.6284852,
+      "problems": [],
+      "loose_numbers": [
+        "1",
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  ],
+  "review_note": "두 기획 질문은 각각 발언의 원문·맥락과 노동시장 근거로 직접 판정됐지만, 발언자의 다른 공개 발언이 확인되면 첫 발언의 범위를 해석하는 방식이 달라질 수 있다.",
+  "findings": [
+    "모 가댓이 같은 해 다른 인터뷰에서 블루칼라 일자리는 매우 오래 남을 것이라고 말했다는 미확인 정보가 있다. → 확인되면 그의 ‘모든 일자리’ 발언은 모든 직업이 즉시 동시에 없어질 것이라는 예측이 아니라, 조건부 장기 전망 또는 노동 형태별로 차이가 있는 전망으로 더 분명히 설명해야 한다."
+  ],
+  "result": {
+    "answer": "“모든 일자리가 사라진다”는 말은 모 가댓이 했으며, AI가 인간보다 모든 일을 훨씬 잘하게 된다는 전제에서 ‘대체 일자리가 생긴다’는 주장에 반박하는 맥락의 발언이었다. [1] 다만 AI 때문에 실제로 모든 일자리가 사라진다는 주장은 근거가 확인되지 않았고, ILO와 OECD 분석은 직업 전체의 소멸보다 직무 내 일부 과업의 자동화·노동 보완이 더 흔한 영향일 수 있다고 본다. [2] 가댓 자신도 블루칼라 일자리는 다른 단순 지식노동보다 더 오래 남을 수 있다고 말했다. [3]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "모 가댓은 참고 영상에서 실제로 “All of the jobs are going away”라고 말했고, 이는 ‘모든 일자리가 사라진다’에 해당하는 정확한 원문 표현이다. 다만 발언은 AI가 인간보다 모든 일을 훨씬 잘하게 될 경우를 전제로, ‘새로운 대체 일자리가 생길 것’이라는 견해에 반박하면서 한 말이며, 곧바로 매우 가까운 미래는 혼란스럽고 중기적 미래의 경제상을 말하는 맥락으로 이어진다.",
+        "support": [
+          {
+            "text": "영상 자막에는 모 가댓이 “All of the jobs are going away”라고 말한 것으로 나온다.",
+            "quote": "They'll put tech executives in a room and they'll ask them, what happens then? And they'll say, no, no, no, there will be replacement jobs. This happened before, you know. Those jobs will go away and humanity will create new jobs. I'm saying not gonna happen. Okay? All of the jobs are going away.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": 2026
+          },
+          {
+            "text": "공식 행사 페이지는 모 가댓이 2026년 6월 3일 소피아의 Green Transition Forum 6.0에 강연자로 참여한다고 확인한다.",
+            "quote": "On June 3, 2026, world-renowned technology leader, author and global speaker Mo Gawdat will visit Bulgaria for the first time as a special guest of Green Transition Forum 6.0.",
+            "url": "https://greentransition.bg/en/speaker/mo-gawdat",
+            "year": 2026
+          },
+          {
+            "text": "공개된 전문은 해당 문장을 모 가댓의 발언으로 제시하며, 대체 일자리론을 부정하는 대목을 함께 기록한다.",
+            "quote": "And then they’ll put tech executives in a room and they’ll ask them what happens then. And they’ll say, “No, no, no, there will be replacement jobs. This happened before. Those jobs will go away and humanity will create new jobs.” I’m saying, not going to happen. Okay? All of the jobs are going away.",
+            "url": "https://singjupost.com/transcript-all-jobs-are-going-away-this-is-what-i-would-learn-w-mo-gawdat/",
+            "year": 2026
+          }
+        ],
+        "against": [],
+        "missing": "참고 영상의 자막과 공개 전문으로는 발언자와 문구는 확인되지만, 검색된 자료만으로는 Green Transition Forum의 행사 주최 측이 제공한 전체 원본 영상 또는 공식 녹취 원문은 확인하지 못했다. 따라서 문구 자체는 영상·전문으로 교차 확인했으나, 원본 행사 영상의 편집 여부까지는 확인하지 못했다.",
+        "leads": "모 가댓은 같은 2026년 인터뷰에서 ‘블루칼라 일자리는 매우 오래 남을 것’이라고 말했으므로, 이 발언의 ‘모든 일자리’는 즉시 모든 직업이 한꺼번에 사라진다는 뜻으로 단순화해 인용하기보다, AI가 인간이 하는 모든 일을 능가하고 대체 일자리가 생기지 않는다는 가정 아래의 중·장기 전망으로 소개하는 것이 정확하다. 출처: https://www.youtube.com/watch?v=RwlgFC6S-OE",
+        "dropped": [
+          {
+            "text": "다른 인터뷰에서 모 가댓은 모든 직종이 즉시 사라진다고 단정하기보다, 블루칼라 일자리는 매우 오래 남고 특히 초급 지식노동이 먼저 큰 영향을 받을 것이라고 말했다.",
+            "quote": "Actually, I think blue collar jobs will stay for a very long time. >> Give me an an example of a blue collar job for someone. >> I'm a carpenter. Okay. You know, you know, I love to restore classic cars. So, you know, there isn't a robot that can do that yet. Okay.",
+            "url": "https://www.youtube.com/watch?v=RwlgFC6S-OE",
+            "year": 2026,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          },
+          {
+            "text": "따라서 ‘모든 일자리가 사라진다’는 문장은 그의 발언 중 하나이지만, 다른 발언에서는 일자리 소멸의 시기와 직종별 범위를 구분한다.",
+            "quote": "I think that's what they said. >> Um and that started to correlate with what I was I was observing. And this is when I thought, \"Oh my gosh, yes.\" No, this is this is going to cause a lot of job disruption, especially at the entry level level. >> I think you're spot on with that. Not the not the blue collar, but but the entry level knowledge work.",
+            "url": "https://thediaryofaceo.podspun.com/episodes/tech-whistleblower-you-only-have-3-years-left-before-this-hits-mo-gawdat",
+            "year": 2026,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 0,
+        "title": "‘모든 일자리’ 발언의 화자와 맥락 확인",
+        "kind": "발언 확인",
+        "claim": "모 가댓은 AI로 인해 ‘모든 일자리가 사라진다’고 말했다.",
+        "round": 1,
+        "order": "[사용자 입력] \"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?\n[과제 종류] 발언 확인\n[맡은 주장] 모 가댓은 AI로 인해 ‘모든 일자리가 사라진다’고 말했다.\n[지시] V07을 출발점으로 해당 표현의 실제 화자, 원 발언의 정확한 문구와 맥락을 확인하라. 번역 자막만으로 단정하지 말고 가능하면 원영상·원문 인터뷰 등 직접 출처를 찾으라.\n[다루지 않을 범위] AI가 실제로 모든 일자리를 없앨지에 대한 예측의 타당성은 판단하지 않는다.\n[다른 워커가 맡은 과제] AI가 모든 일자리를 없앤다는 전망의 근거 검증\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 7번: 모 가댓: \"모든 일자리가 사라진다\". AI 활용, 민첩성, 윤리 등 익힐 능력 5가지 제시",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 1
+        },
+        "pages": 13,
+        "tokens": 18848,
+        "start": 1798614922.0531359,
+        "end": 1798614940.131219,
+        "problems": [],
+        "loose_numbers": [
+          "6"
+        ]
+      },
+      {
+        "verdict": "사실 아님",
+        "reason": "국제기구와 노동시장 연구는 AI가 일부 직무 과업을 자동화하거나 일부 직업의 고용을 줄일 가능성은 인정하지만, 모든 직업이 사라진다고 보지는 않는다. ILO는 생성형 AI의 주된 효과가 직업 전체의 자동화보다 직무 내 과업의 자동화와 인간 노동의 보완이라고 분석했고, OECD의 실제 도입 사례에서도 고용 수준이 대체로 유지됐다고 보고했다. 또한 제시된 연구들은 미래 영향의 가능성을 추정할 뿐, 모든 일자리가 사라질 확정된 시점도 제시하지 않는다.",
+        "support": [
+          {
+            "text": "IMF 연구는 전 세계 고용의 거의 40%가 AI에 노출될 수 있고, 그중 일부 일자리는 사라질 수 있다고 설명한다.",
+            "quote": "Almost 40 percent of global employment is exposed to AI, with advanced economies at greater risk but also better poised to exploit AI benefits than emerging market and developing economies. In advanced economies, about 60 percent of jobs are exposed to AI, due to prevalence of cognitive-task-oriented jobs. A new measure of potential AI complementarity suggests that, of these, about half may be negatively affected by AI, while the rest could benefit from enhanced productivity through AI integration.",
+            "url": "https://www.elibrary.imf.org/view/journals/006/2024/001/article-A001-en.xml",
+            "year": 2024
+          },
+          {
+            "text": "한국은행은 국내 근로자의 27%가 AI로 대체되거나 소득이 감소할 가능성이 큰 고노출·저보완 그룹이라고 추정한다.",
+            "quote": "전체 근로자의 24%가 AI로 인해 생산성 혜택을 받을 수 있는 “높은 노출도, 높은 보완도” 그룹에 속하며, 27%가 AI에 의해 대체되거나 소득이 감소할 가능성이 큰 “높은 노출도, 낮은 보완도” 그룹이다.",
+            "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?menuNo=200433&nttId=10089704",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "ILO는 생성형 AI의 주된 효과가 직업 전체를 대체하는 것보다 직업 안의 일부 과업을 자동화해 일을 보완하는 것일 가능성이 크다고 분석한다.",
+            "quote": "As a result, the most important impact of the technology is likely to be of augmenting work – automating some tasks within an occupation while leaving time for other duties – as opposed to fully automating occupations.",
+            "url": "https://webapps.ilo.org/static/english/intserv/working-papers/wp096/index.html",
+            "year": null
+          },
+          {
+            "text": "OECD의 8개국 금융·제조업 사례 연구에서는 AI 도입에도 고용 수준이 유지됐고, AI와 관련된 해고의 증거는 제한적이었다.",
+            "quote": "To date, the case studies suggest that employment levels have remained steady in the face of AI adoption, though there is evidence of slowed job growth. The case studies show limited evidence of redundancies linked to AI.",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/03/the-impact-of-ai-on-the-workplace-evidence-from-oecd-case-studies-of-ai-implementation_b4c2c6ee/2247ce58-en.pdf",
+            "year": null
+          }
+        ],
+        "missing": "AI가 장기적으로 모든 직업을 소멸시킬 것이라는 실증적 근거나, 그렇게 될 확정된 시점은 찾지 못했다. IMF와 한국은행 자료의 ‘노출’·‘대체 가능성’은 잠재적 영향 추정이지, 모든 직업의 실제 소멸을 뜻하지 않는다.",
+        "leads": "",
+        "dropped": [
+          {
+            "text": "ILO는 생성형 AI에 노출된 일자리의 결과로 직업 대체보다 변형이 더 가능성이 크다고 설명한다.",
+            "quote": "The report’s key findings include:\n\n- New “exposure gradients”, which cluster occupations according to their level of exposure to GenAI, help policymakers distinguish between jobs at high risk of full automation and those more likely to evolve through task transformation.\n- 25 per cent of global employment falls within occupations potentially exposed to GenAI, with higher shares in high-income countries (34 per cent).\n- Exposure among women continues to be significantly higher. In high-income countries, jobs at the highest risk of automation make up 9.6 per cent of female employment - a stark contrast to 3.5 per cent of such jobs among men.\n- Clerical jobs face the highest exposure of all, due to GenAI’s theoretical ability to automate many of their tasks. However, the expanding abilities of GenAI result in an increased exposure of some highly digitized cognitive jobs in media-, software- and finance-related occupations.\n- Full job automation, however, remains limited, since many tasks, though done more efficiently, continue to require human involvement.",
+            "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows?utm=",
+            "year": null,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 1,
+        "title": "AI가 모든 일자리를 없앤다는 전망의 근거 검증",
+        "kind": "주장 검증",
+        "claim": "AI 때문에 모든 일자리가 사라진다.",
+        "round": 1,
+        "order": "[사용자 입력] \"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 때문에 모든 일자리가 사라진다.\n[지시] 이 주장을 문자 그대로 검증하라. ILO·OECD·IMF 등 국제기구, 노동경제 연구, 직업별 자동화·보완 효과 자료를 통해 AI가 일자리 전체를 소멸시킨다는 근거와 반대 근거를 함께 찾아 ‘사실·과장·사실 아님·판단 보류’ 중 하나로 판정하라. 직무 과업의 자동화와 직업 자체의 소멸을 구별하고, 예측에 확정된 시점이 없으면 그 한계도 명시하라.\n[다루지 않을 범위] 모 가댓이 실제로 이 말을 했는지의 출처 확인, 개인에게 필요한 대응 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] ‘모든 일자리’ 발언의 화자와 맥락 확인\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 7번: 모 가댓: \"모든 일자리가 사라진다\". AI 활용, 민첩성, 윤리 등 익힐 능력 5가지 제시",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 12127,
+        "start": 1798614922.054222,
+        "end": 1798614934.8101141,
+        "problems": [],
+        "loose_numbers": [
+          "8"
+        ]
+      },
+      {
+        "verdict": "사실",
+        "reason": "모 가댓은 2026년 6월 1일 공개된 인터뷰에서 진행자의 ‘일자리 대체가 아래층부터 시작하느냐’는 맥락에 답하며 “blue-collar jobs will stay for a very long time”이라고 직접 말했다. 다만 ‘매우 오래’는 모든 블루칼라 직업이 영구적으로 안전하다는 뜻이 아니라, 수작업·물리적 동작을 수행하는 직업이 컴퓨터 기반의 단순 지식노동보다 늦게 대체된다는 상대적 전망이다.",
+        "support": [
+          {
+            "text": "모 가댓은 블루칼라 일자리가 매우 오래 남을 것이라고 말했다.",
+            "quote": "Actually, I think blue-collar jobs will stay for a very long time, right?",
+            "url": "https://www.youtube.com/watch?v=RwlgFC6S-OE",
+            "year": 2026
+          },
+          {
+            "text": "그 발언의 비교 대상은 수작업이 아니라 컴퓨터 클릭·전화 응대 같은 단순 지식노동이며, 그는 이런 일이 빨리 사라질 수 있다고 말했다.",
+            "quote": "This, however, you know, any anything that is call center agent, assistant, travel agent, you know, anything that you can do with a few clicks and is mundane, uh is going to disappear very quickly.",
+            "url": "https://www.youtube.com/watch?v=RwlgFC6S-OE",
+            "year": 2026
+          }
+        ],
+        "against": [
+          {
+            "text": "모 가댓은 블루칼라 일자리가 영원히 유지된다고 말하지 않았고, 물리적 수작업의 대체가 가능해지는 데 4~5년이 걸린 뒤에도 로봇 제조·보급 주기가 추가로 필요하다고 설명했다.",
+            "quote": "the replacement of physical manual labor is going to take four to five years before it's possible at you know at at the quality of the AI replacing mental labor now and when that happens it's going to take a long cycle to manufacture enough robots so that they replace all of those jobs.",
+            "url": "https://readthebit.com/v/S9a1nLw70p0/ex-google-exec-what-happens-between-now-and-2037-will-shock-you-mo-gawdat",
+            "year": 2025
+          },
+          {
+            "text": "그는 결론을 ‘블루칼라가 더 오래 남는다’고 표현했으므로, ‘매우 오래’는 물리노동의 상대적으로 늦은 대체를 뜻한다.",
+            "quote": "that cycle will take longer. Blue collar will stay longer.",
+            "url": "https://readthebit.com/v/S9a1nLw70p0/ex-google-exec-what-happens-between-now-and-2037-will-shock-you-mo-gawdat",
+            "year": 2025
+          }
+        ],
+        "missing": "2026년 인터뷰 원문에는 ‘매우 오래’가 정확히 몇 년인지에 대한 숫자가 없다. 따라서 이 발언만으로 특정 직업군 전체의 존속 기간이나 영구적 안전을 확정할 수는 없다.",
+        "leads": "",
+        "dropped": [
+          {
+            "text": "그는 블루칼라의 예로 목수를 들고, 고전 자동차 복원처럼 아직 로봇이 하지 못하는 일을 설명했다.",
+            "quote": "Give me a an example of a blue-collar job, someone that's Um a carpenter. Okay? You know, I you know, I love to restore classic cars. So, you know, there isn't a robot that can do that yet.",
+            "url": "https://thediaryofaceo.podspun.com/episodes/tech-whistleblower-you-only-have-3-years-left-before-this-hits-mo-gawdat",
+            "year": 2026,
+            "side": "support",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 2,
+        "title": "모 가댓의 블루칼라 일자리 지속 발언 확인",
+        "kind": "발언 확인",
+        "claim": "모 가댓은 2026년 인터뷰에서 블루칼라 일자리는 매우 오래 남을 것이라고 말했다.",
+        "round": 2,
+        "order": "[사용자 입력] \"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?\n[과제 종류] 발언 확인\n[맡은 주장] 모 가댓은 2026년 인터뷰에서 블루칼라 일자리는 매우 오래 남을 것이라고 말했다.\n[지시] 제시된 YouTube 인터뷰의 원어 발언, 화자, 앞뒤 맥락을 확인하라. ‘매우 오래’가 어떤 직업·시간 범위와 조건을 가리키는지도 원문에 근거해 정리하라.\n[다루지 않을 범위] AI가 실제로 블루칼라 일자리를 대체하는지에 관한 노동시장 연구의 일반적 검증과, ‘모든 일자리’ 전망 전체의 재판정은 다루지 않는다.\n[다른 워커가 맡은 과제] ‘모든 일자리’ 발언의 화자와 맥락 확인, AI가 모든 일자리를 없앤다는 전망의 근거 검증\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 7번: 모 가댓: \"모든 일자리가 사라진다\". AI 활용, 민첩성, 윤리 등 익힐 능력 5가지 제시\n- 6번: 모 가댓: 2027년부터 12~15년간 디스토피아를 거친 뒤 유토피아가 온다. 새 일자리가 생긴다는 말은 믿지 않는다. 신입 채용이 먼저 줄고, 소비할 사람이 없어지면 경제도 무너진다",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 1
+        },
+        "pages": 18,
+        "tokens": 21599,
+        "start": 1798614952.021,
+        "end": 1798614966.6284852,
+        "problems": [],
+        "loose_numbers": [
+          "1",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 2개 (영상 목록을 먼저 봄)",
+    "     1. ‘모든 일자리’ 발언의 화자와 맥락 확인",
+    "     2. AI가 모든 일자리를 없앤다는 전망의 근거 검증",
+    "   ② 워커 1 [사실] 검색 4, 자막 1, 찬성 3, 반대 0, 버린 근거 2, 18초",
+    "   ② 워커 2 [사실 아님] 검색 4, 자막 0, 찬성 2, 반대 2, 버린 근거 1, 13초",
+    "③ 점검  다시 맡김 0개, 새 과제 1개 | 두 기획 질문은 각각 발언의 원문·맥락과 노동시장 근거로 직접 판정됐지만, 발언자의 다른 공개 발언이 확인되면 첫 발언의 범위를 해석하는 방식이 달라질 수 있다.",
+    "     3. 모 가댓의 블루칼라 일자리 지속 발언 확인",
+    "   ② 워커 3 [사실] 검색 4, 자막 1, 찬성 2, 반대 2, 버린 근거 1, 15초",
+    "③ 점검  바퀴 상한 2에 닿아 종합으로",
+    "④ 종합  주장 3개, 전략 0개, 판정에 맞게 고친 문장 0개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798614902.768068,
+      "end": 1798614922.047382
+    },
+    {
+      "name": "review",
+      "start": 1798614940.134349,
+      "end": 1798614952.017285
+    },
+    {
+      "name": "review",
+      "start": 1798614966.631309,
+      "end": 1798614966.6320598
+    },
+    {
+      "name": "synthesize",
+      "start": 1798614966.6329238,
+      "end": 1798614970.019851
+    }
+  ],
+  "stats": {
+    "tokens": 69606,
+    "seconds": 67.3,
+    "calls": {
+      "search_web": 12,
+      "read_video": 2
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-luna",
+      "used": [
+        "gpt-5.6-luna",
+        "gpt-5.6-terra"
+      ]
+    }
+  },
+  "office": [
+    {
+      "t": 0.0,
+      "kind": "plan",
+      "agent": "",
+      "label": "실행 시작"
+    },
+    {
+      "t": 0.0714,
+      "kind": "plan",
+      "agent": "",
+      "label": "과제 나누는 중"
+    },
+    {
+      "t": 19.35,
+      "kind": "plan",
+      "agent": "",
+      "label": "과제 2개 배정"
+    },
+    {
+      "t": 19.3551,
+      "kind": "start",
+      "agent": "워커 1",
+      "label": "‘모든 일자리’ 발언의 화자와 맥락 확인"
+    },
+    {
+      "t": 19.357,
+      "kind": "start",
+      "agent": "워커 2",
+      "label": "AI가 모든 일자리를 없앤다는 전망의 근거 검증"
+    },
+    {
+      "t": 21.6793,
+      "kind": "work",
+      "agent": "워커 1",
+      "label": "자막 읽기",
+      "searches": 0
+    },
+    {
+      "t": 21.8121,
+      "kind": "work",
+      "agent": "워커 2",
+      "label": "자료 검색",
+      "searches": 1
+    },
+    {
+      "t": 21.8135,
+      "kind": "work",
+      "agent": "워커 2",
+      "label": "자료 검색",
+      "searches": 2
+    },
+    {
+      "t": 21.8145,
+      "kind": "work",
+      "agent": "워커 2",
+      "label": "자료 검색",
+      "searches": 3
+    },
+    {
+      "t": 21.815,
+      "kind": "work",
+      "agent": "워커 2",
+      "label": "자료 검색",
+      "searches": 4
+    },
+    {
+      "t": 26.5219,
+      "kind": "work",
+      "agent": "워커 1",
+      "label": "자료 검색",
+      "searches": 1
+    },
+    {
+      "t": 26.5235,
+      "kind": "work",
+      "agent": "워커 1",
+      "label": "자료 검색",
+      "searches": 2
+    },
+    {
+      "t": 26.5245,
+      "kind": "work",
+      "agent": "워커 1",
+      "label": "자료 검색",
+      "searches": 3
+    },
+    {
+      "t": 26.5263,
+      "kind": "work",
+      "agent": "워커 1",
+      "label": "자료 검색",
+      "searches": 4
+    },
+    {
+      "t": 32.1136,
+      "kind": "deliver",
+      "agent": "워커 2",
+      "label": "판정: 사실 아님",
+      "searches": 4
+    },
+    {
+      "t": 37.4345,
+      "kind": "deliver",
+      "agent": "워커 1",
+      "label": "판정: 사실",
+      "searches": 4
+    },
+    {
+      "t": 37.4375,
+      "kind": "review",
+      "agent": "",
+      "label": "결과 점검 중"
+    },
+    {
+      "t": 49.3197,
+      "kind": "review",
+      "agent": "",
+      "label": "추가 조사 1건 배정"
+    },
+    {
+      "t": 49.3235,
+      "kind": "start",
+      "agent": "워커 3",
+      "label": "모 가댓의 블루칼라 일자리 지속 발언 확인"
+    },
+    {
+      "t": 51.5353,
+      "kind": "work",
+      "agent": "워커 3",
+      "label": "자막 읽기",
+      "searches": 0
+    },
+    {
+      "t": 54.7682,
+      "kind": "work",
+      "agent": "워커 3",
+      "label": "자료 검색",
+      "searches": 1
+    },
+    {
+      "t": 54.7696,
+      "kind": "work",
+      "agent": "워커 3",
+      "label": "자료 검색",
+      "searches": 2
+    },
+    {
+      "t": 54.7727,
+      "kind": "work",
+      "agent": "워커 3",
+      "label": "자료 검색",
+      "searches": 3
+    },
+    {
+      "t": 54.7741,
+      "kind": "work",
+      "agent": "워커 3",
+      "label": "자료 검색",
+      "searches": 4
+    },
+    {
+      "t": 63.9316,
+      "kind": "deliver",
+      "agent": "워커 3",
+      "label": "판정: 사실",
+      "searches": 4
+    },
+    {
+      "t": 63.9343,
+      "kind": "review",
+      "agent": "",
+      "label": "결과 점검 중"
+    },
+    {
+      "t": 63.9349,
+      "kind": "review",
+      "agent": "",
+      "label": "점검 완료"
+    },
+    {
+      "t": 63.9359,
+      "kind": "plan",
+      "agent": "",
+      "label": "답변 종합 중"
+    },
+    {
+      "t": 67.3254,
+      "kind": "finish",
+      "agent": "",
+      "label": "보고서 완성",
+      "chars": 270
+    }
+  ]
+}

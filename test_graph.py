@@ -208,6 +208,77 @@ def test_flow_finding():
     test_flow(gap=False, found=9)
 
 
+def test_office():
+    """워커의 시작, 검색, 전달, 실패가 오피스 기록에 남는다. 검색은 상한 안에서 실제로 실행된 것만 센다."""
+    import tempfile
+
+    from langchain_core.language_models.fake_chat_models import GenericFakeChatModel
+    from langchain_core.messages import AIMessage
+    from langchain_core.tools import tool
+
+    import office_view
+
+    class Model(GenericFakeChatModel):
+        def bind_tools(self, *_, **__):
+            return self
+
+    @tool(response_format="content_and_artifact")
+    def search_web(query: str) -> tuple[str, dict]:
+        """검색"""
+        return "본문", {}
+
+    def replies():
+        call = lambda name, args, i: {"name": name, "args": args, "id": str(i)}
+        yield AIMessage("", tool_calls=[call("search_web", {"query": "q"}, i) for i in range(3)])
+        yield AIMessage("", tool_calls=[call("search_web", {"query": "q"}, i) for i in range(3, 6)])   # 상한 4를 넘는다
+        yield AIMessage("", tool_calls=[call("Card", {"verdict": "판단 보류", "reason": "r", "support": [], "against": [], "missing": "m", "leads": ""}, 9)])
+
+    def broken(_):
+        raise TimeoutError("비밀 값")
+
+    task = {"title": "제목", "kind": "주장 검증", "claim": "c", "brief": "b", "exclude": "", "videos": []}
+    state = {"question": "q", "idx": 0, "task": task, "others": [], "fix": "", "previous": None, "round": 1}
+    saved = g.llm, g.search_web
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            office = office_view.Office(d, live=False)
+            g.search_web, g.llm = search_web, lambda _: Model(messages=replies())
+            card_ = g.watched_worker(office)(state)["cards"][0]
+            g.llm = broken
+            g.watched_worker(office)({**state, "idx": 1})
+            text = office.path.read_text(encoding="utf-8")
+            rows = office_view.read(office.path)
+    finally:
+        g.llm, g.search_web = saved
+    one = [r for r in rows if r["agent"] == "워커 1"]
+    assert not card_["error"], card_["error"]
+    assert [r["kind"] for r in one] == ["start"] + ["work"] * card_["calls"]["search_web"] + ["deliver"]
+    assert one[-1]["searches"] == card_["calls"]["search_web"] <= g.SEARCH_BUDGET
+    assert [(r["kind"], r["label"]) for r in rows if r["agent"] == "워커 2"] == [("start", "제목"), ("error", "TimeoutError")]
+    assert "비밀 값" not in text
+
+
+def test_office_replay():
+    """오피스를 연동하기 전에 저장한 실행도 다시 볼 수 있고, 제목의 태그가 화면에서 실행되지 않는다."""
+    import office_view
+    c = lambda **kw: card(calls={"search_web": 2}, start=10, end=20) | kw
+    out = {"cards": [c(), c(round=2, start=22, end=30), c(idx=1, title="</script><b>")], "result": {"answer": "답변"},
+           "spans": [{"name": "plan", "start": 5, "end": 10}, {"name": "review", "start": 20, "end": 22},
+                     {"name": "review", "start": 30, "end": 30}, {"name": "synthesize", "start": 30, "end": 35}]}
+    rows = office_view.rows(out)
+    assert [r["t"] for r in rows] == sorted(r["t"] for r in rows) and rows[0]["t"] == 0 and rows[-1]["kind"] == "finish"
+    assert {r["agent"] for r in rows if r["agent"]} == {"워커 1", "워커 1 · 재조사", "워커 2"}
+    assert "추가 조사 1건 배정" in [r["label"] for r in rows]
+    assert "</script><b>" not in office_view.replay_html(out)
+
+
+def test_office_copy():
+    """프로젝트에 복사한 오피스 파일이 스킬의 원본과 같다. 스킬만 고치고 복사를 잊은 때를 잡는다."""
+    skill = g.ROOT / ".claude" / "skills" / "agent-visualizer" / "scripts"
+    for name in ("agent_visualizer.py", "office.html"):
+        assert not skill.exists() or (skill / name).read_bytes() == (g.ROOT / name).read_bytes(), name
+
+
 if __name__ == "__main__":
     for name, f in list(globals().items()):
         if name.startswith("test_"):

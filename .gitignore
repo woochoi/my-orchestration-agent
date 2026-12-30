@@ -3,8 +3,10 @@
 __pycache__/
 .DS_Store
 data/transcripts/
+.agent-runs/
 
-# 강의 자료와 개인 도구 설정은 올리지 않는다
+# 강의 자료와 개인 도구 설정은 올리지 않는다. 스킬만 올린다
 *.pdf
 *.ipynb
-.claude/
+.claude/*
+!.claude/skills/
