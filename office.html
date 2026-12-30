@@ -105,6 +105,7 @@ function draw(){
  desk(136,cy,true);human(64,cy,'#cd4435',false,false,0)
  txt('코디네이터',111,cy+53,16);txt(lead?.label||'대기',111,cy-56,14,ink,170)
  if(lead?.chars!=null)txt(lead.chars.toLocaleString()+'자',111,cy+104,18)
+ const people=[]
  ids.forEach((id,i)=>{
  let y=115+i*73,col=colors[i%colors.length],all=ev.filter(e=>e.agent===id),e=all.at(-1),start=all.filter(r=>r.kind==='start').at(-1),busy=['start','work'].includes(e?.kind),sent=e?.kind==='deliver',err=e?.kind==='error'
  if(busy)active++;if(sent)done++
@@ -112,11 +113,13 @@ function draw(){
  desk(488,y,busy)
  let f=busy?Math.min(1,(pos-(start?.t??e.t))/1.6):sent?Math.max(0,1-(pos-e.t)/2):0
  let returning=sent&&f>0
- human(returning?174+246*f:280+140*f,returning?cy+(y-cy)*f:y,col,f>0&&f<1,returning,i+1)
+ people.push([returning?174+246*f:280+140*f,returning?cy+(y-cy)*f:y,col,f>0&&f<1,returning,i+1])
  txt(id,611,y-10,15,col,138);txt(start?.label||'배정 대기',611,y+13,13,ink,138)
  txt(err?'오류':sent?'전달 완료':busy?e.kind==='start'?(pos-e.t<1.6?'출발':'작업 중'):e.label:'대기',730,y-10,14,err?'#b22':ink,96)
  txt([e?.searches!=null?'검색 '+e.searches+'회':'',e?.chars!=null?e.chars.toLocaleString()+'자':''].filter(Boolean).join(' · '),730,y+13,12,ink,97)
  })
+ // 다른 줄의 배경과 책상에 가려지지 않게 캐릭터는 마지막에 그린다. 아래쪽 사람이 앞에 온다
+ people.sort((a,b)=>a[1]-b[1]).forEach(p=>human(...p))
  $('stats').textContent='작업 '+active+'  /  전달 '+done+'  /  전체 '+ids.length
  $('phase').textContent=lead?.label||'준비'
  $('clock').textContent=fmt(pos)+' / '+fmt(end);$('seek').max=end;$('seek').value=pos
