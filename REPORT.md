@@ -29,7 +29,7 @@ python test_graph.py          # API 를 부르지 않는 테스트
 | [app.py](app.py) | 데모 화면 |
 | [office_view.py](office_view.py) | 픽셀 오피스를 데모 화면에 넣고, 저장된 실행을 다시 볼 기록으로 바꿈 |
 | [agent_visualizer.py](agent_visualizer.py), [office.html](office.html) | 실행 기록과 오피스 화면. 아래 스킬에서 복사했다 |
-| [.claude/skills/agent-visualizer/](.claude/skills/agent-visualizer/) | 에이전트 실행을 픽셀 오피스로 보여 주는 Claude Code 스킬. 이미지 출처와 라이선스는 [SOURCE.md](.claude/skills/agent-visualizer/assets/SOURCE.md)에 있다 |
+| [.claude/skills/agent-visualizer/](.claude/skills/agent-visualizer/) | 에이전트 실행을 픽셀 오피스로 보여 주는 Claude Code 스킬 |
 | [data/inputs.json](data/inputs.json) | 입력 4개와 사람이 나눠 본 분업 |
 | [output/](output/) | 실행 기록, 결과물, 화면 캡처 |
 
