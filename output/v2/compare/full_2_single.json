@@ -1,0 +1,276 @@
+{
+  "question": "AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?",
+  "result": {
+    "answer": "AI 격차는 아직 ‘모든 일이 사라진’ 단계가 아니라, **기업 규모·직무·경력에 따라 활용 능력과 초기 고용 충격이 갈리는 단계**다. 한국에서는 대기업과 중소기업의 활용 격차가 관측되고, AI 고노출 업종에 청년고용 감소가 집중됐지만 이를 AI만의 직접 원인으로 단정할 수는 없다.[1][3] 따라서 한국은 SME의 현장 활용역량과 공공 데이터·신뢰 체계를 함께 갖추고, 개인은 AI에 넘길 일과 자신이 검증·판단할 일을 분리해 실전 결과물로 증명하는 준비가 타당하다.[5][4]",
+    "strategies": [
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "중소기업에 공통 AI 도구만 보급하지 말고, 직무별 현장훈련·검토 절차·도입 컨설팅을 묶어 지원한다.",
+        "reason": "한국 SME의 AI 활용은 낮고, 역량 부족이 가장 큰 도입 장벽으로 지목됐다.",
+        "refs": [
+          1,
+          5
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "청년 초급직을 일괄 축소하기보다 AI 보조 아래 실제 과업을 수행하고 숙련을 쌓는 도제·멘토링 자리를 설계한다.",
+        "reason": "청년고용 감소는 AI 고노출 업종에 집중됐지만, 자동화가 아닌 증강 활용에서는 같은 감소 패턴이 관찰되지 않았다.",
+        "refs": [
+          3
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "공공 AI에는 데이터 접근·공유 기준과 사용 중인 알고리즘의 공개 목록, 위험 점검 절차를 함께 구축한다.",
+        "reason": "OECD는 데이터 공유의 실무·법적 장애와 알고리즘 사용 투명성 강화를 한국의 과제로 제시했다.",
+        "refs": [
+          5
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "자신의 업무를 ‘AI가 초안을 만드는 부분’과 ‘사실확인·판단·책임을 지는 부분’으로 나누고, 후자를 결과물 포트폴리오로 남긴다.",
+        "reason": "AI 노출은 곧 대체가 아니며, 보완성이 높은 직무에서는 생산성 혜택 가능성이 확인된다.",
+        "refs": [
+          2,
+          4
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "반복 과업 하나를 골라 AI 사용 전후의 시간·오류·품질을 기록하고, 결과물의 근거를 직접 검증하는 습관을 만든다.",
+        "reason": "AI의 생산성 이득은 관찰되지만 직무·활용 방식에 따라 고용효과가 다르고, 자동화와 증강의 결과도 달랐다.",
+        "refs": [
+          3,
+          4
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "첫 취업·이직 준비에서는 AI를 써서 만든 산출물만 제시하지 말고, 문제 정의·검증·수정 과정을 설명할 수 있는 사례를 만든다.",
+        "reason": "청년층의 고용 감소가 AI 고노출 업종에 집중된 초기 신호가 있어, 초급 정형 업무만으로 경쟁하는 위험이 커졌다.",
+        "refs": [
+          3
+        ],
+        "uncertain": false
+      }
+    ],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "한국의 기업 AI 활용은 아직 보편화 단계가 아니며, 활용률은 기업 규모에 따라 크게 다르다. 다만 OECD의 생성형 AI 기준 SME 활용률은 더 높아, 조사 대상·AI 정의가 달라 수치를 단순 비교하면 안 된다.",
+        "support": [
+          {
+            "text": "2024년 분석 대상 기업에서 AI 활용률은 9.2%였고, 300인 이상 기업은 18.0%, 100인 미만 기업은 6.2%였다.",
+            "quote": "2024년 AI 활용률은 상용근로자 300인 이상 기업 18.0%, 100인~299인 기업 8.8%, 100인 미만 기업 6.2%로 나타났다.",
+            "url": "https://www.koreasprint.com/news/articleView.html?idxno=16987",
+            "year": 2026
+          },
+          {
+            "text": "OECD는 한국 SME의 AI 활용률을 31%로 보고하면서, 독일의 50% 초과보다 낮다고 평가했다.",
+            "quote": "However, adoption of AI in Korea remains low by international standards: only 31% of SMEs in Korea are using AI, compared to over 50% in Germany – yet the share of employment in SMEs in Korea is particularly high (over 80%).",
+            "url": "https://www.oecd.org/en/publications/artificial-intelligence-and-the-labour-market-in-korea_68ab1a5a-en.html",
+            "year": 2025
+          }
+        ],
+        "against": [],
+        "missing": "두 활용률은 기업활동조사의 AI 활용과 OECD의 SME AI 활용처럼 모집단·정의가 달라 같은 지표가 아니다.",
+        "title": "기업 간 활용 격차",
+        "kind": "주장 검증",
+        "claim": "한국에서는 기업 규모에 따른 AI 활용 격차가 이미 나타나고 있다.",
+        "dropped": [],
+        "idx": 0,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": [
+          "9.2"
+        ]
+      },
+      {
+        "verdict": "과장",
+        "reason": "한국은행의 51%와 27%는 직업의 AI 노출도와 보완도로 계산한 ‘가능성’ 분류이지, 이미 그만큼의 사람이 대체되었거나 소득이 감소했다는 관측치가 아니다. 다른 한국은행 추정에서도 대체 가능성이 높은 상위 20% 직업의 일자리는 전체의 12%로 제시되어, 수치는 정의에 따라 달라진다.",
+        "support": [
+          {
+            "text": "한국은행은 국내 근로자의 51%를 고노출 일자리, 27%를 대체 또는 소득 감소 가능성이 큰 고노출·저보완 그룹으로 추정했다.",
+            "quote": "국내 근로자 중 절반 이상(51%)이 AI 노출도가 높은 일자리에 종사하고 있으며, 이는 주요 선진국과 유사한 수준으로 나타났다. 더 자세히 분해해 보면, 전체 근로자의 24%가 AI로 인해 생산성 혜택을 받을 수 있는 “높은 노출도, 높은 보완도” 그룹에 속하며, 27%가 AI에 의해 대체되거나 소득이 감소할 가능성이 큰 “높은 노출도, 낮은 보완도” 그룹이다.",
+            "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?menuNo=201106&nttId=10089906",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "한국은행의 다른 분석은 AI 대체 가능성이 높은 상위 20% 직업 일자리를 전체의 약 12%로 추정했다.",
+            "quote": "먼저 특허 정보를 활용하여 직업별 AI 노출 지수\\를 산출해본 결과, 국내 일자리 중 약 341만 개(전체 일자리의 12%)가 AI에 의해 대체될 가능성이 큰 것으로 추정되었다",
+            "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?nttId=10080585&menuNo=201106",
+            "year": 2023
+          },
+          {
+            "text": "ILO 2025 수치를 인용한 자료는 전 세계에서 생성형 AI에 노출된 일자리가 약 25%이지만, 고도 자동화 범주는 3.3%라고 구분한다.",
+            "quote": "Only 3.3% of global jobs are at high risk of full automation by Generative AI. Approximately 25% of jobs may experience some disruption, primarily through the automation of specific tasks rather than entire roles.",
+            "url": "https://www.linkedin.com/posts/kartik-gadekar-649671259_futureofwork-generativeai-ilo2025-activity-7331280318957621248-wI9N",
+            "year": 2025,
+            "given_url": "https://www.linkedin.com/posts/kartik-gadekar_futureofwork-generativeai-ilo2025-activity-7331280318957621248-wF9N"
+          }
+        ],
+        "missing": "ILO 원문 검색 결과를 확보하지 못해, 해당 보조 근거는 2차 자료다.",
+        "title": "노출과 대체의 구분",
+        "kind": "주장 검증",
+        "claim": "AI 노출이 높은 한국 근로자의 51%가 이미 대체 또는 소득 감소 고위험군이라는 해석은 맞다.",
+        "dropped": [],
+        "idx": 1,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": [
+          "20"
+        ]
+      },
+      {
+        "verdict": "과장",
+        "reason": "AI 고노출 업종에 청년고용 감소가 집중되고 자동화 활용 업종에서 감소 폭이 컸다는 관찰은 있다. 그러나 한국은행도 과잉채용 정상화·경력직 채용·재택근무 등 교란 요인을 들어 AI만의 직접 원인으로 분리하기 어렵다고 명시했다.",
+        "support": [
+          {
+            "text": "한국은행은 최근 4년 청년 일자리 감소 28.5만 개 중 26.8만 개가 AI 고노출 업종에서 발생했다고 집계했다.",
+            "quote": "지난 4년간 청년층 일자리는 28.5만개 감소하였으며, 이 가운데 26.8만개(기여율 94%)가 AI 고노출 업종이다.",
+            "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11063845&menuNo=200433&programType=newsData&relate=Y&depth=200433",
+            "year": 2026
+          },
+          {
+            "text": "한국은행은 자동화 비중이 높은 업종에서 청년고용 감소 폭이 컸고, 증강 활용 업종에서는 같은 패턴이 없었다고 밝혔다.",
+            "quote": "자동화 활용 비중이 높은 업종일수록 청년고용 감소 폭이 컸던 반면, AI가 인간의 업무를 보조하는 증강 비중이 높은 업종에서는 이러한 패턴이 나타나지 않았다.",
+            "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11063845&menuNo=200433&programType=newsData&relate=Y&depth=200433",
+            "year": 2026
+          }
+        ],
+        "against": [
+          {
+            "text": "한국은행은 최근 청년고용 부진에서 AI의 인과효과만 따로 떼어내기 어렵다고 밝혔다.",
+            "quote": "팬데믹 이후 과잉채용의 정상화, 경력직 중심 채용, 기업 내부교육 약화, 재택근무 확산 등이 함께 작용했을 수 있다. 따라서 현재의 변화는 AI만의 직접적인 효과라기보다 기존의 채용·업무방식 변화를 AI가 가속화한 결과로 보는 것이 적절하다.",
+            "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11063845&menuNo=200433&programType=newsData&relate=Y&depth=200433",
+            "year": 2026
+          },
+          {
+            "text": "미국의 연구도 AI 노출이 큰 직종에서 22~25세 고용 감소를 보고하지만, 일자리 전반의 대규모 대체 증거는 없다고 설명한다.",
+            "quote": "The authors find “no evidence of widespread, economy-wide job displacement”.",
+            "url": "https://www.ai-first.company/evidence/claim-checks/stanford-canaries-young-workers-13-percent",
+            "year": 2026
+          }
+        ],
+        "missing": "한국의 업종·연령 집계는 강한 상관관계를 보여 주지만, 기업 단위의 AI 도입 시점과 채용을 연결해 직접 인과효과를 추정한 독립 연구는 이번 검색에서 확인하지 못했다.",
+        "title": "청년 고용의 초기 충격",
+        "kind": "주장 검증",
+        "claim": "최근 한국의 청년고용 감소는 AI가 직접적으로 일으킨 결과다.",
+        "dropped": [],
+        "idx": 2,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": [
+          "22",
+          "25"
+        ]
+      },
+      {
+        "verdict": "사실 아님",
+        "reason": "AI가 격차를 확대할 경로는 분명하지만, 결과가 필연적이지는 않다. 실험과 현장 연구에서는 저숙련·저경력 노동자의 생산성 향상이 더 컸고, IMF도 충분히 큰 생산성 향상·보완이 있으면 다수 소득이 오를 수 있다고 평가한다.",
+        "support": [
+          {
+            "text": "IMF는 AI와 고소득 노동자의 보완성이 강하면 노동소득 불평등이 확대되고 자본수익이 부의 불평등을 키울 수 있다고 평가했다.",
+            "quote": "Labor income inequality may increase if the complementarity between AI and high-income workers is strong, and capital returns will increase wealth inequality.",
+            "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "NBER의 고객지원 현장 연구에서는 저숙련·저경력 상담원이 시간당 해결 건수에서 34% 향상을 보였다.",
+            "quote": "We find that less-skilled and less-experienced workers improve significantly across all productivity measures we consider, including a 34% increase in the number of issues they are able to resolve per hour.",
+            "url": "https://www.nber.org/papers/w31161.pdf",
+            "year": 2023
+          },
+          {
+            "text": "IMF는 생산성 증가와 노동 보완이 충분히 크면 소득분포의 대부분에서 소득이 증가할 수 있다고 본다.",
+            "quote": "If AI strongly complements human labor in certain occupations and the productivity gains are sufficiently large, higher growth and labor demand could more than compensate for the partial replacement of labor tasks by AI, and incomes could increase along most of the income distribution.",
+            "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf",
+            "year": 2024
+          }
+        ],
+        "missing": "장기 임금·자산분배의 실제 효과를 한국에서 인과적으로 추적한 자료는 아직 부족하다.",
+        "title": "격차 확대의 비필연성",
+        "kind": "주장 검증",
+        "claim": "AI는 노동자 사이의 생산성과 소득 격차를 필연적으로 확대한다.",
+        "dropped": [],
+        "idx": 3,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "사실",
+        "reason": "한국의 준비 과제는 모델 확보 하나로 환원되지 않는다. 고용 비중이 큰 SME의 낮은 활용과 역량 부족, 공공 부문의 데이터 공유·접근·투명성 병목이 함께 확인되므로, 확산 역량과 신뢰 장치를 같이 구축할 근거가 있다.",
+        "support": [
+          {
+            "text": "OECD는 한국 SME의 AI 활용이 낮고, 직원 역량 부족이 핵심 장벽이며 현장학습·SME 맞춤 훈련이 중요하다고 권고했다.",
+            "quote": "A lack of skills is cited by Korean SMEs as the most important barrier to AI adoption. Indeed, 30% of adults in Korea have no or limited experience with computers or lack confidence in their ability to use them. In addition, the use of AI in the workplace is increasing demand for high-level skills (including data analysis and interpretation) and social skills.",
+            "url": "https://www.oecd.org/en/publications/artificial-intelligence-and-the-labour-market-in-korea_68ab1a5a-en.html",
+            "year": 2025
+          },
+          {
+            "text": "OECD는 한국 공공부문에서 데이터 발견·접근·공유 법규와 알고리즘 사용 투명성이 과제로 남아 있다고 평가했다.",
+            "quote": "However, practical barriers remain around data discoverability, support for legal compliance with data access and sharing, outdated laws hindering data sharing, and consistent use of data for service improvement and policy monitoring. While recent reforms in data protection may reinforce public confidence in public sector use of personal data, transparency around the use of data and algorithms in public decision-making could be strengthened.",
+            "url": "https://www.oecd.org/en/publications/digital-government-review-of-korea_9defc197-en/full-report/executive-summary_03121096.html",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "한국은행은 한국이 AI 도입에서 세계 선도권 국가이며, 대기업·젊은 기업·기술 선도 기업에서 도입률이 높다고 평가했다.",
+            "quote": "Korea is among the global frontrunners in AI adoption, with higher adoption rates among larger, younger, and technologically advanced firms.",
+            "url": "https://www.bok.or.kr/fileSrc/eng/34d171a2163c4687a811beb14ea5c5d1/1/a6619a84a28249b5873cbc4b6759113c.pdf",
+            "year": 2025
+          }
+        ],
+        "missing": "국산 기반모델 투자와 해외 모델 의존도의 비용·안보·성능 효과를 비교할 신뢰도 높은 공개 정량자료는 이번 검색에서 충분히 확인하지 못했다.",
+        "title": "한국의 병목",
+        "kind": "주장 검증",
+        "claim": "한국이 AI 격차를 줄이려면 중소기업의 활용 역량과 공공 데이터·신뢰 체계를 함께 강화해야 한다.",
+        "dropped": [],
+        "idx": 4,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "stats": {
+    "tokens": 43143,
+    "seconds": 51.7,
+    "calls": {
+      "search_web": 16,
+      "read_video": 0
+    },
+    "budget": {
+      "search_web": 32,
+      "read_video": 4
+    },
+    "models": {
+      "single": "gpt-5.6-terra"
+    }
+  }
+}

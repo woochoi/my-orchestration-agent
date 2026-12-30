@@ -1,0 +1,853 @@
+{
+  "question": "AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?",
+  "plan_reason": "질문은 AI 격차의 현재 규모와 한국·개인의 대응을 함께 묻는다. 격차의 구조(국가·기업·노동시장), 한국의 출발점, 개인 역량 및 정책 대응의 효과를 서로 독립적으로 검증하도록 6개로 나눈다.",
+  "checks": [
+    "AI의 핵심 연산자원·기초모델·클라우드가 소수의 국가와 빅테크에 얼마나 집중돼 있으며, 이것이 국가·기업 간 AI 접근성 격차로 이어지는가?",
+    "AI 도입의 생산성·수익 효과가 데이터, 자본, 숙련 인력 등 보완 자산을 가진 기업에 더 크게 나타나는가?",
+    "AI 노출이 높은 직무에서 실제 고용·임금·채용 변화는 무엇이며, 그 변화가 직종·경력·숙련도별로 다른가?",
+    "한국은 AI 반도체·제조 역량을 보유하면서도 클라우드와 기초모델 등 핵심 AI 계층에서 해외 사업자에 얼마나 의존하는가?",
+    "개인의 AI 활용 역량, 도메인 전문성, 검증 능력이 노동시장 성과와 생산성에 실제로 어떤 관련이 있는가?",
+    "재교육·사회안전망·경쟁정책·공공 AI 인프라 같은 대응이 AI로 인한 격차를 줄인다는 실증 근거가 있는가?"
+  ],
+  "saw_videos": false,
+  "wants_strategy": true,
+  "tasks": [
+    {
+      "title": "AI 자원의 국가·기업 집중도",
+      "kind": "주장 검증",
+      "claim": "최첨단 AI에 필요한 대규모 연산자원, 클라우드, 기초모델은 소수의 미국 빅테크와 국가에 집중되어 있다.",
+      "brief": "최신 신뢰할 만한 통계와 보고서로 AI 컴퓨팅, 클라우드, 주요 기초모델 개발의 집중도를 확인하고, 중소기업·저소득국의 접근 격차를 보여 주는 근거와 집중이 완화되고 있다는 반대 근거를 함께 찾아 판정하라.",
+      "exclude": "한국의 개별 정책 제안, 노동시장 효과, 특정 기업 투자 평가는 다루지 않는다.",
+      "videos": [
+        5
+      ]
+    },
+    {
+      "title": "AI 도입에 따른 기업 간 생산성 격차",
+      "kind": "주장 검증",
+      "claim": "AI 도입의 생산성 이득은 데이터·자본·숙련 인력 같은 보완 자산을 이미 가진 기업에 더 크게 돌아간다.",
+      "brief": "기업 단위의 실증 연구와 대표적 현장실험을 찾아 AI 도입 효과가 기업 규모, 디지털 역량, 데이터·인력 보유에 따라 달라지는지 검증하라. 평균 효과만으로 결론내리지 말고, 중소기업도 동등하거나 더 큰 이득을 본 근거도 조사하라.",
+      "exclude": "국가 간 AI 주권, 개인의 임금 변화, 한국 특정 산업의 전략은 다루지 않는다.",
+      "videos": []
+    },
+    {
+      "title": "AI의 직종·경력별 노동시장 영향",
+      "kind": "주장 검증",
+      "claim": "생성형 AI의 노동시장 영향은 모든 노동자에게 동일하지 않으며, 직종·숙련도·경력에 따라 고용과 임금에 미치는 방향과 크기가 다르다.",
+      "brief": "최근 고용·임금·채용공고·업무수행 자료를 사용한 연구를 찾아 AI 노출과 실제 노동시장 결과를 구분해 검증하라. 특히 신입·초급자와 경력자, 고노출 직무와 저노출 직무의 차이를 확인하고, 경기·기업 구조조정 등 AI 외 요인을 통제한 한계도 제시하라.",
+      "exclude": "AI가 전체 일자리를 반드시 순감한다는 식의 장기 예측이나 개인별 진로 조언은 다루지 않는다.",
+      "videos": [
+        3,
+        10,
+        24
+      ]
+    },
+    {
+      "title": "한국 AI 생태계의 해외 의존도",
+      "kind": "주장 검증",
+      "claim": "한국은 반도체와 제조 역량이 강하지만, 대규모 클라우드와 범용 기초모델에서는 해외 사업자 의존도가 높다.",
+      "brief": "한국의 반도체·AI 인프라·클라우드·기초모델 현황을 정부, 시장조사, 기업 및 국제기구 자료로 확인하라. 해외 클라우드와 모델의 사용·시장점유·핵심 투입요소 의존을 검증하고, 국내 사업자와 정부 프로젝트가 의존도를 실질적으로 낮추고 있다는 반대 근거도 함께 평가하라.",
+      "exclude": "어느 국내외 기업을 지원하거나 특정 기술을 구매해야 한다는 정책·투자 권고는 하지 않는다.",
+      "videos": [
+        5
+      ]
+    },
+    {
+      "title": "개인의 AI 활용 역량과 성과",
+      "kind": "주장 검증",
+      "claim": "AI 도구를 단순히 사용할 수 있는 능력보다 도메인 전문성으로 결과를 검증·수정·책임 있게 활용하는 능력이 개인의 생산성 향상에 더 중요하다.",
+      "brief": "업무 실험, 현장 연구, 교육 연구를 통해 AI 사용 경험, 도메인 전문성, 검증 능력이 성과와 오류에 각각 어떤 영향을 주는지 조사하라. 초보자가 AI로 더 큰 향상을 얻었다는 결과와 과의존·자동화 편향으로 성과가 저하된 근거를 함께 검토해 판정하라.",
+      "exclude": "특정 자격증·강의·직업으로의 전환을 권하거나 개인별 취업·투자 조언을 하지 않는다.",
+      "videos": [
+        8,
+        17,
+        18
+      ]
+    },
+    {
+      "title": "격차 완화 정책의 실증 근거",
+      "kind": "주장 검증",
+      "claim": "AI로 인한 노동시장 격차를 줄이기 위해서는 재교육만으로는 부족하며, 사회안전망·경쟁정책·공공 인프라를 함께 설계해야 한다.",
+      "brief": "AI에 직접 관련된 정책 평가가 있으면 우선 사용하고, 부족하면 자동화·디지털 전환의 유사 사례를 명확히 구분해 사용하라. 재교육의 고용·임금 효과와 한계, 사회안전망·경쟁정책·공공 디지털 인프라의 격차 완화 효과를 뒷받침하거나 반박하는 근거를 찾아 주장 전체를 판정하라.",
+      "exclude": "한국 정부가 반드시 채택해야 할 세부 제도 설계나 재원 규모는 다루지 않는다.",
+      "videos": [
+        2
+      ]
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 1,
+  "cards": [
+    {
+      "verdict": "사실",
+      "reason": "최첨단 모델 개발은 산업에 90% 이상 집중되고, 2025년 주목할 만한 모델 수는 미국 59개·중국 35개·한국 8개로 소수 국가에 집중돼 있다. UNCTAD도 2022년 100개 기업이 AI 연구개발의 40%를 투자했고, 그 가운데 중국 외 개발도상국 소재 기업은 없었다고 집계한다. 다만 공개가중치 모델의 성능 격차가 1.70%까지 줄었다는 반대 근거도 있어, 활용·배포 단계의 접근 장벽까지 같은 속도로 고착됐다고 단정할 수는 없다.",
+      "support": [
+        {
+          "text": "2025년 산업계가 주목할 만한 AI 모델의 90% 이상을 생산했다.",
+          "quote": "Industry produced over 90% of notable AI models in 2025, but the most capable models are now the least transparent.",
+          "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development#site-main",
+          "year": 2026
+        },
+        {
+          "text": "2025년 주목할 만한 AI 모델은 미국 59개, 중국 35개, 한국 8개였다.",
+          "quote": "Historically, the United States has produced the largest in total output numbers, followed by China. This pattern continued in 2025 as the United States led with the release of 59 notable AI models, China with 35, and South Korea with 8.",
+          "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf",
+          "year": 2026
+        },
+        {
+          "text": "2022년 100개 기업이 AI 연구개발의 40%를 투자했으며, 중국을 제외하면 개발도상국 소재 기업은 없었다.",
+          "quote": "But AI development is highly concentrated. Just 100 companies funded 40% of research and development (R&D) in 2022. None of them are based in developing countries except China. The United States and China account for about 33% of AI publications and 60% of AI patents.",
+          "url": "https://www.unctad.org/publication/technology-and-innovation-report-2025",
+          "year": 2025
+        },
+        {
+          "text": "AI는 데이터 의존 기술이어서 기업 규모가 AI 도입의 중요한 예측요인이다.",
+          "quote": "Firm size is a more important predictor of adoption for data-dependent technologies than for cloud computing and IoT technologies.",
+          "url": "https://www.oecd.org/en/publications/oecd-digital-economy-outlook-2024-volume-1_a1689dc5-en/full-report/component-7.html",
+          "year": 2024
+        }
+      ],
+      "against": [
+        {
+          "text": "2025년 2월 기준 선도 공개가중치 모델과 폐쇄가중치 모델의 Chatbot Arena 성능 격차는 1.70%까지 좁혀졌다.",
+          "quote": "In particular, open-weight models are catching up. The performance gap between leading open-weight models and their\n\nclosed-weight counterparts has narrowed to 1.70% on the Chatbot Arena leaderboard as of February 2025 (see Figure 5).",
+          "url": "https://hai.stanford.edu/assets/files/hai-ai-index-2025-policy-highlights.pdf",
+          "year": 2025
+        },
+        {
+          "text": "OECD는 생성형 AI 경쟁의 전개를 판단하기에는 아직 이르다고 본다.",
+          "quote": "It is too early to say how competition will develop in generative AI, but there appear to be some risks to competition that warrant attention.",
+          "url": "https://one.oecd.org/document/DAF/COMP(2024)2/en/pdf",
+          "year": 2024
+        }
+      ],
+      "missing": "이번에 확인한 원자료에는 글로벌 클라우드 시장에서 미국 빅테크 몇 곳이 차지하는 정확한 점유율이나, 중소기업·저소득국의 최첨단 GPU·클라우드 실제 이용률을 같은 기준으로 제시한 최신 통계가 없었다. 따라서 ‘클라우드가 소수 미국 빅테크에 집중’이라는 세부 표현과 저소득국의 접근 격차는 정성적 보고서 수준을 넘어 수치로는 이 카드에서 확정하지 않았다. 한국어 원자료도 확보하지 못했다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 0,
+      "title": "AI 자원의 국가·기업 집중도",
+      "kind": "주장 검증",
+      "claim": "최첨단 AI에 필요한 대규모 연산자원, 클라우드, 기초모델은 소수의 미국 빅테크와 국가에 집중되어 있다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 최첨단 AI에 필요한 대규모 연산자원, 클라우드, 기초모델은 소수의 미국 빅테크와 국가에 집중되어 있다.\n[지시] 최신 신뢰할 만한 통계와 보고서로 AI 컴퓨팅, 클라우드, 주요 기초모델 개발의 집중도를 확인하고, 중소기업·저소득국의 접근 격차를 보여 주는 근거와 집중이 완화되고 있다는 반대 근거를 함께 찾아 판정하라.\n[다루지 않을 범위] 한국의 개별 정책 제안, 노동시장 효과, 특정 기업 투자 평가는 다루지 않는다.\n[다른 워커가 맡은 과제] AI 도입에 따른 기업 간 생산성 격차, AI의 직종·경력별 노동시장 영향, 한국 AI 생태계의 해외 의존도, 개인의 AI 활용 역량과 성과, 격차 완화 정책의 실증 근거\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 5번: AI 기업이 최고 성능 모델을 누구에게 줄지 고르면서 'AI 계급화'가 시작됐다. 한국은 반도체라는 협상 카드와 현금이 있어 따라갈 수 있다",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 9409,
+      "start": 1798610752.197063,
+      "end": 1798610772.934516,
+      "problems": [],
+      "loose_numbers": [
+        "2"
+      ]
+    },
+    {
+      "verdict": "과장",
+      "reason": "기업 차원의 OECD 자료는 AI의 성과 실현에 업무흐름 통합·재조직과 보완자산 투자가 필요하다고 지적하고, 기존 디지털기술의 기업 미시증거도 숙련 부족에서 효과가 약하고 생산성이 높은 기업에서 더 강하다고 보고한다. 그러나 이것만으로 데이터·자본·숙련 인력을 이미 가진 기업이 언제나 더 큰 AI 생산성 이득을 얻는다고 단정할 수는 없다. 무작위 현장실험에서는 생성형 AI가 신입·저숙련 상담원에게 더 큰 성과 향상을 보인 사례도 있다.",
+      "support": [
+        {
+          "text": "OECD는 AI 생산성 이득이 기업의 업무흐름 통합·생산 재조직·보완자산 투자에 시간이 걸릴 수 있다고 설명한다.",
+          "quote": "Realising these gains may take time as firms experiment with integrating AI into their workflows, reorganise production and invest in complementary assets.",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+          "year": 2026
+        },
+        {
+          "text": "OECD의 EU 기업 미시증거는 디지털기술 효과가 생산성이 높은 기업에서 더 강하고 숙련 인력 부족이 있을 때 더 약하다고 보고한다.",
+          "quote": "They also tend to be stronger for more productive firms and weaker in presence of skill shortages, which may relate to the complementarities between digital technologies and other forms of capital (e.g. skills, organisation, or intangibles). As a result, digital technologies may have contributed to the growing dispersion in productivity performance across firms.",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/02/digitalisation-and-productivity-in-search-of-the-holy-grail-firm-level-empirical-evidence-from-eu-countries_a3e5982a/5080f4b6-en.pdf",
+          "year": 2019
+        },
+        {
+          "text": "NBER 무작위 현장실험은 66개 기업의 지식노동자를 대상으로 기존 업무 앱에 통합된 생성형 AI 접근을 무작위 배정했다.",
+          "quote": "We present evidence from a field experiment across 66 firms and 7,137 knowledge workers. Workers were randomly selected to access a generative AI tool integrated into applications they already used at work for email, meetings, and writing.",
+          "url": "https://www.nber.org/system/files/working_papers/w33795/w33795.pdf",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "고객지원 업무의 현장연구에서는 생성형 AI 사용 시 신입·저숙련 상담원의 성과 개선이 평균보다 더 컸다.",
+          "quote": "연구 결과, 상담원들은 생성형 AI를 사용함으로써 평균적으로 시간당 14% 더 많은 문제를 해결할 수 있었습니다. 신입 및 저숙련 상담원의 경우, 34% 개선된 결과를 보였습니다.",
+          "url": "https://www.samsungsds.com/kr/insights/generative-ai-excellence.html",
+          "year": null
+        },
+        {
+          "text": "NBER의 66개 기업 실험에서 실제 사용 처치군은 매주 이메일에 쓰는 시간이 줄고 정규시간 외 업무시간도 줄었다.",
+          "quote": "In the second half of the 6-month experiment, the 80% of treated workers who used this tool spent two fewer hours on email each week and reduced their time working outside of regular hours.",
+          "url": "https://www.nber.org/system/files/working_papers/w33795/w33795.pdf",
+          "year": 2025
+        }
+      ],
+      "missing": "인용한 OECD 자료는 AI 자체의 기업 규모별 인과효과를 식별한 연구가 아니라 디지털기술 일반의 기업 미시증거를 포함한다. 확보한 무작위 현장실험도 참여 기업 간 규모·데이터·자본 보유 수준별 생산성 효과를 공개 비교하지 않는다. 중소기업이 대기업보다 동등하거나 더 큰 기업 단위 생산성 이득을 얻었는지를 직접 검증한 원자료는 찾지 못했다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 1,
+      "title": "AI 도입에 따른 기업 간 생산성 격차",
+      "kind": "주장 검증",
+      "claim": "AI 도입의 생산성 이득은 데이터·자본·숙련 인력 같은 보완 자산을 이미 가진 기업에 더 크게 돌아간다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 도입의 생산성 이득은 데이터·자본·숙련 인력 같은 보완 자산을 이미 가진 기업에 더 크게 돌아간다.\n[지시] 기업 단위의 실증 연구와 대표적 현장실험을 찾아 AI 도입 효과가 기업 규모, 디지털 역량, 데이터·인력 보유에 따라 달라지는지 검증하라. 평균 효과만으로 결론내리지 말고, 중소기업도 동등하거나 더 큰 이득을 본 근거도 조사하라.\n[다루지 않을 범위] 국가 간 AI 주권, 개인의 임금 변화, 한국 특정 산업의 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 자원의 국가·기업 집중도, AI의 직종·경력별 노동시장 영향, 한국 AI 생태계의 해외 의존도, 개인의 AI 활용 역량과 성과, 격차 완화 정책의 실증 근거\n[관련 영상] 없음",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 11001,
+      "start": 1798610752.197551,
+      "end": 1798610770.941201,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "직종별 생성형 AI 노출도와 노동시장 결과가 균일하지 않다는 점은 한국 고용보험 자료 연구에서 확인된다. 그러나 청년·초급자 고용 감소를 생성형 AI의 인과효과로 볼 만한 뚜렷한 증거는 공식 분석에서 확인되지 않았고, 고노출 직업의 고용·채용·임금 효과도 유의하지 않다는 반대 결과가 있어, 경력·숙련도별 고용·임금 효과의 방향과 크기가 이미 확정됐다는 식의 주장은 근거보다 강하다.",
+      "support": [
+        {
+          "text": "생성형 AI는 젊은 세대와 여성 근로자가 주로 종사하는 지식·서비스 산업에서 더 큰 영향을 보였고, 생성형 AI 노출 직종에서는 임금 상승이 나타났다.",
+          "quote": "임금근로자 전수에 가까운 고용보험 자료를 활용해 두 지수에 따른 직업 및 노동자의 특성을 분석한 결과 전통적 AI는 중고령 노동자와 기술 중심 산업(제조업, 건설업)에 높은 영향을 미친 반면, 생성형 AI는 젊은 세대와 여성 근로자가 주로 종사하는 지식 및 서비스 중심 산업(교육, 정보통신)에 더 큰 영향을 미치는 것으로 나타났다. 다음으로 본 연구는 전통적 AI와 생성형 AI의 노동시장에서의 효과를 분석하기 위해 고용 및 임금 변화와 AI 노출 정도의 관계를 장기차분모형을 활용하여 추정하였다. 또한 추정에 있어 전통적 자동화 기술의 영향을 통제하여 AI 기술의 독립적 효과를 평가하였다. [...] 분석 결과, 전통적 AI 기술은 고용 감소와 연관되었으나, 생성형 AI 기술에서는 고용감소효과가 관측되지 않았다. 오히려 생성형 AI 기술에 노출된 직종의 경우 타 직종과 비교해 임금이 상승하는 것으로 나타나 기술 도입 초기 단계에서는 노동생산성을 보완하는 방식으로 작동하였음을 시사한다.",
+          "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003234495",
+          "year": 2025
+        },
+        {
+          "text": "미국 자료 연구는 AI 노출 직업에서 임금 상승을 추정했지만, 구인과 총고용에서는 유의한 효과를 찾지 못했다.",
+          "quote": "We also estimate the effects of Generative AI exposure on several labor market outcomes, finding small effects on wages in more exposed occupations since the November 2022 public release of ChatGPT while finding no significant effects in job openings or total jobs. [...] Using monthly LightCast job posting data and annual BLS OES wage data, we find that more AI-exposed occupations experienced statistically significant wage gains, while employment and job postings show little change.",
+          "url": "https://static1.squarespace.com/static/5db66111f991e52a4912a9cb/t/696dc7e7ca427048b9b5c1d1/1768802279070/The_Labor_Market_Effects_of_GenAI.pdf",
+          "year": 2026
+        }
+      ],
+      "against": [
+        {
+          "text": "국회예산정책처 분석에서는 화이트칼라 청년 고용·채용의 상대적 감소가 AI 노출도에 따라 더 커지는 관계가 없었고, 산업별 경기 변동이 가능한 설명으로 제시됐다.",
+          "quote": "2022년 ChatGPT 출시 이후 2026년 상반기까지 사무직·전문직 등 화이트칼라 직종의 20대 청년 고용과 채용은 기능직·생산직 등에 비해 더 빠르게 감소하였으나, 화이트칼라 직업군 내에서는 생성형 AI에 대한 노출도가 높을수록 청년 고용·채용이 더 크게 감소하는 관계가 나타나지 않았다.\n\n－ 생성형 AI로 인한 대체가 진행중이라면 노출도가 높은 직업에서 더 큰 감소가 관측되어야 하나, 그러한 단조적 관계는 확인되지 않았다.\n\n◦ 일부 화이트칼라 직업에서 청년 고용과 채용이 상대적으로 감소한 것은 팬데믹 이후 산업별 경기 변동 등으로 설명 가능하여 생성형 AI의 인과적 영향으로 단정하기 어렵다.\n\n◦ 고노출 직업군의 임금 수준에 대해서도 생성형 AI의 유의한 영향은 발견되지 않았다.\n\n◦ 분석에는 임금근로자 전수자료에 가까운 고용보험 통계 등을 활용하였으며, 생성형 AI의 영향과 혼동될 수 있는 산업별 경기 요인과 직업별 추세 차이를 고려한 계량분석을 수행하였다.",
+          "url": "https://www.nabo.go.kr/ko/notice/releasesView.do?key=2507040045&idx=9436",
+          "year": 2026
+        },
+        {
+          "text": "같은 국회 분석은 청년으로 대상을 좁혀도 고노출 직업의 고용·채용·임금에 뚜렷한 인과효과를 발견하지 못했다.",
+          "quote": "분석 결과 AI 고노출 직업의 고용과 채용 및 임금에 대한 생성형 AI의 뚜렷한 인과적 영향은 발견되지 않았다. 이는 분석 대상을 AI발 고용 충격에 특히 취약하다고 여겨지는 20대 청년으로 한정해도 마찬가지였다. 화이트칼라 직업군의 청년 고용과 채용은ChatGPT가 출시된 2022년 말 이후 생산직·기능직 등 육체노동 중심 직업군보다 더 가파르게 하락한 것이 사실이나, 화이트칼라 직업군 내에서는 노출도가 높을수록 고용 또는 채용이 더 크게 감소하는 관계가 나타나지 않았다. 일부 화이트칼라 직업에서 청년고용과 채용이 상대적으로 감소한 것은 팬데믹 이후 산업별 경기 변동 등으로 설명 가능하여 생성형 AI의 인과적 영향으로 단정하기 어렵다. 고노출 직업의 임금수준에 대해서도 생성형 AI의 유의한 영향은 발견되지 않았다.",
+          "url": "https://nsp.nanet.go.kr/plan/subject/detail.do?nationalPlanControlNo=PLAN0000067614",
+          "year": 2026
+        }
+      ],
+      "missing": "신입·초급자와 경력자를 동일한 개인·기업 자료에서 직접 비교하고, 기업의 실제 AI 도입 시점·구조조정·경기 충격을 함께 식별해 고용과 임금의 인과효과를 추정한 한국 원자료는 찾지 못했다. 영상에서 언급된 스탠퍼드의 22~25세 고노출 직업 고용 감소 수치도 원논문 또는 연구기관 원문을 확보하지 못해 근거로 채택하지 않았다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 2,
+      "title": "AI의 직종·경력별 노동시장 영향",
+      "kind": "주장 검증",
+      "claim": "생성형 AI의 노동시장 영향은 모든 노동자에게 동일하지 않으며, 직종·숙련도·경력에 따라 고용과 임금에 미치는 방향과 크기가 다르다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI의 노동시장 영향은 모든 노동자에게 동일하지 않으며, 직종·숙련도·경력에 따라 고용과 임금에 미치는 방향과 크기가 다르다.\n[지시] 최근 고용·임금·채용공고·업무수행 자료를 사용한 연구를 찾아 AI 노출과 실제 노동시장 결과를 구분해 검증하라. 특히 신입·초급자와 경력자, 고노출 직무와 저노출 직무의 차이를 확인하고, 경기·기업 구조조정 등 AI 외 요인을 통제한 한계도 제시하라.\n[다루지 않을 범위] AI가 전체 일자리를 반드시 순감한다는 식의 장기 예측이나 개인별 진로 조언은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 자원의 국가·기업 집중도, AI 도입에 따른 기업 간 생산성 격차, 한국 AI 생태계의 해외 의존도, 개인의 AI 활용 역량과 성과, 격차 완화 정책의 실증 근거\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 3번: AI와 로봇을 로마의 노예 노동에 빗대, 소유한 사람만 올라간다고 주장. 스탠퍼드 연구 인용: AI 노출이 큰 직업에서 22~25세 고용이 13% 감소, 경력자는 줄지 않음\n- 10번: 대졸 청년의 취업난과 AI 노출 직종의 관계를 보여 주는 연구가 있다. 평균 실업률만 보면 연령·직종별 차이를 놓친다\n- 24번: 빌 게이츠: 고용 충격은 과거 기술과 다르다. 한국은행 자료 인용: 줄어든 청년 일자리 28만 5천 개 중 26만 8천 개가 AI 영향이 큰 업종이지만 전부 AI 탓은 아니다. 와튼 실험 인용: AI에 기대 공부한 학생은 AI가 없을 때 성적이 17% 낮았다",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 13710,
+      "start": 1798610752.197813,
+      "end": 1798610774.777399,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "한국의 반도체 제조 역량은 AI 가속기 생산에 필요한 규모를 갖춘 기업으로 삼성전자가 언급될 만큼 강하고, OECD는 해외 CSP가 한국 클라우드 시장에서 큰 점유율과 AI 반도체·AI 역량의 비교우위를 가진다고 평가한다. 다만 확보한 정부·국제기구 자료만으로는 한국의 ‘범용 기초모델’ 사용량·매출·시장점유가 해외 사업자에 높게 의존한다는 부분을 직접 수치로 확인할 수 없었다. 또한 국내 CSP와 국산 AI 반도체를 연결하는 K-Cloud 사업이 진행 중이므로, 의존도가 높다는 표현을 클라우드 전반과 기초모델 전반에 동일하게 확장하면 범위가 넓다.",
+      "support": [
+        {
+          "text": "OECD 문서는 첨단 AI 가속기를 필요한 규모로 생산할 수 있는 기업이 TSMC와 삼성 두 곳이라고 설명한다.",
+          "quote": "He then described the post‑design stages of the semiconductor supply chain, including wafer fabrication and assembly, testing, and packaging. He explained that for cutting‑edge AI accelerators, only two companies globally—TSMC and Samsung— currently have the capability to produce at the necessary scale.",
+          "url": "https://one.oecd.org/document/DAF/COMP/M(2025)3/ANN1/FINAL/en/pdf",
+          "year": 2025
+        },
+        {
+          "text": "OECD에 제출된 한국 경쟁당국 자료는 글로벌 CSP가 한국 클라우드 시장에서 큰 점유율과 인프라·AI 역량상 비교우위를 갖는다고 말한다.",
+          "quote": "Given that global CSPs currently hold a large market share in Korea’s cloud computing market and enjoy a comparative advantage over domestic CSPs in building infrastructure (including AI semiconductors) and expanding AI capabilities necessary for competition,",
+          "url": "https://one.oecd.org/document/DAF/COMP/WD(2025)54/en/pdf",
+          "year": 2025
+        },
+        {
+          "text": "과기정통부는 국내 클라우드의 기술·인프라 경쟁력을 AI 시대 수요에 맞추어 더 강화해야 한다고 밝혔다.",
+          "quote": "However, Korea's overall cloud adoption rate remains low, and its technological and infrastructure competitiveness, as well as its global strategies, need further strengthening to keep pace with the demands of the AI era.",
+          "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1039",
+          "year": null
+        }
+      ],
+      "against": [
+        {
+          "text": "과기정통부의 K-Cloud R&D는 결과물이 특정 한 클라우드 사업자에 의존하지 않도록 설계됐다고 밝힌다.",
+          "quote": "The project is designed to ensure that its outcomes are not dependent on any single cloud provider, but can be widely adopted across Korea’s AI computing infrastructure ecosystem.",
+          "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1114",
+          "year": null
+        },
+        {
+          "text": "K-Cloud R&D에는 네이버클라우드·NHN·SK텔레콤 등 국내 AI 컴퓨팅 인프라 사업자가 참여한다.",
+          "quote": "In addition, major AI computing infrastructure operators—NAVER Cloud, NHN, and SK Telecom—will participate as partner institutions, forming a united effort across Korea’s entire AI computing value chain.",
+          "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1114",
+          "year": null
+        },
+        {
+          "text": "과기정통부는 국산 AI 반도체를 개발해 데이터센터에 적용하는 K-Cloud 정책을 추진한다고 밝혔다.",
+          "quote": "The 'K-Cloud Project' is a policy to strengthen domestic cloud competitiveness by developing world-class ultra-high-speed and low-power domestic AI semiconductors and applying them to data centers.",
+          "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&mPid=2&bbsSeqNo=42&nttSeqNo=827",
+          "year": null
+        }
+      ],
+      "missing": "공식·원자료에서 한국 내 AWS·마이크로소프트·구글 등의 정확한 클라우드 시장점유율, 국내외 범용 기초모델의 이용량·매출·API 사용 비중을 찾지 못했다. 따라서 ‘해외 기초모델 의존도’의 수준과, K-Cloud 및 국내 사업자가 실제로 의존도를 얼마나 낮췄는지는 이 자료만으로 정량 판정할 수 없다.",
+      "leads": "과기정통부의 2024년 국내 클라우드 산업 실태조사 결과는 국내 클라우드 전체 매출이 9.26조 원, 전년 대비 25.2% 증가했다고 제시한다(https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=53130&fileOrd=3).",
+      "dropped": [],
+      "idx": 3,
+      "title": "한국 AI 생태계의 해외 의존도",
+      "kind": "주장 검증",
+      "claim": "한국은 반도체와 제조 역량이 강하지만, 대규모 클라우드와 범용 기초모델에서는 해외 사업자 의존도가 높다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 반도체와 제조 역량이 강하지만, 대규모 클라우드와 범용 기초모델에서는 해외 사업자 의존도가 높다.\n[지시] 한국의 반도체·AI 인프라·클라우드·기초모델 현황을 정부, 시장조사, 기업 및 국제기구 자료로 확인하라. 해외 클라우드와 모델의 사용·시장점유·핵심 투입요소 의존을 검증하고, 국내 사업자와 정부 프로젝트가 의존도를 실질적으로 낮추고 있다는 반대 근거도 함께 평가하라.\n[다루지 않을 범위] 어느 국내외 기업을 지원하거나 특정 기술을 구매해야 한다는 정책·투자 권고는 하지 않는다.\n[다른 워커가 맡은 과제] AI 자원의 국가·기업 집중도, AI 도입에 따른 기업 간 생산성 격차, AI의 직종·경력별 노동시장 영향, 개인의 AI 활용 역량과 성과, 격차 완화 정책의 실증 근거\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 5번: AI 기업이 최고 성능 모델을 누구에게 줄지 고르면서 'AI 계급화'가 시작됐다. 한국은 반도체라는 협상 카드와 현금이 있어 따라갈 수 있다",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 15,
+      "tokens": 9236,
+      "start": 1798610752.198098,
+      "end": 1798610774.954203,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "판단 보류",
+      "reason": "이번 조사에서는 업무 실험·현장 연구·교육 연구의 원문을 도구로 확보하지 못했다. 따라서 초보자의 향상, 전문성·검증 능력의 효과, 과의존으로 인한 성과 저하를 동일한 기준으로 대조해 결론낼 근거가 부족하다.",
+      "support": [],
+      "against": [],
+      "missing": "검색 도구가 관련 검색어에 대해 결과를 반환하지 않아, 서로 다른 기관의 원자료에서 인용문과 주소를 확보하지 못했다. 특히 AI 사용 경험·도메인 전문성·검증 능력을 분리해 측정한 업무 실험 또는 현장 연구와, 자동화 편향·과의존으로 인한 오류를 측정한 연구의 원문 근거가 필요하다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 4,
+      "title": "개인의 AI 활용 역량과 성과",
+      "kind": "주장 검증",
+      "claim": "AI 도구를 단순히 사용할 수 있는 능력보다 도메인 전문성으로 결과를 검증·수정·책임 있게 활용하는 능력이 개인의 생산성 향상에 더 중요하다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 도구를 단순히 사용할 수 있는 능력보다 도메인 전문성으로 결과를 검증·수정·책임 있게 활용하는 능력이 개인의 생산성 향상에 더 중요하다.\n[지시] 업무 실험, 현장 연구, 교육 연구를 통해 AI 사용 경험, 도메인 전문성, 검증 능력이 성과와 오류에 각각 어떤 영향을 주는지 조사하라. 초보자가 AI로 더 큰 향상을 얻었다는 결과와 과의존·자동화 편향으로 성과가 저하된 근거를 함께 검토해 판정하라.\n[다루지 않을 범위] 특정 자격증·강의·직업으로의 전환을 권하거나 개인별 취업·투자 조언을 하지 않는다.\n[다른 워커가 맡은 과제] AI 자원의 국가·기업 집중도, AI 도입에 따른 기업 간 생산성 격차, AI의 직종·경력별 노동시장 영향, 한국 AI 생태계의 해외 의존도, 격차 완화 정책의 실증 근거\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 8번: 구글 엔지니어의 전망: 2027년 개발자의 본업은 코딩이 아니라 판단과 검토다. 모델보다 도구와 맥락이 중요하다\n- 17번: PyTorch 개발자: 에이전트가 코딩해도 문제 정의, 정리, 전체 구조의 이해는 사람이 맡아야 한다\n- 18번: 애디 오스마니의 글 해설: AI를 작은 일에만 쓰는 것도, 검토 없이 판단까지 넘기는 것도 함정이다. 결과가 그럴듯할수록 확인을 멈추게 된다",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 0,
+      "tokens": 3541,
+      "start": 1798610752.198482,
+      "end": 1798610762.685017,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "사실",
+      "reason": "AI에 직접 대응한 ILO 자료는 생성형 AI 전환 관리에 재교육뿐 아니라 사회보호와 노사대화가 함께 필요하다고 명시한다. 또한 KDI·브루킹스의 디지털 전환 분석은 경쟁정책·디지털 인프라·교육훈련·사회보장 개편을 함께 정책 영역으로 제시한다. 다만 경쟁정책과 공공 인프라 부분은 AI 자체의 사후 효과평가가 아니라 디지털 전환의 유사 사례 근거다.",
+      "support": [
+        {
+          "text": "ILO는 생성형 AI에 따른 전환을 관리하려면 종합적 재교육 프로그램과 사회보호가 함께 필요하다고 말한다.",
+          "quote": "Managing these transitions requires social dialogue between employers and workers, alongside comprehensive reskilling programmes and social protection.",
+          "url": "https://www.ilo.org/sites/default/files/2025-10/DG-IFIs%20Annual%202025_Statement%20by%20Mr%20Gilbert%20F.%20Houngbo%20IMFC.pdf",
+          "year": 2025
+        },
+        {
+          "text": "KDI·브루킹스 분석은 디지털 시대 정책 시사점으로 경쟁정책, 디지털 인프라, 교육·훈련, 노동시장 정책 및 사회보장 시스템 개편을 함께 제시한다.",
+          "quote": "이를 바탕으로 보고서는 디지털 시대의 경쟁정책, 기술확산을 위한 혁신생태계 구축, 디지털 인프라 확충, 기술진보에 발맞춘 교육⋅훈련, 노동시장 정책 및 사회보장 시스템 개편 등 영역별 정책 시사점을 제시",
+          "url": "https://www.kdi.re.kr/share/pressView?bd_no=4128",
+          "year": null
+        },
+        {
+          "text": "KDI·브루킹스 분석은 초고속인터넷과 모바일 네트워크 투자를 통한 디지털 격차 축소를 제시한다.",
+          "quote": "(디지털 인프라 확충) 초고속인터넷, 모바일 네트워크 투자 등을 통한 디지털 격차 축소 제시",
+          "url": "https://www.kdi.re.kr/share/pressView?bd_no=4128",
+          "year": null
+        },
+        {
+          "text": "재교육에 관한 무작위 실험 메타분석은 장기 고용과 연간 세전소득 효과가 긍정적이지만 작다고 요약한다.",
+          "quote": "Here, average impacts are positive but modest: employment rises 1.7 percentage points in years 3–5, and annual pre-tax earnings by roughly $800 per person offered training.",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7426038",
+          "year": 2026
+        }
+      ],
+      "against": [
+        {
+          "text": "OECD는 기존 노동력이 AI 도입 변화에 준비되도록 업스킬링·리스킬링 계획이 필수적이라고 평가한다.",
+          "quote": "Upskilling and reskilling initiatives are essential to ensure the existing workforce is well-prepared for the changes brought about by AI adoption.",
+          "url": "https://www.oecd.org/en/publications/bridging-the-ai-skills-gap_66d0702e-en.html",
+          "year": 2026
+        },
+        {
+          "text": "재교육 메타분석은 평균 효과가 작지만 고용과 소득에서 긍정적이라고 보고한다.",
+          "quote": "Here, average impacts are positive but modest: employment rises 1.7 percentage points in years 3–5, and annual pre-tax earnings by roughly $800 per person offered training.",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7426038",
+          "year": 2026
+        }
+      ],
+      "missing": "AI로 발생한 노동시장 격차에 대해 경쟁정책 또는 공공 디지털 인프라가 격차를 실제로 얼마나 줄였는지를 인과적으로 평가한 한국 자료는 찾지 못했다. 해당 두 축의 근거는 KDI·브루킹스의 디지털 전환 정책 제안이며, AI 직접 효과평가가 아니다. 재교육 효과의 정량 근거도 AI로 해고·전직한 집단에 한정된 연구가 아니라 산업국가의 보조 직업훈련 일반에 대한 메타분석이다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 5,
+      "title": "격차 완화 정책의 실증 근거",
+      "kind": "주장 검증",
+      "claim": "AI로 인한 노동시장 격차를 줄이기 위해서는 재교육만으로는 부족하며, 사회안전망·경쟁정책·공공 인프라를 함께 설계해야 한다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI로 인한 노동시장 격차를 줄이기 위해서는 재교육만으로는 부족하며, 사회안전망·경쟁정책·공공 인프라를 함께 설계해야 한다.\n[지시] AI에 직접 관련된 정책 평가가 있으면 우선 사용하고, 부족하면 자동화·디지털 전환의 유사 사례를 명확히 구분해 사용하라. 재교육의 고용·임금 효과와 한계, 사회안전망·경쟁정책·공공 디지털 인프라의 격차 완화 효과를 뒷받침하거나 반박하는 근거를 찾아 주장 전체를 판정하라.\n[다루지 않을 범위] 한국 정부가 반드시 채택해야 할 세부 제도 설계나 재원 규모는 다루지 않는다.\n[다른 워커가 맡은 과제] AI 자원의 국가·기업 집중도, AI 도입에 따른 기업 간 생산성 격차, AI의 직종·경력별 노동시장 영향, 한국 AI 생태계의 해외 의존도, 개인의 AI 활용 역량과 성과\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 2번: 유발 하라리: 착취당하는 것보다 쓸모없어지는 것이 더 나쁘며 '무용 계급'이 생긴다. 기본소득은 나라 간 분배 문제를 풀지 못한다. 한국은행 보고서 인용: 국내 일자리의 51%가 AI의 큰 영향권, 27%는 대체·소득 감소 고위험군",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 10651,
+      "start": 1798610752.2143822,
+      "end": 1798610773.145087,
+      "problems": [],
+      "loose_numbers": []
+    }
+  ],
+  "review_note": "모든 기획 질문은 해당 주장 카드에서 직접 판정됐으며, 드러난 불확실성은 이미 조사한 주장을 표현할 때의 한계로 반영하면 되므로 같은 주장을 다시 조사하는 과제는 만들지 않는다.",
+  "findings": [],
+  "result": {
+    "answer": "AI 격차는 최첨단 모델 개발과 연구개발 투자가 소수 기업·국가에 집중된 수준까지 진행됐지만, 공개가중치 모델과 폐쇄형 모델의 성능 격차가 줄었고 경쟁 구도의 향방도 아직 확정되지 않았다.[1] 생산성·고용·임금 효과는 기업의 보완자산과 직종에 따라 달라질 가능성이 있으나, 어느 집단이 일관되게 더 큰 이득이나 손실을 본다고 단정할 근거는 부족하다.[2][3] 한국은 AI 가속기 제조 역량과 국내 인프라 사업 기반을 갖췄지만, 해외 CSP의 우위 및 기초모델 의존 수준은 이 자료만으로 정량 확정할 수 없으므로, 재교육을 사회보호·경쟁정책·디지털 인프라와 함께 설계하는 접근이 필요하다.[4][6]",
+    "strategies": [
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "AI 전환 교육을 사회보호와 연계해 설계한다.",
+        "reason": "ILO는 생성형 AI 전환 관리에 재교육과 사회보호가 함께 필요하다고 제시한다. 재교육의 장기 고용·소득 효과는 긍정적이지만 작다는 근거도 있어 단일 수단으로 보기 어렵다.",
+        "refs": [
+          6
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "경쟁정책·디지털 인프라·교육훈련·사회보장 개편을 하나의 전환 정책 묶음으로 추진한다.",
+        "reason": "KDI·브루킹스 분석은 이 정책 영역들을 함께 제시하며, 디지털 인프라 투자를 통한 격차 축소도 제안한다. 다만 경쟁정책과 공공 인프라의 AI 직접 효과는 이 자료에서 인과적으로 확인되지 않았다.",
+        "refs": [
+          6
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "국내 AI 컴퓨팅 인프라와 국산 AI 반도체의 데이터센터 적용 사업을 지속한다.",
+        "reason": "국내 사업자가 참여하는 K-Cloud 사업과 국산 AI 반도체의 데이터센터 적용 정책이 진행되고 있다. 해외 CSP의 우위는 지적됐지만, 해외 기초모델 의존 수준은 정량적으로 확정되지 않았다.",
+        "refs": [
+          4
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "자신의 직종에서 AI 도입 이후의 업무·고용·임금 변화를 지속적으로 확인한다.",
+        "reason": "생성형 AI의 노동시장 영향은 직종별로 균일하지 않다는 근거가 있다. 반면 청년·고노출 직업에 대한 뚜렷한 인과효과는 확인되지 않아, 일률적 전망에 의존하기 어렵다.",
+        "refs": [
+          3
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "직무 변화에 맞춘 업스킬링 또는 리스킬링 계획을 세운다.",
+        "reason": "OECD는 기존 노동력이 AI 도입 변화에 대비하도록 업스킬링·리스킬링 계획이 필수적이라고 평가한다. 다만 개인의 도메인 전문성이나 검증 능력이 AI 활용 성과에 더 중요하다는 주장은 이번 자료에서 판단 보류다.",
+        "refs": [
+          6,
+          5
+        ],
+        "uncertain": false
+      }
+    ],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "최첨단 모델 개발은 산업에 90% 이상 집중되고, 2025년 주목할 만한 모델 수는 미국 59개·중국 35개·한국 8개로 소수 국가에 집중돼 있다. UNCTAD도 2022년 100개 기업이 AI 연구개발의 40%를 투자했고, 그 가운데 중국 외 개발도상국 소재 기업은 없었다고 집계한다. 다만 공개가중치 모델의 성능 격차가 1.70%까지 줄었다는 반대 근거도 있어, 활용·배포 단계의 접근 장벽까지 같은 속도로 고착됐다고 단정할 수는 없다.",
+        "support": [
+          {
+            "text": "2025년 산업계가 주목할 만한 AI 모델의 90% 이상을 생산했다.",
+            "quote": "Industry produced over 90% of notable AI models in 2025, but the most capable models are now the least transparent.",
+            "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development#site-main",
+            "year": 2026
+          },
+          {
+            "text": "2025년 주목할 만한 AI 모델은 미국 59개, 중국 35개, 한국 8개였다.",
+            "quote": "Historically, the United States has produced the largest in total output numbers, followed by China. This pattern continued in 2025 as the United States led with the release of 59 notable AI models, China with 35, and South Korea with 8.",
+            "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf",
+            "year": 2026
+          },
+          {
+            "text": "2022년 100개 기업이 AI 연구개발의 40%를 투자했으며, 중국을 제외하면 개발도상국 소재 기업은 없었다.",
+            "quote": "But AI development is highly concentrated. Just 100 companies funded 40% of research and development (R&D) in 2022. None of them are based in developing countries except China. The United States and China account for about 33% of AI publications and 60% of AI patents.",
+            "url": "https://www.unctad.org/publication/technology-and-innovation-report-2025",
+            "year": 2025
+          },
+          {
+            "text": "AI는 데이터 의존 기술이어서 기업 규모가 AI 도입의 중요한 예측요인이다.",
+            "quote": "Firm size is a more important predictor of adoption for data-dependent technologies than for cloud computing and IoT technologies.",
+            "url": "https://www.oecd.org/en/publications/oecd-digital-economy-outlook-2024-volume-1_a1689dc5-en/full-report/component-7.html",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "2025년 2월 기준 선도 공개가중치 모델과 폐쇄가중치 모델의 Chatbot Arena 성능 격차는 1.70%까지 좁혀졌다.",
+            "quote": "In particular, open-weight models are catching up. The performance gap between leading open-weight models and their\n\nclosed-weight counterparts has narrowed to 1.70% on the Chatbot Arena leaderboard as of February 2025 (see Figure 5).",
+            "url": "https://hai.stanford.edu/assets/files/hai-ai-index-2025-policy-highlights.pdf",
+            "year": 2025
+          },
+          {
+            "text": "OECD는 생성형 AI 경쟁의 전개를 판단하기에는 아직 이르다고 본다.",
+            "quote": "It is too early to say how competition will develop in generative AI, but there appear to be some risks to competition that warrant attention.",
+            "url": "https://one.oecd.org/document/DAF/COMP(2024)2/en/pdf",
+            "year": 2024
+          }
+        ],
+        "missing": "이번에 확인한 원자료에는 글로벌 클라우드 시장에서 미국 빅테크 몇 곳이 차지하는 정확한 점유율이나, 중소기업·저소득국의 최첨단 GPU·클라우드 실제 이용률을 같은 기준으로 제시한 최신 통계가 없었다. 따라서 ‘클라우드가 소수 미국 빅테크에 집중’이라는 세부 표현과 저소득국의 접근 격차는 정성적 보고서 수준을 넘어 수치로는 이 카드에서 확정하지 않았다. 한국어 원자료도 확보하지 못했다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 0,
+        "title": "AI 자원의 국가·기업 집중도",
+        "kind": "주장 검증",
+        "claim": "최첨단 AI에 필요한 대규모 연산자원, 클라우드, 기초모델은 소수의 미국 빅테크와 국가에 집중되어 있다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 최첨단 AI에 필요한 대규모 연산자원, 클라우드, 기초모델은 소수의 미국 빅테크와 국가에 집중되어 있다.\n[지시] 최신 신뢰할 만한 통계와 보고서로 AI 컴퓨팅, 클라우드, 주요 기초모델 개발의 집중도를 확인하고, 중소기업·저소득국의 접근 격차를 보여 주는 근거와 집중이 완화되고 있다는 반대 근거를 함께 찾아 판정하라.\n[다루지 않을 범위] 한국의 개별 정책 제안, 노동시장 효과, 특정 기업 투자 평가는 다루지 않는다.\n[다른 워커가 맡은 과제] AI 도입에 따른 기업 간 생산성 격차, AI의 직종·경력별 노동시장 영향, 한국 AI 생태계의 해외 의존도, 개인의 AI 활용 역량과 성과, 격차 완화 정책의 실증 근거\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 5번: AI 기업이 최고 성능 모델을 누구에게 줄지 고르면서 'AI 계급화'가 시작됐다. 한국은 반도체라는 협상 카드와 현금이 있어 따라갈 수 있다",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 9409,
+        "start": 1798610752.197063,
+        "end": 1798610772.934516,
+        "problems": [],
+        "loose_numbers": [
+          "2"
+        ]
+      },
+      {
+        "verdict": "과장",
+        "reason": "기업 차원의 OECD 자료는 AI의 성과 실현에 업무흐름 통합·재조직과 보완자산 투자가 필요하다고 지적하고, 기존 디지털기술의 기업 미시증거도 숙련 부족에서 효과가 약하고 생산성이 높은 기업에서 더 강하다고 보고한다. 그러나 이것만으로 데이터·자본·숙련 인력을 이미 가진 기업이 언제나 더 큰 AI 생산성 이득을 얻는다고 단정할 수는 없다. 무작위 현장실험에서는 생성형 AI가 신입·저숙련 상담원에게 더 큰 성과 향상을 보인 사례도 있다.",
+        "support": [
+          {
+            "text": "OECD는 AI 생산성 이득이 기업의 업무흐름 통합·생산 재조직·보완자산 투자에 시간이 걸릴 수 있다고 설명한다.",
+            "quote": "Realising these gains may take time as firms experiment with integrating AI into their workflows, reorganise production and invest in complementary assets.",
+            "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+            "year": 2026
+          },
+          {
+            "text": "OECD의 EU 기업 미시증거는 디지털기술 효과가 생산성이 높은 기업에서 더 강하고 숙련 인력 부족이 있을 때 더 약하다고 보고한다.",
+            "quote": "They also tend to be stronger for more productive firms and weaker in presence of skill shortages, which may relate to the complementarities between digital technologies and other forms of capital (e.g. skills, organisation, or intangibles). As a result, digital technologies may have contributed to the growing dispersion in productivity performance across firms.",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/02/digitalisation-and-productivity-in-search-of-the-holy-grail-firm-level-empirical-evidence-from-eu-countries_a3e5982a/5080f4b6-en.pdf",
+            "year": 2019
+          },
+          {
+            "text": "NBER 무작위 현장실험은 66개 기업의 지식노동자를 대상으로 기존 업무 앱에 통합된 생성형 AI 접근을 무작위 배정했다.",
+            "quote": "We present evidence from a field experiment across 66 firms and 7,137 knowledge workers. Workers were randomly selected to access a generative AI tool integrated into applications they already used at work for email, meetings, and writing.",
+            "url": "https://www.nber.org/system/files/working_papers/w33795/w33795.pdf",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "고객지원 업무의 현장연구에서는 생성형 AI 사용 시 신입·저숙련 상담원의 성과 개선이 평균보다 더 컸다.",
+            "quote": "연구 결과, 상담원들은 생성형 AI를 사용함으로써 평균적으로 시간당 14% 더 많은 문제를 해결할 수 있었습니다. 신입 및 저숙련 상담원의 경우, 34% 개선된 결과를 보였습니다.",
+            "url": "https://www.samsungsds.com/kr/insights/generative-ai-excellence.html",
+            "year": null
+          },
+          {
+            "text": "NBER의 66개 기업 실험에서 실제 사용 처치군은 매주 이메일에 쓰는 시간이 줄고 정규시간 외 업무시간도 줄었다.",
+            "quote": "In the second half of the 6-month experiment, the 80% of treated workers who used this tool spent two fewer hours on email each week and reduced their time working outside of regular hours.",
+            "url": "https://www.nber.org/system/files/working_papers/w33795/w33795.pdf",
+            "year": 2025
+          }
+        ],
+        "missing": "인용한 OECD 자료는 AI 자체의 기업 규모별 인과효과를 식별한 연구가 아니라 디지털기술 일반의 기업 미시증거를 포함한다. 확보한 무작위 현장실험도 참여 기업 간 규모·데이터·자본 보유 수준별 생산성 효과를 공개 비교하지 않는다. 중소기업이 대기업보다 동등하거나 더 큰 기업 단위 생산성 이득을 얻었는지를 직접 검증한 원자료는 찾지 못했다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 1,
+        "title": "AI 도입에 따른 기업 간 생산성 격차",
+        "kind": "주장 검증",
+        "claim": "AI 도입의 생산성 이득은 데이터·자본·숙련 인력 같은 보완 자산을 이미 가진 기업에 더 크게 돌아간다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 도입의 생산성 이득은 데이터·자본·숙련 인력 같은 보완 자산을 이미 가진 기업에 더 크게 돌아간다.\n[지시] 기업 단위의 실증 연구와 대표적 현장실험을 찾아 AI 도입 효과가 기업 규모, 디지털 역량, 데이터·인력 보유에 따라 달라지는지 검증하라. 평균 효과만으로 결론내리지 말고, 중소기업도 동등하거나 더 큰 이득을 본 근거도 조사하라.\n[다루지 않을 범위] 국가 간 AI 주권, 개인의 임금 변화, 한국 특정 산업의 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 자원의 국가·기업 집중도, AI의 직종·경력별 노동시장 영향, 한국 AI 생태계의 해외 의존도, 개인의 AI 활용 역량과 성과, 격차 완화 정책의 실증 근거\n[관련 영상] 없음",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 11001,
+        "start": 1798610752.197551,
+        "end": 1798610770.941201,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "직종별 생성형 AI 노출도와 노동시장 결과가 균일하지 않다는 점은 한국 고용보험 자료 연구에서 확인된다. 그러나 청년·초급자 고용 감소를 생성형 AI의 인과효과로 볼 만한 뚜렷한 증거는 공식 분석에서 확인되지 않았고, 고노출 직업의 고용·채용·임금 효과도 유의하지 않다는 반대 결과가 있어, 경력·숙련도별 고용·임금 효과의 방향과 크기가 이미 확정됐다는 식의 주장은 근거보다 강하다.",
+        "support": [
+          {
+            "text": "생성형 AI는 젊은 세대와 여성 근로자가 주로 종사하는 지식·서비스 산업에서 더 큰 영향을 보였고, 생성형 AI 노출 직종에서는 임금 상승이 나타났다.",
+            "quote": "임금근로자 전수에 가까운 고용보험 자료를 활용해 두 지수에 따른 직업 및 노동자의 특성을 분석한 결과 전통적 AI는 중고령 노동자와 기술 중심 산업(제조업, 건설업)에 높은 영향을 미친 반면, 생성형 AI는 젊은 세대와 여성 근로자가 주로 종사하는 지식 및 서비스 중심 산업(교육, 정보통신)에 더 큰 영향을 미치는 것으로 나타났다. 다음으로 본 연구는 전통적 AI와 생성형 AI의 노동시장에서의 효과를 분석하기 위해 고용 및 임금 변화와 AI 노출 정도의 관계를 장기차분모형을 활용하여 추정하였다. 또한 추정에 있어 전통적 자동화 기술의 영향을 통제하여 AI 기술의 독립적 효과를 평가하였다. [...] 분석 결과, 전통적 AI 기술은 고용 감소와 연관되었으나, 생성형 AI 기술에서는 고용감소효과가 관측되지 않았다. 오히려 생성형 AI 기술에 노출된 직종의 경우 타 직종과 비교해 임금이 상승하는 것으로 나타나 기술 도입 초기 단계에서는 노동생산성을 보완하는 방식으로 작동하였음을 시사한다.",
+            "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003234495",
+            "year": 2025
+          },
+          {
+            "text": "미국 자료 연구는 AI 노출 직업에서 임금 상승을 추정했지만, 구인과 총고용에서는 유의한 효과를 찾지 못했다.",
+            "quote": "We also estimate the effects of Generative AI exposure on several labor market outcomes, finding small effects on wages in more exposed occupations since the November 2022 public release of ChatGPT while finding no significant effects in job openings or total jobs. [...] Using monthly LightCast job posting data and annual BLS OES wage data, we find that more AI-exposed occupations experienced statistically significant wage gains, while employment and job postings show little change.",
+            "url": "https://static1.squarespace.com/static/5db66111f991e52a4912a9cb/t/696dc7e7ca427048b9b5c1d1/1768802279070/The_Labor_Market_Effects_of_GenAI.pdf",
+            "year": 2026
+          }
+        ],
+        "against": [
+          {
+            "text": "국회예산정책처 분석에서는 화이트칼라 청년 고용·채용의 상대적 감소가 AI 노출도에 따라 더 커지는 관계가 없었고, 산업별 경기 변동이 가능한 설명으로 제시됐다.",
+            "quote": "2022년 ChatGPT 출시 이후 2026년 상반기까지 사무직·전문직 등 화이트칼라 직종의 20대 청년 고용과 채용은 기능직·생산직 등에 비해 더 빠르게 감소하였으나, 화이트칼라 직업군 내에서는 생성형 AI에 대한 노출도가 높을수록 청년 고용·채용이 더 크게 감소하는 관계가 나타나지 않았다.\n\n－ 생성형 AI로 인한 대체가 진행중이라면 노출도가 높은 직업에서 더 큰 감소가 관측되어야 하나, 그러한 단조적 관계는 확인되지 않았다.\n\n◦ 일부 화이트칼라 직업에서 청년 고용과 채용이 상대적으로 감소한 것은 팬데믹 이후 산업별 경기 변동 등으로 설명 가능하여 생성형 AI의 인과적 영향으로 단정하기 어렵다.\n\n◦ 고노출 직업군의 임금 수준에 대해서도 생성형 AI의 유의한 영향은 발견되지 않았다.\n\n◦ 분석에는 임금근로자 전수자료에 가까운 고용보험 통계 등을 활용하였으며, 생성형 AI의 영향과 혼동될 수 있는 산업별 경기 요인과 직업별 추세 차이를 고려한 계량분석을 수행하였다.",
+            "url": "https://www.nabo.go.kr/ko/notice/releasesView.do?key=2507040045&idx=9436",
+            "year": 2026
+          },
+          {
+            "text": "같은 국회 분석은 청년으로 대상을 좁혀도 고노출 직업의 고용·채용·임금에 뚜렷한 인과효과를 발견하지 못했다.",
+            "quote": "분석 결과 AI 고노출 직업의 고용과 채용 및 임금에 대한 생성형 AI의 뚜렷한 인과적 영향은 발견되지 않았다. 이는 분석 대상을 AI발 고용 충격에 특히 취약하다고 여겨지는 20대 청년으로 한정해도 마찬가지였다. 화이트칼라 직업군의 청년 고용과 채용은ChatGPT가 출시된 2022년 말 이후 생산직·기능직 등 육체노동 중심 직업군보다 더 가파르게 하락한 것이 사실이나, 화이트칼라 직업군 내에서는 노출도가 높을수록 고용 또는 채용이 더 크게 감소하는 관계가 나타나지 않았다. 일부 화이트칼라 직업에서 청년고용과 채용이 상대적으로 감소한 것은 팬데믹 이후 산업별 경기 변동 등으로 설명 가능하여 생성형 AI의 인과적 영향으로 단정하기 어렵다. 고노출 직업의 임금수준에 대해서도 생성형 AI의 유의한 영향은 발견되지 않았다.",
+            "url": "https://nsp.nanet.go.kr/plan/subject/detail.do?nationalPlanControlNo=PLAN0000067614",
+            "year": 2026
+          }
+        ],
+        "missing": "신입·초급자와 경력자를 동일한 개인·기업 자료에서 직접 비교하고, 기업의 실제 AI 도입 시점·구조조정·경기 충격을 함께 식별해 고용과 임금의 인과효과를 추정한 한국 원자료는 찾지 못했다. 영상에서 언급된 스탠퍼드의 22~25세 고노출 직업 고용 감소 수치도 원논문 또는 연구기관 원문을 확보하지 못해 근거로 채택하지 않았다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 2,
+        "title": "AI의 직종·경력별 노동시장 영향",
+        "kind": "주장 검증",
+        "claim": "생성형 AI의 노동시장 영향은 모든 노동자에게 동일하지 않으며, 직종·숙련도·경력에 따라 고용과 임금에 미치는 방향과 크기가 다르다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI의 노동시장 영향은 모든 노동자에게 동일하지 않으며, 직종·숙련도·경력에 따라 고용과 임금에 미치는 방향과 크기가 다르다.\n[지시] 최근 고용·임금·채용공고·업무수행 자료를 사용한 연구를 찾아 AI 노출과 실제 노동시장 결과를 구분해 검증하라. 특히 신입·초급자와 경력자, 고노출 직무와 저노출 직무의 차이를 확인하고, 경기·기업 구조조정 등 AI 외 요인을 통제한 한계도 제시하라.\n[다루지 않을 범위] AI가 전체 일자리를 반드시 순감한다는 식의 장기 예측이나 개인별 진로 조언은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 자원의 국가·기업 집중도, AI 도입에 따른 기업 간 생산성 격차, 한국 AI 생태계의 해외 의존도, 개인의 AI 활용 역량과 성과, 격차 완화 정책의 실증 근거\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 3번: AI와 로봇을 로마의 노예 노동에 빗대, 소유한 사람만 올라간다고 주장. 스탠퍼드 연구 인용: AI 노출이 큰 직업에서 22~25세 고용이 13% 감소, 경력자는 줄지 않음\n- 10번: 대졸 청년의 취업난과 AI 노출 직종의 관계를 보여 주는 연구가 있다. 평균 실업률만 보면 연령·직종별 차이를 놓친다\n- 24번: 빌 게이츠: 고용 충격은 과거 기술과 다르다. 한국은행 자료 인용: 줄어든 청년 일자리 28만 5천 개 중 26만 8천 개가 AI 영향이 큰 업종이지만 전부 AI 탓은 아니다. 와튼 실험 인용: AI에 기대 공부한 학생은 AI가 없을 때 성적이 17% 낮았다",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 13710,
+        "start": 1798610752.197813,
+        "end": 1798610774.777399,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "한국의 반도체 제조 역량은 AI 가속기 생산에 필요한 규모를 갖춘 기업으로 삼성전자가 언급될 만큼 강하고, OECD는 해외 CSP가 한국 클라우드 시장에서 큰 점유율과 AI 반도체·AI 역량의 비교우위를 가진다고 평가한다. 다만 확보한 정부·국제기구 자료만으로는 한국의 ‘범용 기초모델’ 사용량·매출·시장점유가 해외 사업자에 높게 의존한다는 부분을 직접 수치로 확인할 수 없었다. 또한 국내 CSP와 국산 AI 반도체를 연결하는 K-Cloud 사업이 진행 중이므로, 의존도가 높다는 표현을 클라우드 전반과 기초모델 전반에 동일하게 확장하면 범위가 넓다.",
+        "support": [
+          {
+            "text": "OECD 문서는 첨단 AI 가속기를 필요한 규모로 생산할 수 있는 기업이 TSMC와 삼성 두 곳이라고 설명한다.",
+            "quote": "He then described the post‑design stages of the semiconductor supply chain, including wafer fabrication and assembly, testing, and packaging. He explained that for cutting‑edge AI accelerators, only two companies globally—TSMC and Samsung— currently have the capability to produce at the necessary scale.",
+            "url": "https://one.oecd.org/document/DAF/COMP/M(2025)3/ANN1/FINAL/en/pdf",
+            "year": 2025
+          },
+          {
+            "text": "OECD에 제출된 한국 경쟁당국 자료는 글로벌 CSP가 한국 클라우드 시장에서 큰 점유율과 인프라·AI 역량상 비교우위를 갖는다고 말한다.",
+            "quote": "Given that global CSPs currently hold a large market share in Korea’s cloud computing market and enjoy a comparative advantage over domestic CSPs in building infrastructure (including AI semiconductors) and expanding AI capabilities necessary for competition,",
+            "url": "https://one.oecd.org/document/DAF/COMP/WD(2025)54/en/pdf",
+            "year": 2025
+          },
+          {
+            "text": "과기정통부는 국내 클라우드의 기술·인프라 경쟁력을 AI 시대 수요에 맞추어 더 강화해야 한다고 밝혔다.",
+            "quote": "However, Korea's overall cloud adoption rate remains low, and its technological and infrastructure competitiveness, as well as its global strategies, need further strengthening to keep pace with the demands of the AI era.",
+            "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1039",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "과기정통부의 K-Cloud R&D는 결과물이 특정 한 클라우드 사업자에 의존하지 않도록 설계됐다고 밝힌다.",
+            "quote": "The project is designed to ensure that its outcomes are not dependent on any single cloud provider, but can be widely adopted across Korea’s AI computing infrastructure ecosystem.",
+            "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1114",
+            "year": null
+          },
+          {
+            "text": "K-Cloud R&D에는 네이버클라우드·NHN·SK텔레콤 등 국내 AI 컴퓨팅 인프라 사업자가 참여한다.",
+            "quote": "In addition, major AI computing infrastructure operators—NAVER Cloud, NHN, and SK Telecom—will participate as partner institutions, forming a united effort across Korea’s entire AI computing value chain.",
+            "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1114",
+            "year": null
+          },
+          {
+            "text": "과기정통부는 국산 AI 반도체를 개발해 데이터센터에 적용하는 K-Cloud 정책을 추진한다고 밝혔다.",
+            "quote": "The 'K-Cloud Project' is a policy to strengthen domestic cloud competitiveness by developing world-class ultra-high-speed and low-power domestic AI semiconductors and applying them to data centers.",
+            "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&mPid=2&bbsSeqNo=42&nttSeqNo=827",
+            "year": null
+          }
+        ],
+        "missing": "공식·원자료에서 한국 내 AWS·마이크로소프트·구글 등의 정확한 클라우드 시장점유율, 국내외 범용 기초모델의 이용량·매출·API 사용 비중을 찾지 못했다. 따라서 ‘해외 기초모델 의존도’의 수준과, K-Cloud 및 국내 사업자가 실제로 의존도를 얼마나 낮췄는지는 이 자료만으로 정량 판정할 수 없다.",
+        "leads": "과기정통부의 2024년 국내 클라우드 산업 실태조사 결과는 국내 클라우드 전체 매출이 9.26조 원, 전년 대비 25.2% 증가했다고 제시한다(https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=53130&fileOrd=3).",
+        "dropped": [],
+        "idx": 3,
+        "title": "한국 AI 생태계의 해외 의존도",
+        "kind": "주장 검증",
+        "claim": "한국은 반도체와 제조 역량이 강하지만, 대규모 클라우드와 범용 기초모델에서는 해외 사업자 의존도가 높다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 반도체와 제조 역량이 강하지만, 대규모 클라우드와 범용 기초모델에서는 해외 사업자 의존도가 높다.\n[지시] 한국의 반도체·AI 인프라·클라우드·기초모델 현황을 정부, 시장조사, 기업 및 국제기구 자료로 확인하라. 해외 클라우드와 모델의 사용·시장점유·핵심 투입요소 의존을 검증하고, 국내 사업자와 정부 프로젝트가 의존도를 실질적으로 낮추고 있다는 반대 근거도 함께 평가하라.\n[다루지 않을 범위] 어느 국내외 기업을 지원하거나 특정 기술을 구매해야 한다는 정책·투자 권고는 하지 않는다.\n[다른 워커가 맡은 과제] AI 자원의 국가·기업 집중도, AI 도입에 따른 기업 간 생산성 격차, AI의 직종·경력별 노동시장 영향, 개인의 AI 활용 역량과 성과, 격차 완화 정책의 실증 근거\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 5번: AI 기업이 최고 성능 모델을 누구에게 줄지 고르면서 'AI 계급화'가 시작됐다. 한국은 반도체라는 협상 카드와 현금이 있어 따라갈 수 있다",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 15,
+        "tokens": 9236,
+        "start": 1798610752.198098,
+        "end": 1798610774.954203,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "이번 조사에서는 업무 실험·현장 연구·교육 연구의 원문을 도구로 확보하지 못했다. 따라서 초보자의 향상, 전문성·검증 능력의 효과, 과의존으로 인한 성과 저하를 동일한 기준으로 대조해 결론낼 근거가 부족하다.",
+        "support": [],
+        "against": [],
+        "missing": "검색 도구가 관련 검색어에 대해 결과를 반환하지 않아, 서로 다른 기관의 원자료에서 인용문과 주소를 확보하지 못했다. 특히 AI 사용 경험·도메인 전문성·검증 능력을 분리해 측정한 업무 실험 또는 현장 연구와, 자동화 편향·과의존으로 인한 오류를 측정한 연구의 원문 근거가 필요하다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 4,
+        "title": "개인의 AI 활용 역량과 성과",
+        "kind": "주장 검증",
+        "claim": "AI 도구를 단순히 사용할 수 있는 능력보다 도메인 전문성으로 결과를 검증·수정·책임 있게 활용하는 능력이 개인의 생산성 향상에 더 중요하다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 도구를 단순히 사용할 수 있는 능력보다 도메인 전문성으로 결과를 검증·수정·책임 있게 활용하는 능력이 개인의 생산성 향상에 더 중요하다.\n[지시] 업무 실험, 현장 연구, 교육 연구를 통해 AI 사용 경험, 도메인 전문성, 검증 능력이 성과와 오류에 각각 어떤 영향을 주는지 조사하라. 초보자가 AI로 더 큰 향상을 얻었다는 결과와 과의존·자동화 편향으로 성과가 저하된 근거를 함께 검토해 판정하라.\n[다루지 않을 범위] 특정 자격증·강의·직업으로의 전환을 권하거나 개인별 취업·투자 조언을 하지 않는다.\n[다른 워커가 맡은 과제] AI 자원의 국가·기업 집중도, AI 도입에 따른 기업 간 생산성 격차, AI의 직종·경력별 노동시장 영향, 한국 AI 생태계의 해외 의존도, 격차 완화 정책의 실증 근거\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 8번: 구글 엔지니어의 전망: 2027년 개발자의 본업은 코딩이 아니라 판단과 검토다. 모델보다 도구와 맥락이 중요하다\n- 17번: PyTorch 개발자: 에이전트가 코딩해도 문제 정의, 정리, 전체 구조의 이해는 사람이 맡아야 한다\n- 18번: 애디 오스마니의 글 해설: AI를 작은 일에만 쓰는 것도, 검토 없이 판단까지 넘기는 것도 함정이다. 결과가 그럴듯할수록 확인을 멈추게 된다",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 0,
+        "tokens": 3541,
+        "start": 1798610752.198482,
+        "end": 1798610762.685017,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "사실",
+        "reason": "AI에 직접 대응한 ILO 자료는 생성형 AI 전환 관리에 재교육뿐 아니라 사회보호와 노사대화가 함께 필요하다고 명시한다. 또한 KDI·브루킹스의 디지털 전환 분석은 경쟁정책·디지털 인프라·교육훈련·사회보장 개편을 함께 정책 영역으로 제시한다. 다만 경쟁정책과 공공 인프라 부분은 AI 자체의 사후 효과평가가 아니라 디지털 전환의 유사 사례 근거다.",
+        "support": [
+          {
+            "text": "ILO는 생성형 AI에 따른 전환을 관리하려면 종합적 재교육 프로그램과 사회보호가 함께 필요하다고 말한다.",
+            "quote": "Managing these transitions requires social dialogue between employers and workers, alongside comprehensive reskilling programmes and social protection.",
+            "url": "https://www.ilo.org/sites/default/files/2025-10/DG-IFIs%20Annual%202025_Statement%20by%20Mr%20Gilbert%20F.%20Houngbo%20IMFC.pdf",
+            "year": 2025
+          },
+          {
+            "text": "KDI·브루킹스 분석은 디지털 시대 정책 시사점으로 경쟁정책, 디지털 인프라, 교육·훈련, 노동시장 정책 및 사회보장 시스템 개편을 함께 제시한다.",
+            "quote": "이를 바탕으로 보고서는 디지털 시대의 경쟁정책, 기술확산을 위한 혁신생태계 구축, 디지털 인프라 확충, 기술진보에 발맞춘 교육⋅훈련, 노동시장 정책 및 사회보장 시스템 개편 등 영역별 정책 시사점을 제시",
+            "url": "https://www.kdi.re.kr/share/pressView?bd_no=4128",
+            "year": null
+          },
+          {
+            "text": "KDI·브루킹스 분석은 초고속인터넷과 모바일 네트워크 투자를 통한 디지털 격차 축소를 제시한다.",
+            "quote": "(디지털 인프라 확충) 초고속인터넷, 모바일 네트워크 투자 등을 통한 디지털 격차 축소 제시",
+            "url": "https://www.kdi.re.kr/share/pressView?bd_no=4128",
+            "year": null
+          },
+          {
+            "text": "재교육에 관한 무작위 실험 메타분석은 장기 고용과 연간 세전소득 효과가 긍정적이지만 작다고 요약한다.",
+            "quote": "Here, average impacts are positive but modest: employment rises 1.7 percentage points in years 3–5, and annual pre-tax earnings by roughly $800 per person offered training.",
+            "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7426038",
+            "year": 2026
+          }
+        ],
+        "against": [
+          {
+            "text": "OECD는 기존 노동력이 AI 도입 변화에 준비되도록 업스킬링·리스킬링 계획이 필수적이라고 평가한다.",
+            "quote": "Upskilling and reskilling initiatives are essential to ensure the existing workforce is well-prepared for the changes brought about by AI adoption.",
+            "url": "https://www.oecd.org/en/publications/bridging-the-ai-skills-gap_66d0702e-en.html",
+            "year": 2026
+          },
+          {
+            "text": "재교육 메타분석은 평균 효과가 작지만 고용과 소득에서 긍정적이라고 보고한다.",
+            "quote": "Here, average impacts are positive but modest: employment rises 1.7 percentage points in years 3–5, and annual pre-tax earnings by roughly $800 per person offered training.",
+            "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7426038",
+            "year": 2026
+          }
+        ],
+        "missing": "AI로 발생한 노동시장 격차에 대해 경쟁정책 또는 공공 디지털 인프라가 격차를 실제로 얼마나 줄였는지를 인과적으로 평가한 한국 자료는 찾지 못했다. 해당 두 축의 근거는 KDI·브루킹스의 디지털 전환 정책 제안이며, AI 직접 효과평가가 아니다. 재교육 효과의 정량 근거도 AI로 해고·전직한 집단에 한정된 연구가 아니라 산업국가의 보조 직업훈련 일반에 대한 메타분석이다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 5,
+        "title": "격차 완화 정책의 실증 근거",
+        "kind": "주장 검증",
+        "claim": "AI로 인한 노동시장 격차를 줄이기 위해서는 재교육만으로는 부족하며, 사회안전망·경쟁정책·공공 인프라를 함께 설계해야 한다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI로 인한 노동시장 격차를 줄이기 위해서는 재교육만으로는 부족하며, 사회안전망·경쟁정책·공공 인프라를 함께 설계해야 한다.\n[지시] AI에 직접 관련된 정책 평가가 있으면 우선 사용하고, 부족하면 자동화·디지털 전환의 유사 사례를 명확히 구분해 사용하라. 재교육의 고용·임금 효과와 한계, 사회안전망·경쟁정책·공공 디지털 인프라의 격차 완화 효과를 뒷받침하거나 반박하는 근거를 찾아 주장 전체를 판정하라.\n[다루지 않을 범위] 한국 정부가 반드시 채택해야 할 세부 제도 설계나 재원 규모는 다루지 않는다.\n[다른 워커가 맡은 과제] AI 자원의 국가·기업 집중도, AI 도입에 따른 기업 간 생산성 격차, AI의 직종·경력별 노동시장 영향, 한국 AI 생태계의 해외 의존도, 개인의 AI 활용 역량과 성과\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 2번: 유발 하라리: 착취당하는 것보다 쓸모없어지는 것이 더 나쁘며 '무용 계급'이 생긴다. 기본소득은 나라 간 분배 문제를 풀지 못한다. 한국은행 보고서 인용: 국내 일자리의 51%가 AI의 큰 영향권, 27%는 대체·소득 감소 고위험군",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 10651,
+        "start": 1798610752.2143822,
+        "end": 1798610773.145087,
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 6개",
+    "     1. AI 자원의 국가·기업 집중도",
+    "     2. AI 도입에 따른 기업 간 생산성 격차",
+    "     3. AI의 직종·경력별 노동시장 영향",
+    "     4. 한국 AI 생태계의 해외 의존도",
+    "     5. 개인의 AI 활용 역량과 성과",
+    "     6. 격차 완화 정책의 실증 근거",
+    "   ② 워커 1 [사실] 검색 4, 자막 0, 찬성 4, 반대 2, 버린 근거 0, 21초",
+    "   ② 워커 2 [과장] 검색 4, 자막 0, 찬성 3, 반대 2, 버린 근거 0, 19초",
+    "   ② 워커 3 [과장] 검색 4, 자막 0, 찬성 2, 반대 2, 버린 근거 0, 23초",
+    "   ② 워커 4 [과장] 검색 4, 자막 0, 찬성 3, 반대 3, 버린 근거 0, 23초",
+    "   ② 워커 5 [판단 보류] 검색 4, 자막 0, 찬성 0, 반대 0, 버린 근거 0, 10초",
+    "   ② 워커 6 [사실] 검색 4, 자막 0, 찬성 4, 반대 2, 버린 근거 0, 21초",
+    "③ 점검  다시 맡김 0개, 새 과제 0개 | 모든 기획 질문은 해당 주장 카드에서 직접 판정됐으며, 드러난 불확실성은 이미 조사한 주장을 표현할 때의 한계로 반영하면 되므로 같은 주장을 다시 조사하는 과제는 만들지 않는다.",
+    "④ 종합  주장 6개, 전략 5개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798610723.3059578,
+      "end": 1798610752.196036
+    },
+    {
+      "name": "review",
+      "start": 1798610774.9548318,
+      "end": 1798610794.706506
+    },
+    {
+      "name": "synthesize",
+      "start": 1798610794.707307,
+      "end": 1798610808.980073
+    }
+  ],
+  "stats": {
+    "tokens": 76822,
+    "seconds": 85.7,
+    "calls": {
+      "search_web": 24,
+      "read_video": 0
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-terra",
+      "used": [
+        "gpt-5.6-terra"
+      ]
+    }
+  }
+}

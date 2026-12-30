@@ -1,0 +1,5 @@
+[server]
+address = "localhost"   # 다른 기기에서 접속해 API 비용을 쓰지 못하게 한다
+
+[browser]
+gatherUsageStats = false

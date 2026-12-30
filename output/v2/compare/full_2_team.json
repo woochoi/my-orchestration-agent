@@ -1,0 +1,1247 @@
+{
+  "question": "AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?",
+  "plan_reason": "질문은 AI 격차의 현재 규모와 한국·개인의 준비를 함께 묻는다. 노동시장·접근성·한국의 기술 기반·개인 활용·정책 대응처럼 서로 다른 자료가 필요한 여섯 가지 검증으로 나눴다.",
+  "checks": [
+    "생성형 AI의 생산성 이득과 사용 기회는 노동자·기업의 숙련·자본·직무에 따라 실제로 얼마나 불균등하게 분포하는가?",
+    "AI 확산 이후 한국의 청년·신입 일자리 감소는 AI 노출이 큰 업종에 특히 집중됐으며, AI가 원인이라고 볼 근거는 어느 정도인가?",
+    "한국은 AI 반도체·제조 역량을 가졌더라도 최첨단 AI 모델과 클라우드 컴퓨팅에서는 해외 기업에 크게 의존하는가?",
+    "한국의 공공·민간 데이터 품질, 표준화, 컴퓨팅 인프라는 AI 활용을 넓히는 데 병목인가?",
+    "개인이 AI를 활용하되 결과를 검증하는 방식이 AI를 쓰지 않거나 무비판적으로 의존하는 방식보다 실제 성과와 역량 유지에 유리한가?",
+    "재교육·사회안전망·경쟁정책 같은 대응책이 AI 전환으로 생기는 격차를 줄인다는 실증 근거가 있는가?"
+  ],
+  "wants_strategy": true,
+  "tasks": [
+    {
+      "title": "AI 생산성 이득의 분배",
+      "kind": "주장 검증",
+      "claim": "생성형 AI의 생산성 이득은 모든 노동자와 기업에 고르게 분배되지 않고, AI 활용 역량·보완 자산·직무 조건이 좋은 쪽에 더 집중되고 있다.",
+      "brief": "생성형 AI 도입의 생산성·임금·기업성과 효과를 측정한 최신 연구와 대표성 있는 조사로 이 주장을 판정하라. 숙련 수준, 기업 규모, 직무, AI 접근 비용·데이터·조직 보완투자에 따른 차이를 분리해 보라. 효과가 저숙련자에게 더 크거나 격차가 줄었다는 반대 근거도 함께 찾고, 단기 실험과 실제 사업장 장기 효과를 구분하라.",
+      "exclude": "한국의 청년 고용 변화, 한국의 해외 AI 의존도, 개인 학습 조언, 정책 처방 자체의 당위성은 다루지 않는다.",
+      "videos": []
+    },
+    {
+      "title": "한국 청년 고용과 AI 노출",
+      "kind": "주장 검증",
+      "claim": "최근 한국에서 감소한 청년 일자리는 AI 노출이 높은 업종에 집중돼 있다.",
+      "brief": "한국은행·통계청 등 원자료를 우선해 청년 일자리 감소의 기간, 규모, 연령·업종별 분포와 AI 노출도 산정 방법을 확인하라. 영상에서 인용된 ‘청년 일자리 28만5천 개 감소’ 및 AI 영향 큰 업종 집중이라는 수치의 출처와 의미를 검증하라. 업종 집중이 확인되더라도 AI가 감소의 주원인인지 식별할 수 있는지, 경기·인구·산업구조·채용 관행 같은 대안 설명을 평가하라.",
+      "exclude": "세계 전체의 AI 실업 전망, 개별 기업의 해고 사례, AI가 미래에 모든 일자리를 없앤다는 예측은 다루지 않는다.",
+      "videos": [
+        10,
+        11,
+        24
+      ]
+    },
+    {
+      "title": "한국 AI 공급망의 해외 의존",
+      "kind": "주장 검증",
+      "claim": "한국은 최첨단 AI 서비스에 필요한 핵심 기반모델과 클라우드 GPU 컴퓨팅을 해외 기업에 크게 의존하고 있다.",
+      "brief": "한국에서 쓰이는 기반모델, AI 클라우드·GPU 공급, 자체 모델·국산 컴퓨팅 역량의 최신 자료를 찾아 의존도의 실태를 판정하라. 공공·민간을 구분하고, 국내 통신사·플랫폼·연구기관의 모델 및 데이터센터 역량이 이 주장에 주는 반대 또는 완화 근거도 검토하라. ‘크게’의 기준과 자료 한계를 명시하라.",
+      "exclude": "반도체 산업의 수익성이나 특정 기업·종목 평가, 소버린 AI를 해야 한다는 정책 권고는 다루지 않는다.",
+      "videos": [
+        1,
+        5
+      ]
+    },
+    {
+      "title": "한국 AI 도입의 데이터·인프라 병목",
+      "kind": "주장 검증",
+      "claim": "한국 공공부문의 데이터 표준화와 품질 관리 부족은 AI 활용 확대의 실질적 병목이다.",
+      "brief": "정부 감사·정책 문서, 국제 비교, 현장 사례와 연구를 통해 공공 데이터의 표준·메타데이터·상호운용성·품질·접근 절차가 AI 도입을 제약한다는 근거를 검증하라. 이미 개선된 분야와, 데이터보다 조달·규제·인력·보안이 더 큰 제약이라는 반대 근거도 조사하라. 민간 전체에 일반화하지 말고 공공부문 주장으로 판정하라.",
+      "exclude": "한국의 기반모델·GPU 해외 의존, 민간 플랫폼 경쟁력, 특정 행정 AI 사업의 도입 찬반은 다루지 않는다.",
+      "videos": [
+        22
+      ]
+    },
+    {
+      "title": "개인 AI 활용과 검증 역량",
+      "kind": "주장 검증",
+      "claim": "AI 결과를 검증하며 활용하는 사람은 AI에 무비판적으로 의존하는 사람보다 과업 성과와 AI 없이 수행하는 능력에서 더 나은 결과를 보인다.",
+      "brief": "교육·지식노동·코딩 등에서 AI 사용 방식, 검증·설명·반복 피드백·능동적 학습이 성과와 역량 유지에 미치는 영향을 실험 및 현장 연구로 검증하라. AI를 쓰지 않은 집단과의 비교, 단기 산출 향상과 장기 학습·판단력의 차이를 구분하라. 자동 검증 도구가 인간의 직접 검토를 대체할 수 있다는 근거도 포함하라.",
+      "exclude": "어떤 직업을 선택해야 하는지, 창업·투자 조언, 한국 노동시장 전체의 고용 전망은 다루지 않는다.",
+      "videos": [
+        17,
+        18,
+        21,
+        23,
+        24
+      ]
+    },
+    {
+      "title": "격차 완화 정책의 실증 효과",
+      "kind": "주장 검증",
+      "claim": "AI로 인한 노동시장 전환기에 재교육과 소득보전 정책은 영향을 받는 노동자의 고용·소득 손실을 완화할 수 있다.",
+      "brief": "AI에 국한된 증거가 부족하면 자동화·디지털 전환·실직자 전환 정책의 인과평가를 포함해, 재교육·임금보험·실업급여·전직지원·현금이전의 고용과 소득 효과를 검증하라. 평균 효과뿐 아니라 저숙련·청년·중장년의 차이, 재교육 실패·낙인·재정 비용 같은 반대 근거를 함께 평가하라. ‘완화’가 장기적 격차 해소와 같은 뜻은 아님을 명확히 하라.",
+      "exclude": "특정 제도를 한국에 반드시 도입해야 한다는 권고, 재원 조달 방식, 국가 간 AI 경쟁력 평가는 다루지 않는다.",
+      "videos": [
+        2,
+        6
+      ]
+    },
+    {
+      "title": "한국 민간부문 데이터 준비도의 AI 활용 병목 여부",
+      "kind": "주장 검증",
+      "claim": "한국 민간기업의 데이터 품질 및 표준화 부족은 AI 활용 확대의 실질적 병목이다.",
+      "brief": "한국 민간기업을 대상으로 데이터 품질·상호운용성·표준화 부족이 AI 도입 또는 확산을 실제로 제약한다는 근거와, 다른 제약(인력·비용·규제·컴퓨팅)보다 데이터 문제가 중요하지 않거나 개선됐다는 반대 근거를 함께 확인하라.",
+      "exclude": "공공부문 데이터 표준화 문제는 주장 4가 다뤘으므로 제외한다. 해외 기반모델·클라우드 GPU 의존도는 주장 3이 다뤘으므로 제외한다.",
+      "videos": []
+    }
+  ],
+  "todo": [],
+  "fixes": {
+    "1": "확인된 출처가 2곳보다 적다 (지금: repository.kli.re.kr). 다른 기관의 자료를 더한다"
+  },
+  "round": 2,
+  "cards": [
+    {
+      "verdict": "과장",
+      "reason": "기업 차원에서는 중소기업의 도입·활용 격차와 보완적 기술·자산 투자 필요성이 확인되어, 이득이 자동으로 고르게 실현된다고 보기 어렵다. 다만 노동자 차원에서 ‘AI 활용 역량·숙련이 좋은 쪽’에 이득이 더 집중된다는 일반화는 실제 대규모 사업장 연구와 맞지 않는다. 고객지원 업무에서는 오히려 초보·저숙련 노동자의 생산성 향상이 가장 컸으므로, 효과는 숙련도 자체보다 과업이 잘 정의돼 있는지와 도구가 업무에 어떻게 통합되는지에 좌우된다고 보는 편이 타당하다.",
+      "support": [
+        {
+          "text": "OECD는 생성형 AI의 생산성 잠재력을 실현하려면 특히 중소기업의 더 넓은 도입과 노동자 기술 및 기타 보완 자산 투자가 필요하다고 본다.",
+          "quote": "Generative AI in particular shows promise as a general-purpose technology, but its potential has yet to be fully realised. Maximising aggregate productivity will require not just broader adoption, particularly among SMEs, but also \n\ncomplementary investments in workers’ skills and other assets that enable firms to realise the full benefits \n\nof AI.",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/12/ai-adoption-by-small-and-medium-sized-enterprises_9c48eae6/426399c1-en.pdf",
+          "year": 2025
+        },
+        {
+          "text": "온라인 소매업 현장실험 연구는 생성형 AI의 매출 효과가 업무흐름별로 검출되지 않는 경우부터 증가하는 경우까지 달랐다고 보고한다.",
+          "quote": "We document three main findings. First, most GenAI deployments generate economically significant gains, though the effects vary across workflows—from no detectable impact to increases of up to 16.3% in sales, with the largest improvements observed in customer service and search applications.",
+          "url": "https://ar5iv.labs.arxiv.org/html/2510.12049",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "NBER의 실제 고객지원 사업장 단계적 도입 연구에서는 생성형 AI 접근이 평균 생산성을 높였지만, 효과는 초보·저숙련 노동자에게 가장 컸고 고경력·고숙련 노동자에게는 미미했다.",
+          "quote": "We study the staggered introduction of a generative AI-based conversational assistant using data from 5,179 customer support agents. Access to the tool increases productivity, as measured by issues resolved per hour, by 14 percent on average, with the greatest impact on novice and low-skilled workers, and minimal impact on experienced and highly skilled workers.",
+          "url": "https://www.nber.org/system/files/working_papers/w31161/revisions/w31161.rev0.pdf",
+          "year": 2023
+        },
+        {
+          "text": "OECD도 과업이 잘 정의되고 범위가 제한된 경우에는 경험·기술이 적은 개인이 생성형 AI로 더 큰 이득을 얻는 경향이 있다고 정리한다.",
+          "quote": "For instance, individuals with less experience or fewer skills tend to benefit more from generative AI’s capabilities when tasks are well-defined and bounded. In such cases, AI can help provide guidance and structure, thereby possibly bridging productivity gaps and enhancing overall performance.",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/the-effects-of-generative-ai-on-productivity-innovation-and-entrepreneurship_da1d085d/b21df222-en.pdf",
+          "year": 2025
+        }
+      ],
+      "missing": "제시된 신뢰도 높은 원자료만으로는 생성형 AI 도입이 임금을 숙련·기업 규모별로 어떻게 바꾸었는지, 또는 장기적인 기업 수익·고용 성과가 보완투자 수준별로 어떻게 갈렸는지를 판정하기 어렵다. 인용한 NBER 연구는 한 고객지원 사업장의 실제 단계적 도입 연구이고, 온라인 소매업 연구는 6개월 현장실험 사전논문이므로 전 산업·장기 효과로 일반화할 수 없다. 한국어 자료도 검색했지만 이 판정에 쓸 수 있는 국내 원자료 전문을 확보하지 못했다.",
+      "dropped": [],
+      "idx": 0,
+      "title": "AI 생산성 이득의 분배",
+      "kind": "주장 검증",
+      "claim": "생성형 AI의 생산성 이득은 모든 노동자와 기업에 고르게 분배되지 않고, AI 활용 역량·보완 자산·직무 조건이 좋은 쪽에 더 집중되고 있다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI의 생산성 이득은 모든 노동자와 기업에 고르게 분배되지 않고, AI 활용 역량·보완 자산·직무 조건이 좋은 쪽에 더 집중되고 있다.\n[지시] 생성형 AI 도입의 생산성·임금·기업성과 효과를 측정한 최신 연구와 대표성 있는 조사로 이 주장을 판정하라. 숙련 수준, 기업 규모, 직무, AI 접근 비용·데이터·조직 보완투자에 따른 차이를 분리해 보라. 효과가 저숙련자에게 더 크거나 격차가 줄었다는 반대 근거도 함께 찾고, 단기 실험과 실제 사업장 장기 효과를 구분하라.\n[다루지 않을 범위] 한국의 청년 고용 변화, 한국의 해외 AI 의존도, 개인 학습 조언, 정책 처방 자체의 당위성은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 청년 고용과 AI 노출, 한국 AI 공급망의 해외 의존, 한국 AI 도입의 데이터·인프라 병목, 개인 AI 활용과 검증 역량, 격차 완화 정책의 실증 효과\n[관련 영상 번호] 없음",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 10399,
+      "start": 1798609090.933764,
+      "end": 1798609114.42205,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "사실",
+      "reason": "한국은행 분석(2022년 6월~2026년 6월 비교)에서 15~29세 일자리는 28만5천 개 감소했고, 그 감소분 중 26만8천 개(94%)가 AI 고노출 업종에 속했다. 다만 이는 업종별 고용 변화와 AI 노출도의 동시 분포이지, AI가 감소의 주원인이라는 인과추정은 아니다. 한국노동연구원도 인구 효과와 숙박·음식점업·제조업·건설업의 업황 부진을 별도 요인으로 제시한다.",
+      "support": [
+        {
+          "text": "한국노동연구원 보고서는 2025년 상반기 20대 취업자 감소 중 상당 부분이 인구 효과였지만, 고용률도 낮아져 인구 요인만으로 설명할 수는 없다고 분석한다.",
+          "quote": "20대 취업자는 상반기 18.2만 명1) 감소했다. 지난해 하반기에 비해 취업자 감소폭이 늘었다. 취업자 감소 중 상당 부분은 인구 효과(-11.1만 명)에 의한 것이다. 다만, 고용률이 감소하고 있 기 때문에 인구 효과만으로 청년 고용 부진을 설명할 수는 없다.",
+          "url": "https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "한국노동연구원 보고서는 20대 초반의 감소가 숙박·음식점업 업황 부진과 연결됐다고 설명한다.",
+          "quote": "20대 초반 취업자 는 숙박 및 음식점업에서 가장 많이 감소했다. 숙박 및 음식점업 업황 부진이 아르바이트를 포 함한 20대 초반 취업자 감소로 이어졌다.",
+          "url": "https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf",
+          "year": 2025
+        },
+        {
+          "text": "한국노동연구원 보고서는 20대 후반 고용 감소의 큰 부분을 제조업·건설업 업황 부진과 연결했다.",
+          "quote": "20대 후반 취업자는 제조업, 전문ㆍ과학 및 기술서비 72 2025년 8월호 스업, 건설업 순으로 감소폭이 컸다. 제조업, 건설업 업황 부진이 20대 후반 청년 고용에도 영향 을 미쳤다.",
+          "url": "https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf",
+          "year": 2025
+        }
+      ],
+      "missing": "한국은행 원문 이슈노트의 직접 URL·표본·산업별 AI 노출도 계산식은 검색 결과 본문에서 확보하지 못했다. 따라서 ‘고노출’은 AI가 직무를 자동화하거나 보조할 잠재적 노출도이며 실제 AI 도입률이나 AI가 직접 없앤 일자리 수를 뜻하지 않는다. 관측된 업종 집중만으로 AI의 주원인 여부를 식별할 수 없고, 인구 감소, 제조·건설·숙박음식업 경기, 팬데믹 이후 채용 조정, 경력직 선호·내부훈련 축소를 분리하는 인과분석이 필요하다.",
+      "dropped": [
+        {
+          "text": "한국은행 분석을 소개한 영상은 2022년 6월부터 2026년 6월까지 청년 일자리 28만5천 개가 감소했고, 26만8천 개가 AI 고노출 업종에서 감소했다고 말한다.",
+          "quote": "한국은행은 지난 8월 업종마다 인공지능, 즉 AI가 대신하거나 도울 수 있는 업무가 얼마나 많은지를 따져 AI 노출도를 매겼습니다.\n\n그 결과 사라진 청년 일자리 28만5,000개 가운데 26만8,000개 94%가 AI 노출도가 높은 업종에서 나왔습니다.",
+          "url": "https://www.youtube.com/watch?v=alMF5uiMIz4",
+          "year": null,
+          "side": "support",
+          "why": "영상은 판정 근거로 쓰지 않음"
+        },
+        {
+          "text": "한국은행 분석을 소개한 영상은 정보서비스업·출판업·컴퓨터 프로그래밍 및 시스템 관리업·전문서비스업에서 청년 일자리 감소율을 제시한다.",
+          "quote": "업종별로 보면 정보 서비스업에서 청년 일자리가 31.4% 출판업에서 27.4% 4% 줄었습니다. 컴퓨터 프로그래밍과 시스템 관리업은 16.6%, 법률, 회계, 광고 같은 전문 서비스업은 11.6% % 줄었습니다.",
+          "url": "https://www.youtube.com/watch?v=alMF5uiMIz4",
+          "year": null,
+          "side": "support",
+          "why": "영상은 판정 근거로 쓰지 않음"
+        },
+        {
+          "text": "관련 영상은 보고서 내용으로, 기업의 기존 경력직 선호도 청년 고용 변화의 한 요인이라고 말한다.",
+          "quote": "물론 이게 다 AI 때문은 아니에요. 회사들이 원래부터 신입보다 경력자를 찾던 것도 있다고 보고서에 나와요.",
+          "url": "https://www.youtube.com/watch?v=1aAqtKjoZQc",
+          "year": null,
+          "side": "against",
+          "why": "영상은 판정 근거로 쓰지 않음"
+        }
+      ],
+      "idx": 1,
+      "title": "한국 청년 고용과 AI 노출",
+      "kind": "주장 검증",
+      "claim": "최근 한국에서 감소한 청년 일자리는 AI 노출이 높은 업종에 집중돼 있다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 최근 한국에서 감소한 청년 일자리는 AI 노출이 높은 업종에 집중돼 있다.\n[지시] 한국은행·통계청 등 원자료를 우선해 청년 일자리 감소의 기간, 규모, 연령·업종별 분포와 AI 노출도 산정 방법을 확인하라. 영상에서 인용된 ‘청년 일자리 28만5천 개 감소’ 및 AI 영향 큰 업종 집중이라는 수치의 출처와 의미를 검증하라. 업종 집중이 확인되더라도 AI가 감소의 주원인인지 식별할 수 있는지, 경기·인구·산업구조·채용 관행 같은 대안 설명을 평가하라.\n[다루지 않을 범위] 세계 전체의 AI 실업 전망, 개별 기업의 해고 사례, AI가 미래에 모든 일자리를 없앤다는 예측은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 AI 공급망의 해외 의존, 한국 AI 도입의 데이터·인프라 병목, 개인 AI 활용과 검증 역량, 격차 완화 정책의 실증 효과\n[관련 영상 번호] 10, 11, 24",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 2
+      },
+      "pages": 21,
+      "tokens": 33188,
+      "start": 1798609090.9343219,
+      "end": 1798609115.514888,
+      "problems": [
+        "확인된 출처가 2곳보다 적다 (지금: repository.kli.re.kr). 다른 기관의 자료를 더한다"
+      ],
+      "loose_numbers": [
+        "15",
+        "2022",
+        "2026",
+        "26",
+        "28",
+        "29",
+        "5",
+        "6",
+        "94"
+      ]
+    },
+    {
+      "verdict": "과장",
+      "reason": "해외 의존은 특히 GPU·가속기와 클라우드에서 강하다. KISDI 조사 보도에서 해외 의존도는 반도체·가속기 4.93, 클라우드 4.33, AI 모델 4.00으로 모두 ‘높음’(4점 이상)으로 집계됐고, 2024년 국내 SaaS 기업의 IaaS 지출 중 외국산 비중도 74.4%였다. 다만 이 수치들은 각각 기술스택 평가와 SaaS 기업의 IaaS 지출이라는 한정된 기준이며, 한국 전체의 기반모델 사용량·GPU 연산량을 직접 측정한 것은 아니다. 국내 기업·공공 인프라가 실제 모델과 GPU 클러스터를 운영하므로, 한국이 핵심 기반모델과 클라우드 GPU를 일률적으로 ‘크게 의존한다’고 단정하면 국내 역량과 공공·민간의 구분을 지운 과장이다.",
+      "support": [
+        {
+          "text": "KISDI 조사 보도는 반도체·가속기, 클라우드, AI 모델의 해외 의존도 점수가 모두 4점 이상이라고 전한다.",
+          "quote": "Overseas dependence was tallied in the order of semiconductors and accelerators (4.93), development platforms and frameworks (4.81), system software (4.50), networks (4.43), cloud (4.33) and AI models (4.00). Six stacks, excluding data infrastructure and solutions (3.00) and application software (2.88), recorded \"high\" overseas dependence at 4 points or above.",
+          "url": "https://www.digitaltoday.co.kr/en/view/61912/ai-full-stack-self-reliance-illusion-model-cloud-investment-realistic",
+          "year": null
+        },
+        {
+          "text": "2024년 국내 SaaS 기업의 IaaS 지출액에서 외국산 비중은 74.4%였다고 과기정통부 수치가 인용됐다.",
+          "quote": "과학기술정보통신부에 따르면 2024년 기준 국내 클라우드 소프트웨어(SaaS) 기업들의 인프라 서비스(IaaS) 지출액 중 외국산 비중은 74.4%에 달했다.",
+          "url": "https://www.khan.co.kr/article/202606182022025/amp",
+          "year": 2024
+        },
+        {
+          "text": "공정위 정책보고서 소개는 해외 CSP가 AI 인프라와 기능 확장 역량에서 국내 CSP보다 상대 우위이고, 해외 빅테크가 기반모델 시장을 선도한다고 설명한다.",
+          "quote": "AI 사업에 필요한 AI 반도체 등 인프라 구축과 AI 기능 확장 역량 등에서 해외CSP가 국내 CSP보다 상대적 우위에 있다고 평가됩니다.\n\n다. 기반모델\n\n사업자 역량에 따라 기반모델을 직접 개발하거나 타 사업자의 기반모델을 이용합니다. 구글, OpenAI와 같은 해외 빅테크 기업들이 시장을 선도하고 있으나, 네이버, 카카오 등 국내 기업도 참여하고 있습니다.",
+          "url": "https://www.hwawoo.com/kor/insights/newsletter/12585?currentPage=1",
+          "year": null
+        }
+      ],
+      "against": [],
+      "missing": "‘크게’는 여기서 (1) KISDI식 5점 척도에서 4점 이상인 높은 해외 의존, 또는 (2) 해당 범위인 국내 SaaS 기업 IaaS 지출의 외국산 비중 74.4% 이상으로만 조작적으로 판단했다. 한국 전체(공공·민간 합계)의 GPT·Claude·Gemini 등 해외 기반모델 사용 점유율, 국내 모델 사용 점유율, 국내외 CSP별 AI GPU 연산량·매출·GPU 보유량을 같은 기준으로 비교한 최신 공식 통계는 찾지 못했다. 또한 국가 AI 데이터센터의 GPU는 국내에서 운영되지만 인용된 장비는 NVIDIA H100이므로, ‘국내 컴퓨팅 운영 역량’은 보여도 GPU 원천기술의 해외 의존을 반박하지는 않는다.",
+      "dropped": [
+        {
+          "text": "국가 AI 데이터센터는 H100 GPU 304장, 20PF 가속기와 22PB 스토리지로 국내 기업·공공기관·연구소·대학 등의 초거대 AI 연구개발을 지원했다.",
+          "quote": "이번 사업에 ‘엔비디아(NVIDIA) H100 GPU’ 304장으로 구성한 20페타플롭스(이하 PF) 수준의 가속기와 총 22페타바이트(이하 PB)에 달하는 저장공간이 쓰인다. 이를 바탕으로 대형언어모델(Large Language Model, LLM)부터 소형언어모델(sLM)까지 초거대 AI 모델 연구개발을 특화 지원할 계획이다.\n\n모집 대상은 초거대 AI 모델을 활용해 제품 및 서비스를 연구·개발하고자 하는 국내 기업, 공공기관, 연구소, 대학교, 협‧단체 등이 해당한다.",
+          "url": "https://inside.nhn.com/news/628",
+          "year": 2024,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        },
+        {
+          "text": "정부 계획은 국내 공공·민간 GPU 자원을 활용하고, 국가 AI컴퓨팅센터를 중심으로 GPU 1만장 확보를 추진한다고 명시한다.",
+          "quote": "ㅇ 국가AI역량 강화방안(안)\n\n관계부처 합동\n\n##### Ⅳ 세부 추진 과제\n\n전략1 AI컴퓨팅 인프라 확충 ㅇ (국가적 확충) 즉시→단기→중장기 3단계에 걸친 마스터플랜 이행 ➊ (즉시) 국내 공공·민간 GPU 자원(광주AI데이터센터, 민간클라우드 등) 활용 확대 → 당장의 시급한 A",
+          "url": "https://outlook.stpi.niar.org.tw/pdfview/tdop/4b11410095cbc2bf019657847b3e4605",
+          "year": null,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        },
+        {
+          "text": "공정위 정책보고서 소개는 네이버·카카오 등 국내 기업도 기반모델 시장에 참여하고, 네이버클라우드·KT클라우드·NHN클라우드도 CSP로 경쟁한다고 설명한다.",
+          "quote": "아마존 웹서비스(AWS), MS Azure, 구글 등 해외 CSP 및 네이버클라우드, KT클라우드, NHN클라우드 등 국내 CSP 가 시장에 참여하여 경쟁 중입니다.\n\n다. 기반모델\n\n사업자 역량에 따라 기반모델을 직접 개발하거나 타 사업자의 기반모델을 이용합니다. 구글, OpenAI와 같은 해외 빅테크 기업들이 시장을 선도하고 있으나, 네이버, 카카오 등 국내 기업도 참여하고 있습니다.",
+          "url": "https://www.hwawoo.com/kor/insights/newsletter/12585?currentPage=1",
+          "year": null,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 2,
+      "title": "한국 AI 공급망의 해외 의존",
+      "kind": "주장 검증",
+      "claim": "한국은 최첨단 AI 서비스에 필요한 핵심 기반모델과 클라우드 GPU 컴퓨팅을 해외 기업에 크게 의존하고 있다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 최첨단 AI 서비스에 필요한 핵심 기반모델과 클라우드 GPU 컴퓨팅을 해외 기업에 크게 의존하고 있다.\n[지시] 한국에서 쓰이는 기반모델, AI 클라우드·GPU 공급, 자체 모델·국산 컴퓨팅 역량의 최신 자료를 찾아 의존도의 실태를 판정하라. 공공·민간을 구분하고, 국내 통신사·플랫폼·연구기관의 모델 및 데이터센터 역량이 이 주장에 주는 반대 또는 완화 근거도 검토하라. ‘크게’의 기준과 자료 한계를 명시하라.\n[다루지 않을 범위] 반도체 산업의 수익성이나 특정 기업·종목 평가, 소버린 AI를 해야 한다는 정책 권고는 다루지 않는다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 청년 고용과 AI 노출, 한국 AI 도입의 데이터·인프라 병목, 개인 AI 활용과 검증 역량, 격차 완화 정책의 실증 효과\n[관련 영상 번호] 1, 5",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 13310,
+      "start": 1798609090.934746,
+      "end": 1798609119.886532,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "사실",
+      "reason": "한국 공공부문에 한정하면, NIA의 정책 분석은 한국의 AI-ready 공공데이터 정책이 국제 기준상 표준화·거버넌스 측면에서 초기 단계라고 평가했고, OECD의 한국 디지털정부 검토도 데이터 발견 가능성 및 접근·공유의 법적 준수 지원 등을 실무 장벽으로 지목한다. 다만 이것이 유일하거나 언제나 가장 큰 병목은 아니다. OECD는 기술인력, 규제·제도 조정, 위험회피 등도 함께 제약한다고 보며, 정부의 품질인증·AI 데이터 품질관리 기준 정비로 개선된 영역도 확인된다.",
+      "support": [
+        {
+          "text": "한국의 AI-ready 공공데이터 정책은 국제 기준과 비교해 표준화·거버넌스·포용성에서 초기 단계라는 분석이 제시됐다.",
+          "quote": "분석 결과, 한국 정책은 긍정적 방향성을 보이나, 국제 기준 대비 표준화 ·거버넌스· 포용성 측면에서 초기 단계에 머물러 있는 것으로 나타난다.",
+          "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=29596&cbIdx=65684",
+          "year": null
+        },
+        {
+          "text": "OECD는 한국 공공부문에서 데이터 발견 가능성과 데이터 접근·공유의 법적 준수 지원 등을 실무 장벽으로 들었다.",
+          "quote": "However, practical barriers remain around data discoverability, support for legal compliance with data access and sharing, outdated laws hindering data sharing, and consistent use of data for service improvement and policy monitoring.",
+          "url": "https://www.oecd.org/en/publications/digital-government-review-of-korea_9defc197-en/full-report/executive-summary_03121096.html",
+          "year": 2025
+        },
+        {
+          "text": "OECD는 정부 AI 도입에서 고품질 데이터의 획득·공유 곤란을 전 부문에 걸친 장벽으로 분류했다.",
+          "quote": "This chapter examines challenges seen in analysed use cases and broader research and analysis. It finds that many government AI initiatives remain in pilots. It highlights common system-wide barriers – skills gaps, difficulties accessing and sharing high-quality data, limited actionable guidance, risk aversion, and weak measurement of results and return on investment.",
+          "url": "https://www.oecd.org/en/publications/2025/06/governing-with-artificial-intelligence_398fa287/full-report/implementation-challenges-that-hinder-the-strategic-use-of-ai-in-government_05cfe2bb.html",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "OECD는 한국이 공공부문 데이터의 전략적 활용에서 세계적으로 선도한다고 평가했다.",
+          "quote": "Korea leads globally in the strategic use of data in the public sector.",
+          "url": "https://www.oecd.org/en/publications/digital-government-review-of-korea_9defc197-en/full-report/executive-summary_03121096.html",
+          "year": 2025
+        },
+        {
+          "text": "행정안전부의 공공데이터 품질인증에서 신청기관 중 최우수 또는 우수 등급을 받은 기관들이 있었다.",
+          "quote": "올해에는 97개 인증 신청기관 중 46개 기관이 최우수, 18개 기관이 우수 등급을 획득하였다.",
+          "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131721",
+          "year": null
+        }
+      ],
+      "missing": "감사원이 특정 공공 AI 사업에서 표준·메타데이터·품질 문제가 AI 도입 지연 또는 실패를 직접 초래했다고 수치로 확인한 공개 원문은 이번 검색 결과에서 확보하지 못했다. 따라서 ‘실질적 병목’은 여러 공통 제약 중 하나라는 의미로만 판정했으며, 조달·규제·인력·보안과 비교해 데이터가 더 큰 제약이라는 서열 판단은 하지 않았다.",
+      "dropped": [
+        {
+          "text": "OECD는 정부 AI 활용의 제약으로 데이터 외에도 기술 부족, 위험회피, 낡은 법·규제 환경, 비용 및 레거시 IT를 열거했다.",
+          "quote": "Governments face a variety of implementation challenges in adopting AI. Some of these challenges span all functions of government, while others appear more acute in certain ones. For instance, nearly all areas struggle with skills gaps and accessing and sharing quality data.\n\n- Inflexible or outdated legal and regulatory environments\n  - High or uncertain costs of AI adoption and scaling\n  - Outdated legacy information technology (IT) systems.",
+          "url": "https://www.oecd.org/en/publications/2025/06/governing-with-artificial-intelligence_398fa287/full-report/implementation-challenges-that-hinder-the-strategic-use-of-ai-in-government_05cfe2bb.html",
+          "year": 2025,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 3,
+      "title": "한국 AI 도입의 데이터·인프라 병목",
+      "kind": "주장 검증",
+      "claim": "한국 공공부문의 데이터 표준화와 품질 관리 부족은 AI 활용 확대의 실질적 병목이다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 공공부문의 데이터 표준화와 품질 관리 부족은 AI 활용 확대의 실질적 병목이다.\n[지시] 정부 감사·정책 문서, 국제 비교, 현장 사례와 연구를 통해 공공 데이터의 표준·메타데이터·상호운용성·품질·접근 절차가 AI 도입을 제약한다는 근거를 검증하라. 이미 개선된 분야와, 데이터보다 조달·규제·인력·보안이 더 큰 제약이라는 반대 근거도 조사하라. 민간 전체에 일반화하지 말고 공공부문 주장으로 판정하라.\n[다루지 않을 범위] 한국의 기반모델·GPU 해외 의존, 민간 플랫폼 경쟁력, 특정 행정 AI 사업의 도입 찬반은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 청년 고용과 AI 노출, 한국 AI 공급망의 해외 의존, 개인 AI 활용과 검증 역량, 격차 완화 정책의 실증 효과\n[관련 영상 번호] 22",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 13601,
+      "start": 1798609090.935241,
+      "end": 1798609114.605131,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "구조화된 활용(질문 스캐폴딩, 응답의 비판적 검증, 성찰·반복 피드백)은 AI를 전혀 쓰지 않는 비교집단보다 일부 사고·글쓰기 성과를 높인 현장 연구가 있다. 반면 ‘검증하며 쓰는 사람’이 무비판 의존자와 비사용자보다 일반적으로, 또 장기적으로 AI 없이 수행하는 능력까지 더 낫다는 직접 실험 근거는 아직 제한적이며, 체계적 문헌검토도 완화 전략 중 실험적으로 평가된 것이 적다고 지적한다. 자동 검증은 결정적·반복적 조건에는 인간 검토를 줄일 수 있지만, 영상의 전문가 설명도 다른 에이전트 검토만으로는 완전히 신뢰할 수 없다고 한정한다.",
+      "support": [
+        {
+          "text": "중학교 3학년 대상 PBL 기반 생성형 AI 질문활동 수업을 현장 적용해 비판적 사고 함양에 유의미한 효과를 확인했다.",
+          "quote": "최종 설계원리는 ‘생성형 AI와의 친숙성’, ‘문제 재정의를 통한 학습 참여 촉진’, ‘학습자중심 학습 환경 조성’, ‘개별화된 탐색’, ‘생성형 AI 윤리적 태도 형성’, ‘질문 스캐폴딩 제공’, ‘비판적 사고력 함양을 위한 질문’, ‘생성형 AI와의 협력적 학습’, ‘생성형 AI 응답에대한 비판적 검증’, ‘비판적 사고 함양을 위한 학습 과정 성찰’의 총 10가지로 구성되며, 각 원리별로 상세지침이 제시되었다. 본 연구에서는 이러한 설계원리를 바탕으로 6단계로구성된 수업 모형을 개발하고 중학교 3학년 학생들에게 적용한 결과, 비판적 사고 함양에 유의미한 효과가 있음을 확인하였다.",
+          "url": "https://kiss.kstudy.com/Detail/Ar?key=4160523",
+          "year": 2025
+        },
+        {
+          "text": "초등 글쓰기 실험에서 ChatGPT-4 피드백 집단은 동료·교사 피드백 통제집단보다 추론과 창의에서 통계적으로 유의한 차이를 보였다.",
+          "quote": "연구는 초등학교 4학년 2개 학급의 총 42명을 대상으로 하고 이를 통제집단과 실험집단으로 구분하였다. 통제집단은 동료 학습자와 교사 피드백을 활용한 수업 프로그램, 실험집단은 생성형 인공지능(ChatGPT4) 기반의 피드백을 활용한 수업 프로그램을 각각 11차시씩 개발하였고, 비판적·창의적 사고역량을 하위 요인 ‘분석’,‘추론’,‘창의’로 구분하여 집단별로 사전/사후 검사를 실시하였다.",
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T17090585",
+          "year": null
+        },
+        {
+          "text": "같은 연구는 AI 피드백 수업이 비교 수업보다 추론과 창의에서 유의한 차이를 보였다고 보고한다.",
+          "quote": "첫째, 생성형 인공지능 기반의 피드백을 활용한 수업 프로그램은 동료 학습자와 교사 피드백을 활용한 수업과 비교하여 비판적·창의적 사고역량의 하위 요인인 ‘추론’, ‘창의’에서 통계적으로 유의한 차이를 보였다. ‘분석’요인의 전체적인 수치에서는 통계적인 차이를 보이지 않았지만, ‘분석’ 요인의 하위 문항 중 ‘작가의 관점이나, 글의 내용에 대하여 옳고, 그름을 판단하는 능력’에서는 유의한 차이가 있었다.",
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T17090585",
+          "year": null
+        }
+      ],
+      "against": [
+        {
+          "text": "117명 영어 에세이 실험의 요약은 ChatGPT 사용자가 글 자체는 가장 많이 개선했지만 더 깊이 배우거나 참여하지는 않았고, 과잉 의존이 비판적 분석과 메타인지 노력을 줄였다고 전한다.",
+          "quote": "For example, in a 2023 experiment , 117 Chinese students wrote and revised English essays with varying levels of support: ChatGPT, a human coach, a checklist, or none. ChatGPT users improved their essays the most but did not learn or engage more deeply. Overreliance on AI led to less critical analysis, reduced motivation, and reduced metacognitive effort.",
+          "url": "https://par.nsf.gov/servlets/purl/10727608",
+          "year": null
+        },
+        {
+          "text": "체계적 문헌검토는 무규제 대체형 과잉의존이 비판적 사고·기술·기억·자율성을 낮춘다고 보고하며, 구조화된 비판적 사용의 효과도 실험평가가 많지 않다고 한정한다.",
+          "quote": "Reported outcomes included reduced critical thinking, skill development, retention, creativity, and autonomy, although structured, critically regulated use could support performance and higher-order thinking. Mitigation strategies emphasised AI literacy, metacognitive instruction, human oversight, process-based assessment, verification, and scaffolding, but few were experimentally evaluated.",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7574738",
+          "year": null
+        }
+      ],
+      "missing": "‘검증하며 활용’ 집단·무비판 의존 집단·AI 비사용 집단을 동시에 무작위 배정하고, AI를 제거한 뒤의 독립 수행능력을 장기 추적한 교육·지식노동·코딩 연구는 확보하지 못했다. 따라서 단기 산출물 개선을 장기 역량 유지 또는 일반적 판단력 향상으로 확대할 수 없다. 자동 검증이 인간의 직접 검토를 완전히 대체한다는 독립적 현장 실증도 찾지 못했으며, 확보된 근거는 계산 동일성처럼 형식화 가능한 조건에서의 자동 검증과 AI 상호검토의 한계에 국한된다.",
+      "dropped": [
+        {
+          "text": "AI 에이전트 산출물은 계산 동일성 검사와 증명 검증처럼 명세가 명확한 경우 자동 검증으로 신뢰를 높일 수 있다.",
+          "quote": "Basically, in training, you can do so-called bitwise-equivalent verification, meaning that you instruct the agent to write an optimization that doesn't change the computation under the hood, so it will produce the same training curve as before. This gives you confidence that, yes, the model is running faster, but it's not doing any different computations. So that's the kind of numerical-based verification.",
+          "url": "https://www.youtube.com/watch?v=UMlQ3gQ24MM",
+          "year": null,
+          "side": "support",
+          "why": "영상은 판정 근거로 쓰지 않음"
+        },
+        {
+          "text": "다른 AI 에이전트에게 검토를 맡기는 방식은 품질을 높일 수 있어도 그 검토가 올바른지 완전히 신뢰할 수 없다는 현업 전문가의 설명이다.",
+          "quote": "The other kind of verification that you can do is to ask another agent to review the result produced by an agent. This is called agent adversarial review. Basically, this is a way to say, \"Let's spend more tokens,\" and then this improves the quality of the output, right? But still, you don't fully trust. You don't really know if the review agent actually did the right review.",
+          "url": "https://www.youtube.com/watch?v=UMlQ3gQ24MM",
+          "year": null,
+          "side": "against",
+          "why": "영상은 판정 근거로 쓰지 않음"
+        }
+      ],
+      "idx": 4,
+      "title": "개인 AI 활용과 검증 역량",
+      "kind": "주장 검증",
+      "claim": "AI 결과를 검증하며 활용하는 사람은 AI에 무비판적으로 의존하는 사람보다 과업 성과와 AI 없이 수행하는 능력에서 더 나은 결과를 보인다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 결과를 검증하며 활용하는 사람은 AI에 무비판적으로 의존하는 사람보다 과업 성과와 AI 없이 수행하는 능력에서 더 나은 결과를 보인다.\n[지시] 교육·지식노동·코딩 등에서 AI 사용 방식, 검증·설명·반복 피드백·능동적 학습이 성과와 역량 유지에 미치는 영향을 실험 및 현장 연구로 검증하라. AI를 쓰지 않은 집단과의 비교, 단기 산출 향상과 장기 학습·판단력의 차이를 구분하라. 자동 검증 도구가 인간의 직접 검토를 대체할 수 있다는 근거도 포함하라.\n[다루지 않을 범위] 어떤 직업을 선택해야 하는지, 창업·투자 조언, 한국 노동시장 전체의 고용 전망은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 청년 고용과 AI 노출, 한국 AI 공급망의 해외 의존, 한국 AI 도입의 데이터·인프라 병목, 격차 완화 정책의 실증 효과\n[관련 영상 번호] 17, 18, 21, 23, 24",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 2
+      },
+      "pages": 22,
+      "tokens": 20195,
+      "start": 1798609090.9357078,
+      "end": 1798609120.075191,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "사실",
+      "reason": "자동화·산업전환으로 실직한 사람을 대상으로 한 인과·실험평가에서, 임금보험은 단기 고용확률과 장기 누적소득을 높였고 일부 재취업 서비스는 고용과 소득을 높였다. 다만 훈련의 효과는 대상·과정에 따라 크게 달라지며, 한국 대졸 청년 표본에서는 취업 효과가 유의하지 않고 임금·직장만족도도 낮았다. 따라서 이는 전환기의 손실을 ‘완화할 수 있다’는 주장에는 부합하지만, 장기 격차를 자동으로 해소한다는 증거는 아니다.",
+      "support": [
+        {
+          "text": "미국 TAA의 임금보험 자격은 단기 고용확률을 높이고 장기 누적소득 증가로 이어졌다.",
+          "quote": "Wage insurance eligibility increases short-run employment probabilities and leads to higher long-run cumulative earnings.",
+          "url": "https://www.dol.gov/index.php/agencies/eta/research/public-use-datasets/taa",
+          "year": null
+        },
+        {
+          "text": "해당 결과에서 장기 소득 증가는 주로 비고용 기간 단축과 관련됐다.",
+          "quote": "We find shorter non-employment durations largely drive increased long-term earnings among workers eligible for wage insurance.",
+          "url": "https://www.dol.gov/index.php/agencies/eta/research/public-use-datasets/taa",
+          "year": null
+        },
+        {
+          "text": "무작위 배정 재취업서비스 평가에서 엘패소 두 지역 여성은 첫해 소득이 더 높고 초기 분기 고용 가능성도 더 높았다.",
+          "quote": "The study found that women who received services at the two El Paso sites earned $987 more and received $193 less in UI benefits in the first year, and were 10 to 20 percentage points more likely to be employed in the first three quarters after entering the program, compared with the control group.",
+          "url": "https://beta.dol.gov/research-data/clear/studies/back-work-testing-reemployment-services-displaced-workers-bloom-1990",
+          "year": 1990
+        },
+        {
+          "text": "한국직업능력연구원 보고서가 정리한 선행연구들에서는 직업훈련 경험이 취업상태·임금·재취업확률·근속기간에 긍정적 효과를 보인 결과가 있다.",
+          "quote": "먼저 훈련 효과를 긍정하는 선행연구는 직업훈련 경험이 취업상태, 임금, 재취업 확률, 근속기간 등에 긍정적 효과가 있음을 보였다.",
+          "url": "https://krivet.re.kr/repository/bitstream/202405/9482/2/P32701_04_fulltext.pdf",
+          "year": 2024
+        }
+      ],
+      "against": [
+        {
+          "text": "실직자 훈련 프로그램 평가는 대체로 훈련 참여자가 비슷한 임금의 재취업을 하는 데 효과가 크지 않았다고 정리된다.",
+          "quote": "The typical result was that the training did not work very well in terms of helping training participants find reemployment at a comparable wage.",
+          "url": "https://docs.iza.org/dp6429.pdf",
+          "year": null
+        },
+        {
+          "text": "한국 대졸 청년의 내일배움카드 참여는 취업에 유의한 효과가 없었고, 참여 집단의 임금수준과 직장만족도도 더 낮았다.",
+          "quote": "분석결과, 대졸 청년의 내일배움카드제 참여는 취업에 통계적으로 유의미한 영향을 미치지 못하는 것으로 나타 났으며, 취업 후 일자리의 질적 지표인 임금수준과 직장만족도에서도 참여집단이 비참여집단에 비해 성과가 낮은 것으로 나타났다.",
+          "url": "https://www.krivet.re.kr/repository/bitstream/202405/9882/2/J12203_01_fulltext.pdf",
+          "year": null
+        },
+        {
+          "text": "같은 재취업서비스 평가에서 남성은 실업급여 수급액 감소 외에 통계적으로 유의한 효과가 없었다.",
+          "quote": "The study also found that men in the treatment groups at all three sites received $143 less in UI benefits than men in the control group, but there were no other statistically significant impacts",
+          "url": "https://beta.dol.gov/research-data/clear/studies/back-work-testing-reemployment-services-displaced-workers-bloom-1990",
+          "year": 1990
+        }
+      ],
+      "missing": "AI로 인해 직업을 잃은 한국 노동자만을 대상으로 재교육·임금보험·실업급여를 인과평가한 원자료는 확인하지 못했다. 또한 이번에 확보한 자료만으로는 각 제도의 재정비용·비용 대비 효과를 한국의 청년·저숙련·중장년별로 비교할 수 없다. 임금보험의 긍정 결과는 미국 TAA 대상자에 관한 것이므로 한국 전체 또는 모든 AI 노출 노동자에게 그대로 일반화할 수 없다.",
+      "dropped": [
+        {
+          "text": "한국 중장년층 훈련 연구의 선행연구 정리에서도 고용보험 적용 양질 일자리 취업으로 성과를 한정하면 훈련 효과가 낮았다는 결과가 있다.",
+          "quote": "남재량(2004)은 Hazard 모형을 이용해 분석한 결과, 고용보험이 적용되는 양질의 일자리로의 취직을 성과로 한정하는 경우 훈련 효과가 저조함을 밝혔다.",
+          "url": "https://krivet.re.kr/repository/bitstream/202405/9482/2/P32701_04_fulltext.pdf",
+          "year": 2024,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 5,
+      "title": "격차 완화 정책의 실증 효과",
+      "kind": "주장 검증",
+      "claim": "AI로 인한 노동시장 전환기에 재교육과 소득보전 정책은 영향을 받는 노동자의 고용·소득 손실을 완화할 수 있다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI로 인한 노동시장 전환기에 재교육과 소득보전 정책은 영향을 받는 노동자의 고용·소득 손실을 완화할 수 있다.\n[지시] AI에 국한된 증거가 부족하면 자동화·디지털 전환·실직자 전환 정책의 인과평가를 포함해, 재교육·임금보험·실업급여·전직지원·현금이전의 고용과 소득 효과를 검증하라. 평균 효과뿐 아니라 저숙련·청년·중장년의 차이, 재교육 실패·낙인·재정 비용 같은 반대 근거를 함께 평가하라. ‘완화’가 장기적 격차 해소와 같은 뜻은 아님을 명확히 하라.\n[다루지 않을 범위] 특정 제도를 한국에 반드시 도입해야 한다는 권고, 재원 조달 방식, 국가 간 AI 경쟁력 평가는 다루지 않는다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 청년 고용과 AI 노출, 한국 AI 공급망의 해외 의존, 한국 AI 도입의 데이터·인프라 병목, 개인 AI 활용과 검증 역량\n[관련 영상 번호] 2, 6",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 13430,
+      "start": 1798609090.941828,
+      "end": 1798609114.685675,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "사실",
+      "reason": "한국은행은 국민연금 가입자 자료와 경제활동인구조사로 2022년 6월~2026년 6월을 분석해, 15~29세 일자리 감소 28.5만 개 중 26.8만 개(94%)가 AI 고노출 업종에서 발생했다고 밝혔다. 따라서 ‘감소가 고노출 업종에 집중됐다’는 분포 주장은 확인된다. 다만 이 수치는 업종별 감소와 추정 노출도를 결합한 관찰 결과이며, AI가 감소의 주원인임을 인과적으로 식별한 결과는 아니다.",
+      "support": [
+        {
+          "text": "한국은행은 2022년 6월부터 2026년 6월까지 청년 고용이 28만5천 명 감소했고, 고노출 업종이 그중 26만8천 명(94%)을 차지했다고 밝혔다.",
+          "quote": "Between June 2022 and June 2026, youth employment fell by 285,000, with high-exposure industries accounting for 268,000, or 94%, of the decline.",
+          "url": "https://www.bok.or.kr/eng/bbs/B0000354/view.do?depth=400409&menuNo=400409&nttId=11064434&oldMenuNo=400007&programType=newsDataEng&relate=Y",
+          "year": 2026
+        },
+        {
+          "text": "한국은행의 앞선 분석은 직업별 AI 노출도를 업종 안의 직업 분포로 가중평균해 업종별 노출도를 산출했다고 설명한다.",
+          "quote": "Felten et al.(2021)의 직업별 AI 노출도를 각 업종(산업중분류) 내 직업별 분포(지역별고용조사 활용)로 가중평균하여 업종별 AI 노출도를 산출했다.",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?nttId=10094423&menuNo=201106",
+          "year": 2025
+        },
+        {
+          "text": "통계청은 2025년 5월 15~29세 청년 인구와 취업자 수가 전년 동월보다 각각 20만 명과 15만 명 줄었다고 발표했다.",
+          "quote": "□ In May 2025, the young population aged 15 to 29 totaled 7.974 million persons, which decreased by 200 thousand persons compared to May 2024.\n\n❍ The labor force participation rate of the young population stood at 49.5%, down 0.8%p year-on-year. [...] ❍ The employed people aged 15 to 29 marked 3.682 million persons, falling by 150 thousand persons year-on-year.",
+          "url": "https://www.kostat.go.kr/boardDownload.es?bid=11735&list_no=438006&seq=1",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "한국은행은 팬데믹기 과잉채용 정상화, 경력직 선호, 사내훈련 약화, 재택근무 확산도 청년 고용 약화에 기여했을 수 있어 AI의 인과효과가 확립되지 않는다고 밝혔다.",
+          "quote": "These patterns do not establish that AI caused the recent weakness in youth employment. The reversal of pandemic-era over-hiring, a growing preference for experienced hires, weaker in-house training and the spread of remote work may all have contributed. Rather than acting as a standalone shock, AI may be accelerating pre-existing changes in hiring and work practices.",
+          "url": "https://www.bok.or.kr/eng/bbs/B0000354/view.do?depth=400409&menuNo=400409&nttId=11064434&oldMenuNo=400007&programType=newsDataEng&relate=Y",
+          "year": 2026
+        },
+        {
+          "text": "한국노동연구원은 2025년 상반기 20대 취업자 감소 가운데 상당 부분이 인구 효과였다고 분석했다.",
+          "quote": "20대 취업자는 상반기 18.2만 명1) 감소했다. 지난해 하반기에 비해 취업자 감소폭이 늘었다. 취업자 감소 중 상당 부분은 인구 효과(-11.1만 명)에 의한 것이다. 다만, 고용률이 감소하고 있 기 때문에 인구 효과만으로 청년 고용 부진을 설명할 수는 없다.",
+          "url": "https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf",
+          "year": 2025
+        },
+        {
+          "text": "한국노동연구원은 20대 초반 취업자 감소를 숙박·음식점업 업황 부진과 연결했다.",
+          "quote": "20대 초반 취업자 는 숙박 및 음식점업에서 가장 많이 감소했다. 숙박 및 음식점업 업황 부진이 아르바이트를 포 함한 20대 초반 취업자 감소로 이어졌다.",
+          "url": "https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf",
+          "year": 2025
+        }
+      ],
+      "missing": "‘28만5천 개’는 전체 청년 취업자 수가 아니라 한국은행이 국민연금 가입자 자료와 경제활동인구조사를 결합해 설정한 2022년 6월~2026년 6월 비교의 일자리 변화 수치다. AI 고노출도는 실제 AI 도입률이나 AI가 직접 없앤 일자리 수가 아니라 직업 과업의 AI 노출 지표를 업종별 직업구성으로 가중평균한 값이다. 업종 집중은 확인되지만, 업종·기업 단위 AI 도입 시점 및 강도와 경기·인구·산업구조·채용관행을 분리한 인과추정 없이는 AI를 주원인으로 단정할 수 없다.",
+      "dropped": [],
+      "idx": 1,
+      "title": "한국 청년 고용과 AI 노출",
+      "kind": "주장 검증",
+      "claim": "최근 한국에서 감소한 청년 일자리는 AI 노출이 높은 업종에 집중돼 있다.",
+      "round": 2,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 최근 한국에서 감소한 청년 일자리는 AI 노출이 높은 업종에 집중돼 있다.\n[지시] 한국은행·통계청 등 원자료를 우선해 청년 일자리 감소의 기간, 규모, 연령·업종별 분포와 AI 노출도 산정 방법을 확인하라. 영상에서 인용된 ‘청년 일자리 28만5천 개 감소’ 및 AI 영향 큰 업종 집중이라는 수치의 출처와 의미를 검증하라. 업종 집중이 확인되더라도 AI가 감소의 주원인인지 식별할 수 있는지, 경기·인구·산업구조·채용 관행 같은 대안 설명을 평가하라.\n[다루지 않을 범위] 세계 전체의 AI 실업 전망, 개별 기업의 해고 사례, AI가 미래에 모든 일자리를 없앤다는 예측은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 AI 공급망의 해외 의존, 한국 AI 도입의 데이터·인프라 병목, 개인 AI 활용과 검증 역량, 격차 완화 정책의 실증 효과, 한국 민간부문 데이터 준비도의 AI 활용 병목 여부\n[관련 영상 번호] 10, 11, 24\n\n[고칠 점] 확인된 출처가 2곳보다 적다 (지금: repository.kli.re.kr). 다른 기관의 자료를 더한다\n[이전 결과] {\"verdict\": \"사실\", \"reason\": \"한국은행 분석(2022년 6월~2026년 6월 비교)에서 15~29세 일자리는 28만5천 개 감소했고, 그 감소분 중 26만8천 개(94%)가 AI 고노출 업종에 속했다. 다만 이는 업종별 고용 변화와 AI 노출도의 동시 분포이지, AI가 감소의 주원인이라는 인과추정은 아니다. 한국노동연구원도 인구 효과와 숙박·음식점업·제조업·건설업의 업황 부진을 별도 요인으로 제시한다.\", \"support\": [{\"text\": \"한국노동연구원 보고서는 2025년 상반기 20대 취업자 감소 중 상당 부분이 인구 효과였지만, 고용률도 낮아져 인구 요인만으로 설명할 수는 없다고 분석한다.\", \"quote\": \"20대 취업자는 상반기 18.2만 명1) 감소했다. 지난해 하반기에 비해 취업자 감소폭이 늘었다. 취업자 감소 중 상당 부분은 인구 효과(-11.1만 명)에 의한 것이다. 다만, 고용률이 감소하고 있 기 때문에 인구 효과만으로 청년 고용 부진을 설명할 수는 없다.\", \"url\": \"https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf\", \"year\": 2025}], \"against\": [{\"text\": \"한국노동연구원 보고서는 20대 초반의 감소가 숙박·음식점업 업황 부진과 연결됐다고 설명한다.\", \"quote\": \"20대 초반 취업자 는 숙박 및 음식점업에서 가장 많이 감소했다. 숙박 및 음식점업 업황 부진이 아르바이트를 포 함한 20대 초반 취업자 감소로 이어졌다.\", \"url\": \"https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf\", \"year\": 2025}, {\"text\": \"한국노동연구원 보고서는 20대 후반 고용 감소의 큰 부분을 제조업·건설업 업황 부진과 연결했다.\", \"quote\": \"20대 후반 취업자는 제조업, 전문ㆍ과학 및 기술서비 72 2025년 8월호 스업, 건설업 순으로 감소폭이 컸다. 제조업, 건설업 업황 부진이 20대 후반 청년 고용에도 영향 을 미쳤다.\", \"url\": \"https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf\", \"year\": 2025}], \"missing\": \"한국은행 원문 이슈노트의 직접 URL·표본·산업별 AI 노출도 계산식은 검색 결과 본문에서 확보하지 못했다. 따라서 ‘고노출’은 AI가 직무를 자동화하거나 보조할 잠재적 노출도이며 실제 AI 도입률이나 AI가 직접 없앤 일자리 수를 뜻하지 않는다. 관측된 업종 집중만으로 AI의 주원인 여부를 식별할 수 없고, 인구 감소, 제조·건설·숙박음식업 경기, 팬데믹 이후 채용 조정, 경력직 선호·내부훈련 축소를 분리하는 인과분석이 필요하다.\"}",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 18449,
+      "start": 1798609142.6611998,
+      "end": 1798609161.5956638,
+      "problems": [],
+      "loose_numbers": [
+        "26",
+        "26.8",
+        "28",
+        "28.5",
+        "5",
+        "6",
+        "8"
+      ]
+    },
+    {
+      "verdict": "과장",
+      "reason": "국내 기업 조사에서 데이터 확보·품질 문제는 AI 도입 애로로 22.8%가 응답했고, 한국 응답 조직의 90%는 AI 프로젝트용 데이터 전처리·정제에 불일치 또는 미흡점이 있다고 답했다. 다만 기업 전반의 ‘실질적 병목’이라고 단정하기에는 별도 기업조사에서 기술 인력 부족이 가장 많은 도입 난관으로 보고됐고, 수출기업 조사에서는 비용과 숙련인력 부족이 상위 장애요인이었다.",
+      "support": [
+        {
+          "text": "SPRi의 2024년 AI융합실태조사에서는 데이터 확보·품질 문제가 AI 도입 애로사항으로 22.8% 응답됐다.",
+          "quote": "(통계 근거) 실제로 국내 기업들은 AI 도입을 가로막는 최대 장애요인으로 기술력 부족이 아닌 ‘데이터 확보 및 품질 문제’를 지목하고 있어 대책 마련이 필요 [...] * 2024년 SPRi AI융합실태조사 결과, AI 도입의 애로사항으로 ‘데이터 확보 및 품질문제’를 응답한 비율이 22.8%",
+          "url": "https://spri.kr/download/23790",
+          "year": 2024
+        },
+        {
+          "text": "Cisco의 한국 응답자 중 90%는 AI 프로젝트 데이터의 전처리·정제에 불일치 또는 미흡점이 있다고 답했다.",
+          "quote": "In fact, 90% of respondents in South Korea acknowledge inconsistencies or shortcomings in the pre-processing and cleaning of data for AI projects. Additionally, 81% report that they feel there is room for improvement in tracking the origins of data.",
+          "url": "https://www.cisco.com/c/dam/m/en_us/solutions/ai/readiness-index/2024-m11/documents/cisco-ai-readiness-index-kr.pdf",
+          "year": 2024
+        },
+        {
+          "text": "신산업 제조업체 1,000개사 대상 산업표준화 실태조사에서 기업들은 AI와 빅데이터를 표준화가 시급한 분야로 꼽았다.",
+          "quote": "□ 4차 산업혁명 시대를 선도하기 위해 표준화가 시급한 분야로 우리 기업들은 ‘인공지능(AI)’과 ‘빅데이터’를꼽았다.표준화활동에어려움을 겪는가장큰이유로대기업과중견기업은 ‘전문성부족’을,중소기업은‘재정적부담’을들었다. ㅇ 산업통상자원부 국가기술표준원(원장 이상훈)은 4차 산업혁명 시대 표준정책 수립을 위해 신산업 분야 제조업체 1,000개 기업과 국민 1,000명을대상으로실시한 ｢산업표준화실태조사｣('20.10~'21.3)결과를 통해이같이밝혔다.",
+          "url": "https://www.motie.go.kr/search/search.do?site=main&kwd=4%EC%B0%A8+%EC%82%B0%EC%97%85+%ED%98%81%EB%AA%85&category=&reSrchFlag=&currentPage=1&detailSearch=true&srchFd=&sort=%24pram.sort&date=&startDate=&endDate=&preCondi=&rowPerPage=10&fdTot=%24param.fdTot&fdTitle=%24param.fdTitle&fdContent=%24param.fdContent&fdFile=%24param.fdFile&fdNotice=%24param.fdNotice",
+          "year": 2021,
+          "given_url": "https://www.motie.go.kr/search/search.do?site=main&kwd=4%EC%B0%A8+%EC%82%B0%EC%97%85+%ED%98%81%EB%AA%85&category=&reSrchFlag=&currentPage=1&detailSearch=true&srchFd=&sort=%24pram.sort&date=&startDate=&endDate=&preCondi=&rowPerPage=10&fdTot=%24param.fdTot&fdTitle=%24param.fdTitle&fdContent=%24param.fdFile&fdNotice=%24param.fdNotice"
+        }
+      ],
+      "against": [
+        {
+          "text": "산업통상자원부가 전국 685개 기업을 대상으로 한 조사에 관한 보도에서, AI 도입 과정의 어려움으로 기술 인력 부족 응답이 가장 많았다고 전했다.",
+          "quote": "AI 도입 과정에서는 기술 인력 부족으로 어려움을 겪었다는 답이 가장 많았습니다. 내부 데이터 부족, 초기 투자 비용 부담, 기술 및 인프라 부족 등도 AI 도입을 어렵게 했던 요인으로 지목됐습니다.\n\n\\[사진 출처 : 게티이미지\\]\n\nAI 활용 기업들은 생산성 향상, 비용 절감, 의사결정 개선 등 실질적 효과를 누리고 있다고 답했습니다.\n\n산업통상자원부가 E컨슈머를 통해 수행한 '산업인프라 및 AI 활용방안 조사' 최종보고서에 따르면 전국 685개 기업을 대상으로 진행한 설문에서 '현재 AI를 사업에 도입해 활용하고 있다'고 응답한 곳은 37.1%로 조사됐습니다.",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8273715",
+          "year": null
+        },
+        {
+          "text": "한국 수출기업 조사에서는 AI 도입의 상위 난관으로 비용 부담과 숙련인력 부족이 제시됐다.",
+          "quote": "Cost burdens and a shortage of skilled personnel were cited as the top hurdles in AI adoption, at 26.1 percent and 25.4 percent, respectively.\n\nKITA noted a lack of refined data and related infrastructure for industrial AI use, and called for a phased approach in fostering the use of AI among exporters.",
+          "url": "https://www.koreaherald.com/article/10504741",
+          "year": null
+        }
+      ],
+      "missing": "기업 전체를 대표하는 동일 조사에서 데이터 품질·표준화·상호운용성과 인력·비용·규제·컴퓨팅을 동일한 문항으로 비교한 원자료는 확인하지 못했다. 상호운용성이 실제 AI 확산을 얼마나 제약하는지에 관한 민간기업 대표 통계도 부족하다.",
+      "dropped": [],
+      "idx": 6,
+      "title": "한국 민간부문 데이터 준비도의 AI 활용 병목 여부",
+      "kind": "주장 검증",
+      "claim": "한국 민간기업의 데이터 품질 및 표준화 부족은 AI 활용 확대의 실질적 병목이다.",
+      "round": 2,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 민간기업의 데이터 품질 및 표준화 부족은 AI 활용 확대의 실질적 병목이다.\n[지시] 한국 민간기업을 대상으로 데이터 품질·상호운용성·표준화 부족이 AI 도입 또는 확산을 실제로 제약한다는 근거와, 다른 제약(인력·비용·규제·컴퓨팅)보다 데이터 문제가 중요하지 않거나 개선됐다는 반대 근거를 함께 확인하라.\n[다루지 않을 범위] 공공부문 데이터 표준화 문제는 주장 4가 다뤘으므로 제외한다. 해외 기반모델·클라우드 GPU 의존도는 주장 3이 다뤘으므로 제외한다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 청년 고용과 AI 노출, 한국 AI 공급망의 해외 의존, 한국 AI 도입의 데이터·인프라 병목, 개인 AI 활용과 검증 역량, 격차 완화 정책의 실증 효과\n[관련 영상 번호] 없음",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 14483,
+      "start": 1798609142.661706,
+      "end": 1798609164.050535,
+      "problems": [],
+      "loose_numbers": []
+    }
+  ],
+  "review_note": "주장 4는 공공부문 데이터에 관한 병목만 판정했고, 주장 3은 해외 클라우드 의존을 다뤘을 뿐 민간부문의 데이터 품질·표준화가 AI 활용의 병목인지에는 직접 판정이 없다.",
+  "result": {
+    "answer": "AI 격차는 이미 기업의 도입·보완투자 여건과 업무의 정의·통합 방식에 따라 생산성 효과가 달라지는 형태로 나타나고 있다. 한국에서는 청년 일자리 감소가 AI 고노출 업종에 집중된 관찰 결과가 있지만, 이를 AI의 직접적·주된 원인으로 단정할 수는 없다. 공공 데이터의 표준화·품질·접근·공유는 실질적 제약인 반면, 민간 데이터 문제가 모든 기업의 가장 큰 병목이라는 판단과 해외 AI 기반에 대한 일률적 의존 평가는 과장이다. [1][2][3][4][7]",
+    "strategies": [
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "공공 데이터의 표준화, 품질관리, 발견 가능성 및 적법한 접근·공유 지원을 함께 정비한다.",
+        "reason": "공공부문에서는 데이터 표준화·거버넌스와 접근·공유 지원의 미비가 AI 활용의 실무 장벽으로 확인됐다. 다만 인력·규제·위험회피도 함께 다뤄야 한다.",
+        "refs": [
+          4
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "중소기업을 중심으로 AI 도입과 함께 노동자 기술 및 업무흐름·데이터 등 보완 자산에 투자한다.",
+        "reason": "생산성 효과는 자동적으로 고르게 발생하지 않으며, 도입 여건과 보완투자 및 업무 통합 방식에 따라 달라진다.",
+        "refs": [
+          1
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "청년 고용 감소가 관찰된 고노출 업종을 대상으로 채용·업종 여건·AI 도입을 분리해 점검한다.",
+        "reason": "고노출 업종으로의 감소 집중은 확인됐지만, 인구·경기·채용관행 등의 영향을 분리하지 못해 AI 인과효과는 확정되지 않았다.",
+        "refs": [
+          2
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "전환 영향을 받는 노동자에게 재교육과 소득보전·재취업 지원을 대상별 효과 평가와 함께 제공한다.",
+        "reason": "일부 임금보험과 재취업서비스는 고용 또는 소득 손실을 완화했지만, 훈련 효과는 대상과 과정에 따라 다르다.",
+        "refs": [
+          6
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "AI를 과업이 명확한 업무에 사용하되, 결과의 근거와 오류 가능성을 직접 검토한다.",
+        "reason": "생성형 AI의 효과는 숙련도만으로 결정되지 않고 과업 정의와 도구 통합에 좌우되며, 구조화된 비판적 활용은 일부 성과 개선과 연결됐다.",
+        "refs": [
+          1,
+          5
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "AI 없이도 핵심 과업을 수행하고 판단하는 연습을 병행한다.",
+        "reason": "AI 사용이 단기 산출물을 개선할 수 있어도, 비판적 분석·메타인지와 장기적 독립 수행능력이 자동으로 높아진다는 직접 근거는 부족하다.",
+        "refs": [
+          5
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "직무 전환 위험이 커진 경우 재교육·재취업·소득보전 제도의 지원 가능성을 확인한다.",
+        "reason": "전환 지원은 고용과 소득 손실을 완화할 수 있으나, 개인의 조건과 프로그램에 따라 효과가 달라진다.",
+        "refs": [
+          6
+        ],
+        "uncertain": false
+      }
+    ],
+    "cards": [
+      {
+        "verdict": "과장",
+        "reason": "기업 차원에서는 중소기업의 도입·활용 격차와 보완적 기술·자산 투자 필요성이 확인되어, 이득이 자동으로 고르게 실현된다고 보기 어렵다. 다만 노동자 차원에서 ‘AI 활용 역량·숙련이 좋은 쪽’에 이득이 더 집중된다는 일반화는 실제 대규모 사업장 연구와 맞지 않는다. 고객지원 업무에서는 오히려 초보·저숙련 노동자의 생산성 향상이 가장 컸으므로, 효과는 숙련도 자체보다 과업이 잘 정의돼 있는지와 도구가 업무에 어떻게 통합되는지에 좌우된다고 보는 편이 타당하다.",
+        "support": [
+          {
+            "text": "OECD는 생성형 AI의 생산성 잠재력을 실현하려면 특히 중소기업의 더 넓은 도입과 노동자 기술 및 기타 보완 자산 투자가 필요하다고 본다.",
+            "quote": "Generative AI in particular shows promise as a general-purpose technology, but its potential has yet to be fully realised. Maximising aggregate productivity will require not just broader adoption, particularly among SMEs, but also \n\ncomplementary investments in workers’ skills and other assets that enable firms to realise the full benefits \n\nof AI.",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/12/ai-adoption-by-small-and-medium-sized-enterprises_9c48eae6/426399c1-en.pdf",
+            "year": 2025
+          },
+          {
+            "text": "온라인 소매업 현장실험 연구는 생성형 AI의 매출 효과가 업무흐름별로 검출되지 않는 경우부터 증가하는 경우까지 달랐다고 보고한다.",
+            "quote": "We document three main findings. First, most GenAI deployments generate economically significant gains, though the effects vary across workflows—from no detectable impact to increases of up to 16.3% in sales, with the largest improvements observed in customer service and search applications.",
+            "url": "https://ar5iv.labs.arxiv.org/html/2510.12049",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "NBER의 실제 고객지원 사업장 단계적 도입 연구에서는 생성형 AI 접근이 평균 생산성을 높였지만, 효과는 초보·저숙련 노동자에게 가장 컸고 고경력·고숙련 노동자에게는 미미했다.",
+            "quote": "We study the staggered introduction of a generative AI-based conversational assistant using data from 5,179 customer support agents. Access to the tool increases productivity, as measured by issues resolved per hour, by 14 percent on average, with the greatest impact on novice and low-skilled workers, and minimal impact on experienced and highly skilled workers.",
+            "url": "https://www.nber.org/system/files/working_papers/w31161/revisions/w31161.rev0.pdf",
+            "year": 2023
+          },
+          {
+            "text": "OECD도 과업이 잘 정의되고 범위가 제한된 경우에는 경험·기술이 적은 개인이 생성형 AI로 더 큰 이득을 얻는 경향이 있다고 정리한다.",
+            "quote": "For instance, individuals with less experience or fewer skills tend to benefit more from generative AI’s capabilities when tasks are well-defined and bounded. In such cases, AI can help provide guidance and structure, thereby possibly bridging productivity gaps and enhancing overall performance.",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/the-effects-of-generative-ai-on-productivity-innovation-and-entrepreneurship_da1d085d/b21df222-en.pdf",
+            "year": 2025
+          }
+        ],
+        "missing": "제시된 신뢰도 높은 원자료만으로는 생성형 AI 도입이 임금을 숙련·기업 규모별로 어떻게 바꾸었는지, 또는 장기적인 기업 수익·고용 성과가 보완투자 수준별로 어떻게 갈렸는지를 판정하기 어렵다. 인용한 NBER 연구는 한 고객지원 사업장의 실제 단계적 도입 연구이고, 온라인 소매업 연구는 6개월 현장실험 사전논문이므로 전 산업·장기 효과로 일반화할 수 없다. 한국어 자료도 검색했지만 이 판정에 쓸 수 있는 국내 원자료 전문을 확보하지 못했다.",
+        "dropped": [],
+        "idx": 0,
+        "title": "AI 생산성 이득의 분배",
+        "kind": "주장 검증",
+        "claim": "생성형 AI의 생산성 이득은 모든 노동자와 기업에 고르게 분배되지 않고, AI 활용 역량·보완 자산·직무 조건이 좋은 쪽에 더 집중되고 있다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI의 생산성 이득은 모든 노동자와 기업에 고르게 분배되지 않고, AI 활용 역량·보완 자산·직무 조건이 좋은 쪽에 더 집중되고 있다.\n[지시] 생성형 AI 도입의 생산성·임금·기업성과 효과를 측정한 최신 연구와 대표성 있는 조사로 이 주장을 판정하라. 숙련 수준, 기업 규모, 직무, AI 접근 비용·데이터·조직 보완투자에 따른 차이를 분리해 보라. 효과가 저숙련자에게 더 크거나 격차가 줄었다는 반대 근거도 함께 찾고, 단기 실험과 실제 사업장 장기 효과를 구분하라.\n[다루지 않을 범위] 한국의 청년 고용 변화, 한국의 해외 AI 의존도, 개인 학습 조언, 정책 처방 자체의 당위성은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 청년 고용과 AI 노출, 한국 AI 공급망의 해외 의존, 한국 AI 도입의 데이터·인프라 병목, 개인 AI 활용과 검증 역량, 격차 완화 정책의 실증 효과\n[관련 영상 번호] 없음",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 10399,
+        "start": 1798609090.933764,
+        "end": 1798609114.42205,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "사실",
+        "reason": "한국은행은 국민연금 가입자 자료와 경제활동인구조사로 2022년 6월~2026년 6월을 분석해, 15~29세 일자리 감소 28.5만 개 중 26.8만 개(94%)가 AI 고노출 업종에서 발생했다고 밝혔다. 따라서 ‘감소가 고노출 업종에 집중됐다’는 분포 주장은 확인된다. 다만 이 수치는 업종별 감소와 추정 노출도를 결합한 관찰 결과이며, AI가 감소의 주원인임을 인과적으로 식별한 결과는 아니다.",
+        "support": [
+          {
+            "text": "한국은행은 2022년 6월부터 2026년 6월까지 청년 고용이 28만5천 명 감소했고, 고노출 업종이 그중 26만8천 명(94%)을 차지했다고 밝혔다.",
+            "quote": "Between June 2022 and June 2026, youth employment fell by 285,000, with high-exposure industries accounting for 268,000, or 94%, of the decline.",
+            "url": "https://www.bok.or.kr/eng/bbs/B0000354/view.do?depth=400409&menuNo=400409&nttId=11064434&oldMenuNo=400007&programType=newsDataEng&relate=Y",
+            "year": 2026
+          },
+          {
+            "text": "한국은행의 앞선 분석은 직업별 AI 노출도를 업종 안의 직업 분포로 가중평균해 업종별 노출도를 산출했다고 설명한다.",
+            "quote": "Felten et al.(2021)의 직업별 AI 노출도를 각 업종(산업중분류) 내 직업별 분포(지역별고용조사 활용)로 가중평균하여 업종별 AI 노출도를 산출했다.",
+            "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?nttId=10094423&menuNo=201106",
+            "year": 2025
+          },
+          {
+            "text": "통계청은 2025년 5월 15~29세 청년 인구와 취업자 수가 전년 동월보다 각각 20만 명과 15만 명 줄었다고 발표했다.",
+            "quote": "□ In May 2025, the young population aged 15 to 29 totaled 7.974 million persons, which decreased by 200 thousand persons compared to May 2024.\n\n❍ The labor force participation rate of the young population stood at 49.5%, down 0.8%p year-on-year. [...] ❍ The employed people aged 15 to 29 marked 3.682 million persons, falling by 150 thousand persons year-on-year.",
+            "url": "https://www.kostat.go.kr/boardDownload.es?bid=11735&list_no=438006&seq=1",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "한국은행은 팬데믹기 과잉채용 정상화, 경력직 선호, 사내훈련 약화, 재택근무 확산도 청년 고용 약화에 기여했을 수 있어 AI의 인과효과가 확립되지 않는다고 밝혔다.",
+            "quote": "These patterns do not establish that AI caused the recent weakness in youth employment. The reversal of pandemic-era over-hiring, a growing preference for experienced hires, weaker in-house training and the spread of remote work may all have contributed. Rather than acting as a standalone shock, AI may be accelerating pre-existing changes in hiring and work practices.",
+            "url": "https://www.bok.or.kr/eng/bbs/B0000354/view.do?depth=400409&menuNo=400409&nttId=11064434&oldMenuNo=400007&programType=newsDataEng&relate=Y",
+            "year": 2026
+          },
+          {
+            "text": "한국노동연구원은 2025년 상반기 20대 취업자 감소 가운데 상당 부분이 인구 효과였다고 분석했다.",
+            "quote": "20대 취업자는 상반기 18.2만 명1) 감소했다. 지난해 하반기에 비해 취업자 감소폭이 늘었다. 취업자 감소 중 상당 부분은 인구 효과(-11.1만 명)에 의한 것이다. 다만, 고용률이 감소하고 있 기 때문에 인구 효과만으로 청년 고용 부진을 설명할 수는 없다.",
+            "url": "https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf",
+            "year": 2025
+          },
+          {
+            "text": "한국노동연구원은 20대 초반 취업자 감소를 숙박·음식점업 업황 부진과 연결했다.",
+            "quote": "20대 초반 취업자 는 숙박 및 음식점업에서 가장 많이 감소했다. 숙박 및 음식점업 업황 부진이 아르바이트를 포 함한 20대 초반 취업자 감소로 이어졌다.",
+            "url": "https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf",
+            "year": 2025
+          }
+        ],
+        "missing": "‘28만5천 개’는 전체 청년 취업자 수가 아니라 한국은행이 국민연금 가입자 자료와 경제활동인구조사를 결합해 설정한 2022년 6월~2026년 6월 비교의 일자리 변화 수치다. AI 고노출도는 실제 AI 도입률이나 AI가 직접 없앤 일자리 수가 아니라 직업 과업의 AI 노출 지표를 업종별 직업구성으로 가중평균한 값이다. 업종 집중은 확인되지만, 업종·기업 단위 AI 도입 시점 및 강도와 경기·인구·산업구조·채용관행을 분리한 인과추정 없이는 AI를 주원인으로 단정할 수 없다.",
+        "dropped": [],
+        "idx": 1,
+        "title": "한국 청년 고용과 AI 노출",
+        "kind": "주장 검증",
+        "claim": "최근 한국에서 감소한 청년 일자리는 AI 노출이 높은 업종에 집중돼 있다.",
+        "round": 2,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 최근 한국에서 감소한 청년 일자리는 AI 노출이 높은 업종에 집중돼 있다.\n[지시] 한국은행·통계청 등 원자료를 우선해 청년 일자리 감소의 기간, 규모, 연령·업종별 분포와 AI 노출도 산정 방법을 확인하라. 영상에서 인용된 ‘청년 일자리 28만5천 개 감소’ 및 AI 영향 큰 업종 집중이라는 수치의 출처와 의미를 검증하라. 업종 집중이 확인되더라도 AI가 감소의 주원인인지 식별할 수 있는지, 경기·인구·산업구조·채용 관행 같은 대안 설명을 평가하라.\n[다루지 않을 범위] 세계 전체의 AI 실업 전망, 개별 기업의 해고 사례, AI가 미래에 모든 일자리를 없앤다는 예측은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 AI 공급망의 해외 의존, 한국 AI 도입의 데이터·인프라 병목, 개인 AI 활용과 검증 역량, 격차 완화 정책의 실증 효과, 한국 민간부문 데이터 준비도의 AI 활용 병목 여부\n[관련 영상 번호] 10, 11, 24\n\n[고칠 점] 확인된 출처가 2곳보다 적다 (지금: repository.kli.re.kr). 다른 기관의 자료를 더한다\n[이전 결과] {\"verdict\": \"사실\", \"reason\": \"한국은행 분석(2022년 6월~2026년 6월 비교)에서 15~29세 일자리는 28만5천 개 감소했고, 그 감소분 중 26만8천 개(94%)가 AI 고노출 업종에 속했다. 다만 이는 업종별 고용 변화와 AI 노출도의 동시 분포이지, AI가 감소의 주원인이라는 인과추정은 아니다. 한국노동연구원도 인구 효과와 숙박·음식점업·제조업·건설업의 업황 부진을 별도 요인으로 제시한다.\", \"support\": [{\"text\": \"한국노동연구원 보고서는 2025년 상반기 20대 취업자 감소 중 상당 부분이 인구 효과였지만, 고용률도 낮아져 인구 요인만으로 설명할 수는 없다고 분석한다.\", \"quote\": \"20대 취업자는 상반기 18.2만 명1) 감소했다. 지난해 하반기에 비해 취업자 감소폭이 늘었다. 취업자 감소 중 상당 부분은 인구 효과(-11.1만 명)에 의한 것이다. 다만, 고용률이 감소하고 있 기 때문에 인구 효과만으로 청년 고용 부진을 설명할 수는 없다.\", \"url\": \"https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf\", \"year\": 2025}], \"against\": [{\"text\": \"한국노동연구원 보고서는 20대 초반의 감소가 숙박·음식점업 업황 부진과 연결됐다고 설명한다.\", \"quote\": \"20대 초반 취업자 는 숙박 및 음식점업에서 가장 많이 감소했다. 숙박 및 음식점업 업황 부진이 아르바이트를 포 함한 20대 초반 취업자 감소로 이어졌다.\", \"url\": \"https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf\", \"year\": 2025}, {\"text\": \"한국노동연구원 보고서는 20대 후반 고용 감소의 큰 부분을 제조업·건설업 업황 부진과 연결했다.\", \"quote\": \"20대 후반 취업자는 제조업, 전문ㆍ과학 및 기술서비 72 2025년 8월호 스업, 건설업 순으로 감소폭이 컸다. 제조업, 건설업 업황 부진이 20대 후반 청년 고용에도 영향 을 미쳤다.\", \"url\": \"https://repository.kli.re.kr/bitstream/2021.oak/11827/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.245_2025.8_6.pdf\", \"year\": 2025}], \"missing\": \"한국은행 원문 이슈노트의 직접 URL·표본·산업별 AI 노출도 계산식은 검색 결과 본문에서 확보하지 못했다. 따라서 ‘고노출’은 AI가 직무를 자동화하거나 보조할 잠재적 노출도이며 실제 AI 도입률이나 AI가 직접 없앤 일자리 수를 뜻하지 않는다. 관측된 업종 집중만으로 AI의 주원인 여부를 식별할 수 없고, 인구 감소, 제조·건설·숙박음식업 경기, 팬데믹 이후 채용 조정, 경력직 선호·내부훈련 축소를 분리하는 인과분석이 필요하다.\"}",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 18449,
+        "start": 1798609142.6611998,
+        "end": 1798609161.5956638,
+        "problems": [],
+        "loose_numbers": [
+          "26",
+          "26.8",
+          "28",
+          "28.5",
+          "5",
+          "6",
+          "8"
+        ]
+      },
+      {
+        "verdict": "과장",
+        "reason": "해외 의존은 특히 GPU·가속기와 클라우드에서 강하다. KISDI 조사 보도에서 해외 의존도는 반도체·가속기 4.93, 클라우드 4.33, AI 모델 4.00으로 모두 ‘높음’(4점 이상)으로 집계됐고, 2024년 국내 SaaS 기업의 IaaS 지출 중 외국산 비중도 74.4%였다. 다만 이 수치들은 각각 기술스택 평가와 SaaS 기업의 IaaS 지출이라는 한정된 기준이며, 한국 전체의 기반모델 사용량·GPU 연산량을 직접 측정한 것은 아니다. 국내 기업·공공 인프라가 실제 모델과 GPU 클러스터를 운영하므로, 한국이 핵심 기반모델과 클라우드 GPU를 일률적으로 ‘크게 의존한다’고 단정하면 국내 역량과 공공·민간의 구분을 지운 과장이다.",
+        "support": [
+          {
+            "text": "KISDI 조사 보도는 반도체·가속기, 클라우드, AI 모델의 해외 의존도 점수가 모두 4점 이상이라고 전한다.",
+            "quote": "Overseas dependence was tallied in the order of semiconductors and accelerators (4.93), development platforms and frameworks (4.81), system software (4.50), networks (4.43), cloud (4.33) and AI models (4.00). Six stacks, excluding data infrastructure and solutions (3.00) and application software (2.88), recorded \"high\" overseas dependence at 4 points or above.",
+            "url": "https://www.digitaltoday.co.kr/en/view/61912/ai-full-stack-self-reliance-illusion-model-cloud-investment-realistic",
+            "year": null
+          },
+          {
+            "text": "2024년 국내 SaaS 기업의 IaaS 지출액에서 외국산 비중은 74.4%였다고 과기정통부 수치가 인용됐다.",
+            "quote": "과학기술정보통신부에 따르면 2024년 기준 국내 클라우드 소프트웨어(SaaS) 기업들의 인프라 서비스(IaaS) 지출액 중 외국산 비중은 74.4%에 달했다.",
+            "url": "https://www.khan.co.kr/article/202606182022025/amp",
+            "year": 2024
+          },
+          {
+            "text": "공정위 정책보고서 소개는 해외 CSP가 AI 인프라와 기능 확장 역량에서 국내 CSP보다 상대 우위이고, 해외 빅테크가 기반모델 시장을 선도한다고 설명한다.",
+            "quote": "AI 사업에 필요한 AI 반도체 등 인프라 구축과 AI 기능 확장 역량 등에서 해외CSP가 국내 CSP보다 상대적 우위에 있다고 평가됩니다.\n\n다. 기반모델\n\n사업자 역량에 따라 기반모델을 직접 개발하거나 타 사업자의 기반모델을 이용합니다. 구글, OpenAI와 같은 해외 빅테크 기업들이 시장을 선도하고 있으나, 네이버, 카카오 등 국내 기업도 참여하고 있습니다.",
+            "url": "https://www.hwawoo.com/kor/insights/newsletter/12585?currentPage=1",
+            "year": null
+          }
+        ],
+        "against": [],
+        "missing": "‘크게’는 여기서 (1) KISDI식 5점 척도에서 4점 이상인 높은 해외 의존, 또는 (2) 해당 범위인 국내 SaaS 기업 IaaS 지출의 외국산 비중 74.4% 이상으로만 조작적으로 판단했다. 한국 전체(공공·민간 합계)의 GPT·Claude·Gemini 등 해외 기반모델 사용 점유율, 국내 모델 사용 점유율, 국내외 CSP별 AI GPU 연산량·매출·GPU 보유량을 같은 기준으로 비교한 최신 공식 통계는 찾지 못했다. 또한 국가 AI 데이터센터의 GPU는 국내에서 운영되지만 인용된 장비는 NVIDIA H100이므로, ‘국내 컴퓨팅 운영 역량’은 보여도 GPU 원천기술의 해외 의존을 반박하지는 않는다.",
+        "dropped": [
+          {
+            "text": "국가 AI 데이터센터는 H100 GPU 304장, 20PF 가속기와 22PB 스토리지로 국내 기업·공공기관·연구소·대학 등의 초거대 AI 연구개발을 지원했다.",
+            "quote": "이번 사업에 ‘엔비디아(NVIDIA) H100 GPU’ 304장으로 구성한 20페타플롭스(이하 PF) 수준의 가속기와 총 22페타바이트(이하 PB)에 달하는 저장공간이 쓰인다. 이를 바탕으로 대형언어모델(Large Language Model, LLM)부터 소형언어모델(sLM)까지 초거대 AI 모델 연구개발을 특화 지원할 계획이다.\n\n모집 대상은 초거대 AI 모델을 활용해 제품 및 서비스를 연구·개발하고자 하는 국내 기업, 공공기관, 연구소, 대학교, 협‧단체 등이 해당한다.",
+            "url": "https://inside.nhn.com/news/628",
+            "year": 2024,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          },
+          {
+            "text": "정부 계획은 국내 공공·민간 GPU 자원을 활용하고, 국가 AI컴퓨팅센터를 중심으로 GPU 1만장 확보를 추진한다고 명시한다.",
+            "quote": "ㅇ 국가AI역량 강화방안(안)\n\n관계부처 합동\n\n##### Ⅳ 세부 추진 과제\n\n전략1 AI컴퓨팅 인프라 확충 ㅇ (국가적 확충) 즉시→단기→중장기 3단계에 걸친 마스터플랜 이행 ➊ (즉시) 국내 공공·민간 GPU 자원(광주AI데이터센터, 민간클라우드 등) 활용 확대 → 당장의 시급한 A",
+            "url": "https://outlook.stpi.niar.org.tw/pdfview/tdop/4b11410095cbc2bf019657847b3e4605",
+            "year": null,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          },
+          {
+            "text": "공정위 정책보고서 소개는 네이버·카카오 등 국내 기업도 기반모델 시장에 참여하고, 네이버클라우드·KT클라우드·NHN클라우드도 CSP로 경쟁한다고 설명한다.",
+            "quote": "아마존 웹서비스(AWS), MS Azure, 구글 등 해외 CSP 및 네이버클라우드, KT클라우드, NHN클라우드 등 국내 CSP 가 시장에 참여하여 경쟁 중입니다.\n\n다. 기반모델\n\n사업자 역량에 따라 기반모델을 직접 개발하거나 타 사업자의 기반모델을 이용합니다. 구글, OpenAI와 같은 해외 빅테크 기업들이 시장을 선도하고 있으나, 네이버, 카카오 등 국내 기업도 참여하고 있습니다.",
+            "url": "https://www.hwawoo.com/kor/insights/newsletter/12585?currentPage=1",
+            "year": null,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 2,
+        "title": "한국 AI 공급망의 해외 의존",
+        "kind": "주장 검증",
+        "claim": "한국은 최첨단 AI 서비스에 필요한 핵심 기반모델과 클라우드 GPU 컴퓨팅을 해외 기업에 크게 의존하고 있다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 최첨단 AI 서비스에 필요한 핵심 기반모델과 클라우드 GPU 컴퓨팅을 해외 기업에 크게 의존하고 있다.\n[지시] 한국에서 쓰이는 기반모델, AI 클라우드·GPU 공급, 자체 모델·국산 컴퓨팅 역량의 최신 자료를 찾아 의존도의 실태를 판정하라. 공공·민간을 구분하고, 국내 통신사·플랫폼·연구기관의 모델 및 데이터센터 역량이 이 주장에 주는 반대 또는 완화 근거도 검토하라. ‘크게’의 기준과 자료 한계를 명시하라.\n[다루지 않을 범위] 반도체 산업의 수익성이나 특정 기업·종목 평가, 소버린 AI를 해야 한다는 정책 권고는 다루지 않는다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 청년 고용과 AI 노출, 한국 AI 도입의 데이터·인프라 병목, 개인 AI 활용과 검증 역량, 격차 완화 정책의 실증 효과\n[관련 영상 번호] 1, 5",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 13310,
+        "start": 1798609090.934746,
+        "end": 1798609119.886532,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "사실",
+        "reason": "한국 공공부문에 한정하면, NIA의 정책 분석은 한국의 AI-ready 공공데이터 정책이 국제 기준상 표준화·거버넌스 측면에서 초기 단계라고 평가했고, OECD의 한국 디지털정부 검토도 데이터 발견 가능성 및 접근·공유의 법적 준수 지원 등을 실무 장벽으로 지목한다. 다만 이것이 유일하거나 언제나 가장 큰 병목은 아니다. OECD는 기술인력, 규제·제도 조정, 위험회피 등도 함께 제약한다고 보며, 정부의 품질인증·AI 데이터 품질관리 기준 정비로 개선된 영역도 확인된다.",
+        "support": [
+          {
+            "text": "한국의 AI-ready 공공데이터 정책은 국제 기준과 비교해 표준화·거버넌스·포용성에서 초기 단계라는 분석이 제시됐다.",
+            "quote": "분석 결과, 한국 정책은 긍정적 방향성을 보이나, 국제 기준 대비 표준화 ·거버넌스· 포용성 측면에서 초기 단계에 머물러 있는 것으로 나타난다.",
+            "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=29596&cbIdx=65684",
+            "year": null
+          },
+          {
+            "text": "OECD는 한국 공공부문에서 데이터 발견 가능성과 데이터 접근·공유의 법적 준수 지원 등을 실무 장벽으로 들었다.",
+            "quote": "However, practical barriers remain around data discoverability, support for legal compliance with data access and sharing, outdated laws hindering data sharing, and consistent use of data for service improvement and policy monitoring.",
+            "url": "https://www.oecd.org/en/publications/digital-government-review-of-korea_9defc197-en/full-report/executive-summary_03121096.html",
+            "year": 2025
+          },
+          {
+            "text": "OECD는 정부 AI 도입에서 고품질 데이터의 획득·공유 곤란을 전 부문에 걸친 장벽으로 분류했다.",
+            "quote": "This chapter examines challenges seen in analysed use cases and broader research and analysis. It finds that many government AI initiatives remain in pilots. It highlights common system-wide barriers – skills gaps, difficulties accessing and sharing high-quality data, limited actionable guidance, risk aversion, and weak measurement of results and return on investment.",
+            "url": "https://www.oecd.org/en/publications/2025/06/governing-with-artificial-intelligence_398fa287/full-report/implementation-challenges-that-hinder-the-strategic-use-of-ai-in-government_05cfe2bb.html",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "OECD는 한국이 공공부문 데이터의 전략적 활용에서 세계적으로 선도한다고 평가했다.",
+            "quote": "Korea leads globally in the strategic use of data in the public sector.",
+            "url": "https://www.oecd.org/en/publications/digital-government-review-of-korea_9defc197-en/full-report/executive-summary_03121096.html",
+            "year": 2025
+          },
+          {
+            "text": "행정안전부의 공공데이터 품질인증에서 신청기관 중 최우수 또는 우수 등급을 받은 기관들이 있었다.",
+            "quote": "올해에는 97개 인증 신청기관 중 46개 기관이 최우수, 18개 기관이 우수 등급을 획득하였다.",
+            "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131721",
+            "year": null
+          }
+        ],
+        "missing": "감사원이 특정 공공 AI 사업에서 표준·메타데이터·품질 문제가 AI 도입 지연 또는 실패를 직접 초래했다고 수치로 확인한 공개 원문은 이번 검색 결과에서 확보하지 못했다. 따라서 ‘실질적 병목’은 여러 공통 제약 중 하나라는 의미로만 판정했으며, 조달·규제·인력·보안과 비교해 데이터가 더 큰 제약이라는 서열 판단은 하지 않았다.",
+        "dropped": [
+          {
+            "text": "OECD는 정부 AI 활용의 제약으로 데이터 외에도 기술 부족, 위험회피, 낡은 법·규제 환경, 비용 및 레거시 IT를 열거했다.",
+            "quote": "Governments face a variety of implementation challenges in adopting AI. Some of these challenges span all functions of government, while others appear more acute in certain ones. For instance, nearly all areas struggle with skills gaps and accessing and sharing quality data.\n\n- Inflexible or outdated legal and regulatory environments\n  - High or uncertain costs of AI adoption and scaling\n  - Outdated legacy information technology (IT) systems.",
+            "url": "https://www.oecd.org/en/publications/2025/06/governing-with-artificial-intelligence_398fa287/full-report/implementation-challenges-that-hinder-the-strategic-use-of-ai-in-government_05cfe2bb.html",
+            "year": 2025,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 3,
+        "title": "한국 AI 도입의 데이터·인프라 병목",
+        "kind": "주장 검증",
+        "claim": "한국 공공부문의 데이터 표준화와 품질 관리 부족은 AI 활용 확대의 실질적 병목이다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 공공부문의 데이터 표준화와 품질 관리 부족은 AI 활용 확대의 실질적 병목이다.\n[지시] 정부 감사·정책 문서, 국제 비교, 현장 사례와 연구를 통해 공공 데이터의 표준·메타데이터·상호운용성·품질·접근 절차가 AI 도입을 제약한다는 근거를 검증하라. 이미 개선된 분야와, 데이터보다 조달·규제·인력·보안이 더 큰 제약이라는 반대 근거도 조사하라. 민간 전체에 일반화하지 말고 공공부문 주장으로 판정하라.\n[다루지 않을 범위] 한국의 기반모델·GPU 해외 의존, 민간 플랫폼 경쟁력, 특정 행정 AI 사업의 도입 찬반은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 청년 고용과 AI 노출, 한국 AI 공급망의 해외 의존, 개인 AI 활용과 검증 역량, 격차 완화 정책의 실증 효과\n[관련 영상 번호] 22",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 13601,
+        "start": 1798609090.935241,
+        "end": 1798609114.605131,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "구조화된 활용(질문 스캐폴딩, 응답의 비판적 검증, 성찰·반복 피드백)은 AI를 전혀 쓰지 않는 비교집단보다 일부 사고·글쓰기 성과를 높인 현장 연구가 있다. 반면 ‘검증하며 쓰는 사람’이 무비판 의존자와 비사용자보다 일반적으로, 또 장기적으로 AI 없이 수행하는 능력까지 더 낫다는 직접 실험 근거는 아직 제한적이며, 체계적 문헌검토도 완화 전략 중 실험적으로 평가된 것이 적다고 지적한다. 자동 검증은 결정적·반복적 조건에는 인간 검토를 줄일 수 있지만, 영상의 전문가 설명도 다른 에이전트 검토만으로는 완전히 신뢰할 수 없다고 한정한다.",
+        "support": [
+          {
+            "text": "중학교 3학년 대상 PBL 기반 생성형 AI 질문활동 수업을 현장 적용해 비판적 사고 함양에 유의미한 효과를 확인했다.",
+            "quote": "최종 설계원리는 ‘생성형 AI와의 친숙성’, ‘문제 재정의를 통한 학습 참여 촉진’, ‘학습자중심 학습 환경 조성’, ‘개별화된 탐색’, ‘생성형 AI 윤리적 태도 형성’, ‘질문 스캐폴딩 제공’, ‘비판적 사고력 함양을 위한 질문’, ‘생성형 AI와의 협력적 학습’, ‘생성형 AI 응답에대한 비판적 검증’, ‘비판적 사고 함양을 위한 학습 과정 성찰’의 총 10가지로 구성되며, 각 원리별로 상세지침이 제시되었다. 본 연구에서는 이러한 설계원리를 바탕으로 6단계로구성된 수업 모형을 개발하고 중학교 3학년 학생들에게 적용한 결과, 비판적 사고 함양에 유의미한 효과가 있음을 확인하였다.",
+            "url": "https://kiss.kstudy.com/Detail/Ar?key=4160523",
+            "year": 2025
+          },
+          {
+            "text": "초등 글쓰기 실험에서 ChatGPT-4 피드백 집단은 동료·교사 피드백 통제집단보다 추론과 창의에서 통계적으로 유의한 차이를 보였다.",
+            "quote": "연구는 초등학교 4학년 2개 학급의 총 42명을 대상으로 하고 이를 통제집단과 실험집단으로 구분하였다. 통제집단은 동료 학습자와 교사 피드백을 활용한 수업 프로그램, 실험집단은 생성형 인공지능(ChatGPT4) 기반의 피드백을 활용한 수업 프로그램을 각각 11차시씩 개발하였고, 비판적·창의적 사고역량을 하위 요인 ‘분석’,‘추론’,‘창의’로 구분하여 집단별로 사전/사후 검사를 실시하였다.",
+            "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T17090585",
+            "year": null
+          },
+          {
+            "text": "같은 연구는 AI 피드백 수업이 비교 수업보다 추론과 창의에서 유의한 차이를 보였다고 보고한다.",
+            "quote": "첫째, 생성형 인공지능 기반의 피드백을 활용한 수업 프로그램은 동료 학습자와 교사 피드백을 활용한 수업과 비교하여 비판적·창의적 사고역량의 하위 요인인 ‘추론’, ‘창의’에서 통계적으로 유의한 차이를 보였다. ‘분석’요인의 전체적인 수치에서는 통계적인 차이를 보이지 않았지만, ‘분석’ 요인의 하위 문항 중 ‘작가의 관점이나, 글의 내용에 대하여 옳고, 그름을 판단하는 능력’에서는 유의한 차이가 있었다.",
+            "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T17090585",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "117명 영어 에세이 실험의 요약은 ChatGPT 사용자가 글 자체는 가장 많이 개선했지만 더 깊이 배우거나 참여하지는 않았고, 과잉 의존이 비판적 분석과 메타인지 노력을 줄였다고 전한다.",
+            "quote": "For example, in a 2023 experiment , 117 Chinese students wrote and revised English essays with varying levels of support: ChatGPT, a human coach, a checklist, or none. ChatGPT users improved their essays the most but did not learn or engage more deeply. Overreliance on AI led to less critical analysis, reduced motivation, and reduced metacognitive effort.",
+            "url": "https://par.nsf.gov/servlets/purl/10727608",
+            "year": null
+          },
+          {
+            "text": "체계적 문헌검토는 무규제 대체형 과잉의존이 비판적 사고·기술·기억·자율성을 낮춘다고 보고하며, 구조화된 비판적 사용의 효과도 실험평가가 많지 않다고 한정한다.",
+            "quote": "Reported outcomes included reduced critical thinking, skill development, retention, creativity, and autonomy, although structured, critically regulated use could support performance and higher-order thinking. Mitigation strategies emphasised AI literacy, metacognitive instruction, human oversight, process-based assessment, verification, and scaffolding, but few were experimentally evaluated.",
+            "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7574738",
+            "year": null
+          }
+        ],
+        "missing": "‘검증하며 활용’ 집단·무비판 의존 집단·AI 비사용 집단을 동시에 무작위 배정하고, AI를 제거한 뒤의 독립 수행능력을 장기 추적한 교육·지식노동·코딩 연구는 확보하지 못했다. 따라서 단기 산출물 개선을 장기 역량 유지 또는 일반적 판단력 향상으로 확대할 수 없다. 자동 검증이 인간의 직접 검토를 완전히 대체한다는 독립적 현장 실증도 찾지 못했으며, 확보된 근거는 계산 동일성처럼 형식화 가능한 조건에서의 자동 검증과 AI 상호검토의 한계에 국한된다.",
+        "dropped": [
+          {
+            "text": "AI 에이전트 산출물은 계산 동일성 검사와 증명 검증처럼 명세가 명확한 경우 자동 검증으로 신뢰를 높일 수 있다.",
+            "quote": "Basically, in training, you can do so-called bitwise-equivalent verification, meaning that you instruct the agent to write an optimization that doesn't change the computation under the hood, so it will produce the same training curve as before. This gives you confidence that, yes, the model is running faster, but it's not doing any different computations. So that's the kind of numerical-based verification.",
+            "url": "https://www.youtube.com/watch?v=UMlQ3gQ24MM",
+            "year": null,
+            "side": "support",
+            "why": "영상은 판정 근거로 쓰지 않음"
+          },
+          {
+            "text": "다른 AI 에이전트에게 검토를 맡기는 방식은 품질을 높일 수 있어도 그 검토가 올바른지 완전히 신뢰할 수 없다는 현업 전문가의 설명이다.",
+            "quote": "The other kind of verification that you can do is to ask another agent to review the result produced by an agent. This is called agent adversarial review. Basically, this is a way to say, \"Let's spend more tokens,\" and then this improves the quality of the output, right? But still, you don't fully trust. You don't really know if the review agent actually did the right review.",
+            "url": "https://www.youtube.com/watch?v=UMlQ3gQ24MM",
+            "year": null,
+            "side": "against",
+            "why": "영상은 판정 근거로 쓰지 않음"
+          }
+        ],
+        "idx": 4,
+        "title": "개인 AI 활용과 검증 역량",
+        "kind": "주장 검증",
+        "claim": "AI 결과를 검증하며 활용하는 사람은 AI에 무비판적으로 의존하는 사람보다 과업 성과와 AI 없이 수행하는 능력에서 더 나은 결과를 보인다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 결과를 검증하며 활용하는 사람은 AI에 무비판적으로 의존하는 사람보다 과업 성과와 AI 없이 수행하는 능력에서 더 나은 결과를 보인다.\n[지시] 교육·지식노동·코딩 등에서 AI 사용 방식, 검증·설명·반복 피드백·능동적 학습이 성과와 역량 유지에 미치는 영향을 실험 및 현장 연구로 검증하라. AI를 쓰지 않은 집단과의 비교, 단기 산출 향상과 장기 학습·판단력의 차이를 구분하라. 자동 검증 도구가 인간의 직접 검토를 대체할 수 있다는 근거도 포함하라.\n[다루지 않을 범위] 어떤 직업을 선택해야 하는지, 창업·투자 조언, 한국 노동시장 전체의 고용 전망은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 청년 고용과 AI 노출, 한국 AI 공급망의 해외 의존, 한국 AI 도입의 데이터·인프라 병목, 격차 완화 정책의 실증 효과\n[관련 영상 번호] 17, 18, 21, 23, 24",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 2
+        },
+        "pages": 22,
+        "tokens": 20195,
+        "start": 1798609090.9357078,
+        "end": 1798609120.075191,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "사실",
+        "reason": "자동화·산업전환으로 실직한 사람을 대상으로 한 인과·실험평가에서, 임금보험은 단기 고용확률과 장기 누적소득을 높였고 일부 재취업 서비스는 고용과 소득을 높였다. 다만 훈련의 효과는 대상·과정에 따라 크게 달라지며, 한국 대졸 청년 표본에서는 취업 효과가 유의하지 않고 임금·직장만족도도 낮았다. 따라서 이는 전환기의 손실을 ‘완화할 수 있다’는 주장에는 부합하지만, 장기 격차를 자동으로 해소한다는 증거는 아니다.",
+        "support": [
+          {
+            "text": "미국 TAA의 임금보험 자격은 단기 고용확률을 높이고 장기 누적소득 증가로 이어졌다.",
+            "quote": "Wage insurance eligibility increases short-run employment probabilities and leads to higher long-run cumulative earnings.",
+            "url": "https://www.dol.gov/index.php/agencies/eta/research/public-use-datasets/taa",
+            "year": null
+          },
+          {
+            "text": "해당 결과에서 장기 소득 증가는 주로 비고용 기간 단축과 관련됐다.",
+            "quote": "We find shorter non-employment durations largely drive increased long-term earnings among workers eligible for wage insurance.",
+            "url": "https://www.dol.gov/index.php/agencies/eta/research/public-use-datasets/taa",
+            "year": null
+          },
+          {
+            "text": "무작위 배정 재취업서비스 평가에서 엘패소 두 지역 여성은 첫해 소득이 더 높고 초기 분기 고용 가능성도 더 높았다.",
+            "quote": "The study found that women who received services at the two El Paso sites earned $987 more and received $193 less in UI benefits in the first year, and were 10 to 20 percentage points more likely to be employed in the first three quarters after entering the program, compared with the control group.",
+            "url": "https://beta.dol.gov/research-data/clear/studies/back-work-testing-reemployment-services-displaced-workers-bloom-1990",
+            "year": 1990
+          },
+          {
+            "text": "한국직업능력연구원 보고서가 정리한 선행연구들에서는 직업훈련 경험이 취업상태·임금·재취업확률·근속기간에 긍정적 효과를 보인 결과가 있다.",
+            "quote": "먼저 훈련 효과를 긍정하는 선행연구는 직업훈련 경험이 취업상태, 임금, 재취업 확률, 근속기간 등에 긍정적 효과가 있음을 보였다.",
+            "url": "https://krivet.re.kr/repository/bitstream/202405/9482/2/P32701_04_fulltext.pdf",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "실직자 훈련 프로그램 평가는 대체로 훈련 참여자가 비슷한 임금의 재취업을 하는 데 효과가 크지 않았다고 정리된다.",
+            "quote": "The typical result was that the training did not work very well in terms of helping training participants find reemployment at a comparable wage.",
+            "url": "https://docs.iza.org/dp6429.pdf",
+            "year": null
+          },
+          {
+            "text": "한국 대졸 청년의 내일배움카드 참여는 취업에 유의한 효과가 없었고, 참여 집단의 임금수준과 직장만족도도 더 낮았다.",
+            "quote": "분석결과, 대졸 청년의 내일배움카드제 참여는 취업에 통계적으로 유의미한 영향을 미치지 못하는 것으로 나타 났으며, 취업 후 일자리의 질적 지표인 임금수준과 직장만족도에서도 참여집단이 비참여집단에 비해 성과가 낮은 것으로 나타났다.",
+            "url": "https://www.krivet.re.kr/repository/bitstream/202405/9882/2/J12203_01_fulltext.pdf",
+            "year": null
+          },
+          {
+            "text": "같은 재취업서비스 평가에서 남성은 실업급여 수급액 감소 외에 통계적으로 유의한 효과가 없었다.",
+            "quote": "The study also found that men in the treatment groups at all three sites received $143 less in UI benefits than men in the control group, but there were no other statistically significant impacts",
+            "url": "https://beta.dol.gov/research-data/clear/studies/back-work-testing-reemployment-services-displaced-workers-bloom-1990",
+            "year": 1990
+          }
+        ],
+        "missing": "AI로 인해 직업을 잃은 한국 노동자만을 대상으로 재교육·임금보험·실업급여를 인과평가한 원자료는 확인하지 못했다. 또한 이번에 확보한 자료만으로는 각 제도의 재정비용·비용 대비 효과를 한국의 청년·저숙련·중장년별로 비교할 수 없다. 임금보험의 긍정 결과는 미국 TAA 대상자에 관한 것이므로 한국 전체 또는 모든 AI 노출 노동자에게 그대로 일반화할 수 없다.",
+        "dropped": [
+          {
+            "text": "한국 중장년층 훈련 연구의 선행연구 정리에서도 고용보험 적용 양질 일자리 취업으로 성과를 한정하면 훈련 효과가 낮았다는 결과가 있다.",
+            "quote": "남재량(2004)은 Hazard 모형을 이용해 분석한 결과, 고용보험이 적용되는 양질의 일자리로의 취직을 성과로 한정하는 경우 훈련 효과가 저조함을 밝혔다.",
+            "url": "https://krivet.re.kr/repository/bitstream/202405/9482/2/P32701_04_fulltext.pdf",
+            "year": 2024,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 5,
+        "title": "격차 완화 정책의 실증 효과",
+        "kind": "주장 검증",
+        "claim": "AI로 인한 노동시장 전환기에 재교육과 소득보전 정책은 영향을 받는 노동자의 고용·소득 손실을 완화할 수 있다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI로 인한 노동시장 전환기에 재교육과 소득보전 정책은 영향을 받는 노동자의 고용·소득 손실을 완화할 수 있다.\n[지시] AI에 국한된 증거가 부족하면 자동화·디지털 전환·실직자 전환 정책의 인과평가를 포함해, 재교육·임금보험·실업급여·전직지원·현금이전의 고용과 소득 효과를 검증하라. 평균 효과뿐 아니라 저숙련·청년·중장년의 차이, 재교육 실패·낙인·재정 비용 같은 반대 근거를 함께 평가하라. ‘완화’가 장기적 격차 해소와 같은 뜻은 아님을 명확히 하라.\n[다루지 않을 범위] 특정 제도를 한국에 반드시 도입해야 한다는 권고, 재원 조달 방식, 국가 간 AI 경쟁력 평가는 다루지 않는다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 청년 고용과 AI 노출, 한국 AI 공급망의 해외 의존, 한국 AI 도입의 데이터·인프라 병목, 개인 AI 활용과 검증 역량\n[관련 영상 번호] 2, 6",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 13430,
+        "start": 1798609090.941828,
+        "end": 1798609114.685675,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "국내 기업 조사에서 데이터 확보·품질 문제는 AI 도입 애로로 22.8%가 응답했고, 한국 응답 조직의 90%는 AI 프로젝트용 데이터 전처리·정제에 불일치 또는 미흡점이 있다고 답했다. 다만 기업 전반의 ‘실질적 병목’이라고 단정하기에는 별도 기업조사에서 기술 인력 부족이 가장 많은 도입 난관으로 보고됐고, 수출기업 조사에서는 비용과 숙련인력 부족이 상위 장애요인이었다.",
+        "support": [
+          {
+            "text": "SPRi의 2024년 AI융합실태조사에서는 데이터 확보·품질 문제가 AI 도입 애로사항으로 22.8% 응답됐다.",
+            "quote": "(통계 근거) 실제로 국내 기업들은 AI 도입을 가로막는 최대 장애요인으로 기술력 부족이 아닌 ‘데이터 확보 및 품질 문제’를 지목하고 있어 대책 마련이 필요 [...] * 2024년 SPRi AI융합실태조사 결과, AI 도입의 애로사항으로 ‘데이터 확보 및 품질문제’를 응답한 비율이 22.8%",
+            "url": "https://spri.kr/download/23790",
+            "year": 2024
+          },
+          {
+            "text": "Cisco의 한국 응답자 중 90%는 AI 프로젝트 데이터의 전처리·정제에 불일치 또는 미흡점이 있다고 답했다.",
+            "quote": "In fact, 90% of respondents in South Korea acknowledge inconsistencies or shortcomings in the pre-processing and cleaning of data for AI projects. Additionally, 81% report that they feel there is room for improvement in tracking the origins of data.",
+            "url": "https://www.cisco.com/c/dam/m/en_us/solutions/ai/readiness-index/2024-m11/documents/cisco-ai-readiness-index-kr.pdf",
+            "year": 2024
+          },
+          {
+            "text": "신산업 제조업체 1,000개사 대상 산업표준화 실태조사에서 기업들은 AI와 빅데이터를 표준화가 시급한 분야로 꼽았다.",
+            "quote": "□ 4차 산업혁명 시대를 선도하기 위해 표준화가 시급한 분야로 우리 기업들은 ‘인공지능(AI)’과 ‘빅데이터’를꼽았다.표준화활동에어려움을 겪는가장큰이유로대기업과중견기업은 ‘전문성부족’을,중소기업은‘재정적부담’을들었다. ㅇ 산업통상자원부 국가기술표준원(원장 이상훈)은 4차 산업혁명 시대 표준정책 수립을 위해 신산업 분야 제조업체 1,000개 기업과 국민 1,000명을대상으로실시한 ｢산업표준화실태조사｣('20.10~'21.3)결과를 통해이같이밝혔다.",
+            "url": "https://www.motie.go.kr/search/search.do?site=main&kwd=4%EC%B0%A8+%EC%82%B0%EC%97%85+%ED%98%81%EB%AA%85&category=&reSrchFlag=&currentPage=1&detailSearch=true&srchFd=&sort=%24pram.sort&date=&startDate=&endDate=&preCondi=&rowPerPage=10&fdTot=%24param.fdTot&fdTitle=%24param.fdTitle&fdContent=%24param.fdContent&fdFile=%24param.fdFile&fdNotice=%24param.fdNotice",
+            "year": 2021,
+            "given_url": "https://www.motie.go.kr/search/search.do?site=main&kwd=4%EC%B0%A8+%EC%82%B0%EC%97%85+%ED%98%81%EB%AA%85&category=&reSrchFlag=&currentPage=1&detailSearch=true&srchFd=&sort=%24pram.sort&date=&startDate=&endDate=&preCondi=&rowPerPage=10&fdTot=%24param.fdTot&fdTitle=%24param.fdTitle&fdContent=%24param.fdFile&fdNotice=%24param.fdNotice"
+          }
+        ],
+        "against": [
+          {
+            "text": "산업통상자원부가 전국 685개 기업을 대상으로 한 조사에 관한 보도에서, AI 도입 과정의 어려움으로 기술 인력 부족 응답이 가장 많았다고 전했다.",
+            "quote": "AI 도입 과정에서는 기술 인력 부족으로 어려움을 겪었다는 답이 가장 많았습니다. 내부 데이터 부족, 초기 투자 비용 부담, 기술 및 인프라 부족 등도 AI 도입을 어렵게 했던 요인으로 지목됐습니다.\n\n\\[사진 출처 : 게티이미지\\]\n\nAI 활용 기업들은 생산성 향상, 비용 절감, 의사결정 개선 등 실질적 효과를 누리고 있다고 답했습니다.\n\n산업통상자원부가 E컨슈머를 통해 수행한 '산업인프라 및 AI 활용방안 조사' 최종보고서에 따르면 전국 685개 기업을 대상으로 진행한 설문에서 '현재 AI를 사업에 도입해 활용하고 있다'고 응답한 곳은 37.1%로 조사됐습니다.",
+            "url": "https://news.kbs.co.kr/news/view.do?ncd=8273715",
+            "year": null
+          },
+          {
+            "text": "한국 수출기업 조사에서는 AI 도입의 상위 난관으로 비용 부담과 숙련인력 부족이 제시됐다.",
+            "quote": "Cost burdens and a shortage of skilled personnel were cited as the top hurdles in AI adoption, at 26.1 percent and 25.4 percent, respectively.\n\nKITA noted a lack of refined data and related infrastructure for industrial AI use, and called for a phased approach in fostering the use of AI among exporters.",
+            "url": "https://www.koreaherald.com/article/10504741",
+            "year": null
+          }
+        ],
+        "missing": "기업 전체를 대표하는 동일 조사에서 데이터 품질·표준화·상호운용성과 인력·비용·규제·컴퓨팅을 동일한 문항으로 비교한 원자료는 확인하지 못했다. 상호운용성이 실제 AI 확산을 얼마나 제약하는지에 관한 민간기업 대표 통계도 부족하다.",
+        "dropped": [],
+        "idx": 6,
+        "title": "한국 민간부문 데이터 준비도의 AI 활용 병목 여부",
+        "kind": "주장 검증",
+        "claim": "한국 민간기업의 데이터 품질 및 표준화 부족은 AI 활용 확대의 실질적 병목이다.",
+        "round": 2,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 민간기업의 데이터 품질 및 표준화 부족은 AI 활용 확대의 실질적 병목이다.\n[지시] 한국 민간기업을 대상으로 데이터 품질·상호운용성·표준화 부족이 AI 도입 또는 확산을 실제로 제약한다는 근거와, 다른 제약(인력·비용·규제·컴퓨팅)보다 데이터 문제가 중요하지 않거나 개선됐다는 반대 근거를 함께 확인하라.\n[다루지 않을 범위] 공공부문 데이터 표준화 문제는 주장 4가 다뤘으므로 제외한다. 해외 기반모델·클라우드 GPU 의존도는 주장 3이 다뤘으므로 제외한다.\n[다른 워커가 맡은 과제] AI 생산성 이득의 분배, 한국 청년 고용과 AI 노출, 한국 AI 공급망의 해외 의존, 한국 AI 도입의 데이터·인프라 병목, 개인 AI 활용과 검증 역량, 격차 완화 정책의 실증 효과\n[관련 영상 번호] 없음",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 14483,
+        "start": 1798609142.661706,
+        "end": 1798609164.050535,
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 6개",
+    "     1. AI 생산성 이득의 분배",
+    "     2. 한국 청년 고용과 AI 노출",
+    "     3. 한국 AI 공급망의 해외 의존",
+    "     4. 한국 AI 도입의 데이터·인프라 병목",
+    "     5. 개인 AI 활용과 검증 역량",
+    "     6. 격차 완화 정책의 실증 효과",
+    "   ② 워커 1 [과장] 검색 4, 자막 0, 찬성 2, 반대 2, 버린 근거 0, 23초",
+    "   ② 워커 2 [사실] 검색 4, 자막 2, 찬성 1, 반대 2, 버린 근거 3, 25초 ⚠ ['확인된 출처가 2곳보다 적다 (지금: repository.kli.re.kr). 다른 기관의 자료를 더한다']",
+    "   ② 워커 3 [과장] 검색 4, 자막 0, 찬성 3, 반대 0, 버린 근거 3, 29초",
+    "   ② 워커 4 [사실] 검색 4, 자막 0, 찬성 3, 반대 2, 버린 근거 1, 24초",
+    "   ② 워커 5 [과장] 검색 4, 자막 2, 찬성 3, 반대 2, 버린 근거 2, 29초",
+    "   ② 워커 6 [사실] 검색 4, 자막 0, 찬성 4, 반대 3, 버린 근거 1, 24초",
+    "③ 점검  다시 맡김 1개, 새 과제 1개 | 주장 4는 공공부문 데이터에 관한 병목만 판정했고, 주장 3은 해외 클라우드 의존을 다뤘을 뿐 민간부문의 데이터 품질·표준화가 AI 활용의 병목인지에는 직접 판정이 없다.",
+    "     7. 한국 민간부문 데이터 준비도의 AI 활용 병목 여부",
+    "   ② 워커 2 [사실] 검색 4, 자막 0, 찬성 3, 반대 3, 버린 근거 0, 19초",
+    "   ② 워커 7 [과장] 검색 4, 자막 0, 찬성 3, 반대 2, 버린 근거 0, 21초",
+    "③ 점검  바퀴 상한 2에 닿아 종합으로",
+    "④ 종합  주장 7개, 전략 7개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798609060.271855,
+      "end": 1798609090.9324422
+    },
+    {
+      "name": "review",
+      "start": 1798609120.075915,
+      "end": 1798609142.6600478
+    },
+    {
+      "name": "review",
+      "start": 1798609164.051283,
+      "end": 1798609164.051286
+    },
+    {
+      "name": "synthesize",
+      "start": 1798609164.0516548,
+      "end": 1798609180.641678
+    }
+  ],
+  "stats": {
+    "tokens": 159284,
+    "seconds": 120.4,
+    "calls": {
+      "search_web": 32,
+      "read_video": 4
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-terra"
+    }
+  }
+}

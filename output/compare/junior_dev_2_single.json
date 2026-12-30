@@ -1,0 +1,226 @@
+{
+  "question": "한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?",
+  "result": {
+    "answer": "향후 3년은 ‘코드를 빨리 쓰는 신입’보다 **AI를 써도 요구사항을 이해하고, 검증·배포·운영까지 책임지는 주니어**가 되는 데 집중하는 편이 좋습니다. 한국의 주니어 개발자 진입 여건은 실제로 약해졌지만, 이를 AI만의 탓으로 단정할 수는 없으므로 공포에 맞춘 직종 회피보다 실무 증거를 쌓는 전략이 낫습니다.[1][2] AI 코딩 도구는 과업 성과를 높일 수 있으나 환경에 따라 오히려 느려질 수도 있고, 코드량 증가는 출시 증가로 그대로 이어지지 않습니다.[3][4]",
+    "strategies": [
+      {
+        "who": "개인",
+        "when": "1년 차",
+        "action": "관심 도메인 하나를 정해 작은 서비스를 직접 기획하고, 저장소·테스트·배포 주소·장애/개선 기록까지 공개 가능한 형태로 완성한다.",
+        "reason": "신입 공고가 줄고 요구 숙련의 경계가 흐려진 환경에서는 단순 알고리즘 풀이보다 실제 결과를 끝까지 만든 증거가 필요하다. AI로 코드량이 늘어도 릴리스 성과로는 일부만 전환된다.[1][4]",
+        "refs": [
+          1,
+          4
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "2년 차",
+        "action": "AI에게 생성·수정·테스트 초안을 맡기되, 모든 주요 변경에 대해 요구사항, 테스트 결과, 보안·성능·의존성 점검, 본인이 고친 이유를 PR 또는 작업 기록으로 남긴다.",
+        "reason": "AI 보조 도구는 과업 완료를 높일 수 있지만 효과는 개발 환경에 따라 반대일 수도 있다. 따라서 ‘도구 사용 경험’이 아니라 검증하며 활용한 과정을 보여줘야 한다.[3]",
+        "refs": [
+          3
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "3년 차",
+        "action": "오픈소스 또는 팀 프로젝트에서 이슈 분해, 코드 리뷰, 배포 후 모니터링·버그 수정 중 하나를 지속적으로 맡아 협업 이력을 만든다.",
+        "reason": "AI 확산 초기에는 정형 업무 비중이 큰 주니어 채용이 더 압박받고 있다. 코드 작성 외의 맥락 이해와 운영·협업 경험을 축적해 자동화되기 쉬운 업무만 수행하는 포지션을 피하는 것이 유리하다.[1][2][4]",
+        "refs": [
+          1,
+          2,
+          4
+        ],
+        "uncertain": false
+      }
+    ],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "한국은행의 국민연금 가입자 분석에서 컴퓨터 프로그래밍업 청년고용은 감소했고, 한국노동연구원 분석에서도 20대 개발자 취업자 수 정체와 신입 공고 비중 하락이 관찰됐다. 따라서 주니어 개발자의 진입 경쟁이 강해졌다는 진단은 뒷받침된다.",
+        "support": [
+          {
+            "text": "한국은행은 컴퓨터 프로그래밍업의 청년고용이 2022년 11월 이후 감소했다고 제시했다.",
+            "quote": "2022년 11월 이후, 컴퓨터 프로그래밍·시스템 통합 및 관리업, 법무·회계·세무·광고·컨설팅 등을 포괄하는 전문 서비스업, 출판업, 그리고 정보 서비스업의 청년고용은 각각 11.2%, 8.8%, 20.4%, 23.8% 감소했다",
+            "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?menuNo=201106&nttId=10094423",
+            "year": 2025
+          },
+          {
+            "text": "한국노동연구원 분석은 20대 개발자 취업자 수 정체와 신입 채용공고 비중 하락을 보고했다.",
+            "quote": "분석 결과, 2022년 이후 20대 개발자 취업자 수는 정체된 반면 30대 이상은 증가했으며, 신입 채용 공고는 크게 감소하여 전체 채용 중 신입 비중이 53.5%에서 37.4%로 하락했다.",
+            "url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%eb%85%b8%eb%8f%99%eb%a6%ac%eb%b7%b0_no.249_2025.12_6.pdf",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "소프트웨어 개발자 채용 위축을 AI만의 직접 효과로 현장에서 뚜렷이 확인한 것은 아니라는 연구 결과가 있다.",
+            "quote": "현재 SW 개발자 채용시장은 위축된 상태이나, 생성형 AI로 인한 직접적인 채용 감소는 현장에서 뚜렷하게 체감되지 않고 있다.",
+            "url": "https://spri.kr/posts/view/23810",
+            "year": 2025
+          }
+        ],
+        "missing": "업종·연령 통계는 주니어 개발자의 개인별 채용확률이나 향후 3년의 채용 규모를 직접 예측하지 않는다.",
+        "leads": "",
+        "title": "한국 주니어 개발자 진입 여건",
+        "kind": "주장 검증",
+        "claim": "한국에서 주니어 개발자의 취업·채용 여건은 2022년 이후 약화됐다.",
+        "dropped": [],
+        "idx": 0,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "AI 노출이 큰 업종에서 청년고용 감소가 관찰되고 자동화 비중이 높은 경우 감소가 컸다는 상관관계는 있다. 그러나 한국은행과 소프트웨어정책연구소 모두 팬데믹 뒤 채용 정상화, 경기·투자 위축, 경력직 선호 등 교란 요인을 지적하므로 AI가 주된 원인이라고 단정할 수 없다.",
+        "support": [
+          {
+            "text": "한국은행은 자동화 활용 비중이 높은 업종일수록 청년고용 감소 폭이 컸다고 분석했다.",
+            "quote": "AI에게 과업 수행 자체를 맡기는 '자동화(automation)' 비중이 높은 업종일수록 청년고용 감소 폭이 컸던 반면",
+            "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?menuNo=201106&nttId=11064157",
+            "year": 2026
+          },
+          {
+            "text": "한국은행은 AI 고노출 업종에 청년 일자리 감소가 집중됐다고 보고했다.",
+            "quote": "지난 4년간 청년층(15~29세) 일자리는 28.5만 개 줄었으며, 이 가운데 26.8만 개(94%)가 AI 노출도가 높은 업종에서 사라졌다",
+            "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?menuNo=201106&nttId=11064157",
+            "year": 2026
+          }
+        ],
+        "against": [
+          {
+            "text": "한국은행은 청년고용 위축에서 AI의 인과효과만 따로 떼어내기 어렵다고 명시했다.",
+            "quote": "이처럼 여러 요인이 겹쳐 있는 만큼 최근 청년고용 위축에서 AI만의 인과적 영향을 따로 떼어내기는 어렵다.",
+            "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?menuNo=201106&nttId=11064157",
+            "year": 2026
+          },
+          {
+            "text": "소프트웨어정책연구소는 고금리·경기침체와 생성형 AI가 함께 채용시장 변화에 영향을 주었다고 설명했다.",
+            "quote": "국내 소프트웨어(SW) 개발자 채용시장은 팬데믹 이후 디지털 전환의 가속화, 경기침체, 그리고 생성형 AI의 등장 등 여러 요인에 의해 큰 변화를 겪어왔다.",
+            "url": "https://spri.kr/posts/view/23810",
+            "year": 2025
+          }
+        ],
+        "missing": "국내 개발 직무에서 AI 도입을 무작위로 비교해 채용 감소의 인과효과를 측정한 연구는 찾지 못했다.",
+        "leads": "",
+        "title": "AI가 주니어 채용 감소의 원인인가",
+        "kind": "주장 검증",
+        "claim": "한국 주니어 개발자 채용 위축의 주된 원인은 생성형 AI다.",
+        "dropped": [],
+        "idx": 1,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "사실",
+        "reason": "여러 기업의 무작위 현장실험을 합친 연구는 AI 코딩 보조 도구가 완료 과업 수를 높였고, 특히 저경력 개발자의 도입과 생산성 향상이 더 컸다고 보고했다. 다만 이는 특정 도구 접근의 단기 과업 성과이지, 채용이나 모든 개발환경에서의 성과를 뜻하지는 않는다.",
+        "support": [
+          {
+            "text": "세 기업의 무작위 현장실험을 결합한 연구는 AI 보조 도구 이용 개발자의 완료 과업 증가를 보고했다.",
+            "quote": "when data are combined across three experiments and 4,867 developers, our analysis reveals a 26.08% increase (standard error: 10.3%) in completed tasks among developers using the AI tool.",
+            "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535",
+            "year": 2026
+          },
+          {
+            "text": "같은 연구는 저경력 개발자의 도입률과 생산성 향상이 더 컸다고 보고했다.",
+            "quote": "Notably, less experienced developers had higher adoption rates and greater productivity gains.",
+            "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535",
+            "year": 2026
+          }
+        ],
+        "against": [
+          {
+            "text": "성숙한 오픈소스 프로젝트를 대상으로 한 무작위 실험에서는 당시 AI 도구 허용이 완료 시간을 늘렸다.",
+            "quote": "Surprisingly, we find that allowing AI actually increases completion time by 19%--AI tooling slowed developers down.",
+            "url": "https://arxiv.org/abs/2507.09089",
+            "year": 2025
+          },
+          {
+            "text": "해당 실험 연구는 그 결과가 모든 개발 환경에서 AI가 생산성을 높이지 못한다는 뜻은 아니라고 한정했다.",
+            "quote": "The slowdown we observe does *not* imply that current AI tools do not often improve developer’s productivity",
+            "url": "https://arxiv.org/abs/2507.09089",
+            "year": 2025
+          }
+        ],
+        "missing": "주니어 개발자에게 가장 효과적인 도구·훈련 시간·학습 순서를 검증한 한국 실험연구는 찾지 못했다.",
+        "leads": "",
+        "title": "AI 코딩 도구의 생산성 효과",
+        "kind": "주장 검증",
+        "claim": "AI 코딩 보조 도구는 개발자의 과업 완료 성과를 높일 수 있다.",
+        "dropped": [],
+        "idx": 2,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "대규모 개발자 데이터 연구에서는 AI가 커밋을 크게 늘렸지만 실제 릴리스 증가 폭은 훨씬 작았다. 따라서 앞으로의 경쟁력은 코드 생성량보다 요구사항 해석, 테스트, 배포, 운영을 포함해 결과를 책임지는 능력으로 보여 주는 편이 합리적이다.",
+        "support": [
+          {
+            "text": "대규모 GitHub 개발자 데이터 연구는 AI가 커밋·프로젝트·릴리스에 미치는 효과가 단계마다 줄어든다고 보고했다.",
+            "quote": "we find that autocomplete, interactive coding agents, and autonomous coding agents each significantly increase coding activity (“commits”), with respective cumulative effects of 30%, 180%, and 240%. These gains, however, attenuate sharply across the production hierarchy: the 240% cumulative effect falls to 80% for the number of projects, and to 30% for actual releases.",
+            "url": "https://www.nber.org/papers/w35275",
+            "year": 2026
+          },
+          {
+            "text": "같은 연구는 AI와 사람의 노력 사이에 강한 보완성이 있다고 추정했다.",
+            "quote": "with an estimated elasticity of substitution of 0.23 between AI and human effort, which indicates strong complementarities.",
+            "url": "https://www.nber.org/papers/w35275",
+            "year": 2026
+          }
+        ],
+        "against": [],
+        "missing": "릴리스·운영 역량을 포트폴리오로 제시했을 때 한국 주니어 채용률이 얼마나 높아지는지 직접 측정한 자료는 찾지 못했다.",
+        "leads": "",
+        "title": "코드 생성과 제품 완성의 차이",
+        "kind": "주장 검증",
+        "claim": "AI가 늘린 코드 작성량은 실제 소프트웨어 릴리스 증가로 그대로 이어지지 않는다.",
+        "dropped": [
+          {
+            "text": "AI 코딩 보조 도구가 특정 API 구현 과제의 기능성과 가독성 등 품질 지표를 개선한 무작위 비교 결과도 있다.",
+            "quote": "The results showed that code authored with GitHub Copilot showed improvements in functionality, readability, quality, and likelihood of approval.",
+            "url": "https://github.blog/jp/2024-12-03-does-github-copilot-improve-code-quality-heres-what-the-data-says/",
+            "year": 2024,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 3,
+        "round": 1,
+        "error": "",
+        "problems": [
+          "확인된 출처가 2곳보다 적다 (지금: nber.org). 다른 기관의 자료를 더한다"
+        ],
+        "loose_numbers": [],
+        "changed_from": "사실"
+      }
+    ],
+    "warnings": [
+      "근거에 없는 수치: ['3']"
+    ]
+  },
+  "stats": {
+    "tokens": 39713,
+    "seconds": 37.3,
+    "calls": {
+      "search_web": 8,
+      "read_video": 0
+    },
+    "budget": {
+      "search_web": 16,
+      "read_video": 2
+    },
+    "models": {
+      "single": "gpt-5.6-terra"
+    }
+  }
+}

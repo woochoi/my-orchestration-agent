@@ -1,0 +1,323 @@
+{
+  "question": "\"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?",
+  "plan_reason": "발언의 출처 확인과 그 전망의 타당성은 필요한 근거가 다르므로 분리한다.",
+  "checks": [
+    "“모든 일자리가 사라진다”는 표현을 실제로 누가 했는가?",
+    "AI 때문에 모든 일자리가 사라진다는 전망은 현재 연구와 고용 전망 자료로 뒷받침되는가?"
+  ],
+  "wants_strategy": false,
+  "tasks": [
+    {
+      "title": "‘모든 일자리’ 발언의 화자 확인",
+      "kind": "발언 확인",
+      "claim": "모 가댓(Mo Gawdat)은 AI 때문에 “모든 일자리가 사라진다”고 말했다.",
+      "brief": "V07에서 해당 문구의 원 발언자와 발언 맥락을 확인한다. 번역 자막만으로 확정하지 말고, 가능하면 원문 영상·인터뷰·게시물 등 직접 출처를 찾아 표현과 취지를 대조한다.",
+      "exclude": "AI가 실제로 일자리를 얼마나 대체할지, 이 전망의 타당성 평가는 다루지 않는다.",
+      "videos": [
+        7
+      ]
+    },
+    {
+      "title": "AI가 모든 일자리를 없앤다는 전망 검증",
+      "kind": "주장 검증",
+      "claim": "AI 때문에 모든 일자리가 사라질 것이다.",
+      "brief": "노동경제학 연구, ILO·OECD·WEF 등 신뢰할 수 있는 고용 전망, 직무 자동화와 보완 효과에 관한 실증 근거를 찾아 이 절대적 전망을 판정한다. 직업 전체의 소멸과 업무·과업의 자동화를 구분하고, 전망의 시간 범위가 특정되지 않은 한 장기적 불확실성도 반영한다. 찬성 근거와 반대·제한 근거를 함께 조사한다.",
+      "exclude": "모 가댓이 실제로 이 말을 했는지 여부와 개인이 취해야 할 대응 전략은 다루지 않는다.",
+      "videos": [
+        6,
+        7
+      ]
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 1,
+  "cards": [
+    {
+      "verdict": "사실",
+      "reason": "참고 영상의 영어 원발언에서 모 가댓은 AI가 인간보다 모든 일을 훨씬 잘하게 되면 사람들이 일자리를 잃을 것이라는 기대를 언급한 뒤, 대체 일자리가 생긴다는 설명에 대해 “not gonna happen”이라고 하고 “All of the jobs are going away”라고 말했다. 다만 이는 현재 사실의 단정이 아니라 AI 전환의 미래에 관한 그의 전망이며, 그는 가까운 미래는 혼란스럽고 중기에는 다른 경제 형태가 올 것이라고 맥락을 한정했다.",
+      "support": [
+        {
+          "text": "모 가댓은 대체 일자리가 생길 것이라는 설명을 부정한 직후 “All of the jobs are going away”라고 말했다.",
+          "quote": "And then, you know, they'll put tech executives in a room and they'll ask them, what happens then? And they'll say, no, no, no, there will be replacement jobs. This happened before, you know. Those jobs will go away and humanity will create new jobs. I'm saying not gonna happen. Okay? All of the jobs are going away.",
+          "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+          "year": null
+        },
+        {
+          "text": "별도 영문 녹취 자료도 가댓이 대체 일자리를 예상하지 않으며 “All of the jobs are going away”라고 했다고 정리한다.",
+          "quote": "He does not expect replacement jobs. He rejects the tech industry’s promise that new jobs will appear, and expects people to create and exchange value directly with each other. “All of the jobs are going away.”",
+          "url": "https://singjupost.com/transcript-all-jobs-are-going-away-this-is-what-i-would-learn-w-mo-gawdat",
+          "year": null
+        }
+      ],
+      "against": [
+        {
+          "text": "같은 발언에서 그는 이것을 ‘아주 가까운 미래’의 모습이라고 하지 않고, 가까운 미래와 중기 미래를 구분했다.",
+          "quote": "And this economy in my mind is going to be an interesting vision of what I think the future, not the very near future. The very near future is going to be very disruptive, but the mid-term future is going to look like something like my grandparents days.",
+          "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+          "year": null
+        },
+        {
+          "text": "같은 강연에서 그는 자신이 작가 일을 그만두는 대신 더 많이, 더 잘 쓰겠다고 말했다.",
+          "quote": "And so you know what? Instead of me saying I'm going to lose my job as an author, what I decide to do is I'm going to double down and write even more. Okay? Write even better.",
+          "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+          "year": null
+        }
+      ],
+      "missing": "참고 영상의 원문 영상으로 제시된 Green Transition Forum 공식 전체 영상 검색 결과는 확인했지만, 도구가 제공한 본문에는 해당 문장의 녹취가 포함되지 않았다. 따라서 문구 자체의 직접 인용은 참고 영상 자막과 별도 영문 녹취로 대조했다.",
+      "dropped": [],
+      "idx": 0,
+      "title": "‘모든 일자리’ 발언의 화자 확인",
+      "kind": "발언 확인",
+      "claim": "모 가댓(Mo Gawdat)은 AI 때문에 “모든 일자리가 사라진다”고 말했다.",
+      "round": 1,
+      "order": "[사용자 입력] \"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?\n[과제 종류] 발언 확인\n[맡은 주장] 모 가댓(Mo Gawdat)은 AI 때문에 “모든 일자리가 사라진다”고 말했다.\n[지시] V07에서 해당 문구의 원 발언자와 발언 맥락을 확인한다. 번역 자막만으로 확정하지 말고, 가능하면 원문 영상·인터뷰·게시물 등 직접 출처를 찾아 표현과 취지를 대조한다.\n[다루지 않을 범위] AI가 실제로 일자리를 얼마나 대체할지, 이 전망의 타당성 평가는 다루지 않는다.\n[다른 워커가 맡은 과제] AI가 모든 일자리를 없앤다는 전망 검증\n[관련 영상 번호] 7",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 1
+      },
+      "pages": 21,
+      "tokens": 30268,
+      "start": 1798609069.062054,
+      "end": 1798609091.9545221,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "AI가 일부 과업을 자동화해 일부 노동을 대체하고 특정 직업을 줄일 위험은 있다. 그러나 ILO는 대부분의 직업·산업이 자동화에 부분적으로만 노출된다고 보며, WEF의 2030년 전망도 9,200만 개 기존 일자리의 대체와 동시에 1억7,000만 개 일자리 창출을 제시한다. 따라서 ‘모든 일자리’라는 절대적·기한 없는 전망은 उपलब्ध 근거보다 훨씬 넓다.",
+      "support": [
+        {
+          "text": "OECD는 AI가 인간 노동을 대체할 수 있지만, 생산성·새 과업을 통해 노동수요와 일자리를 만들 수도 있어 순고용 효과가 이론적으로 불확실하다고 설명한다.",
+          "quote": "Theoretically, the net impact of AI on employment is ambiguous. AI will displace some human labour (displacement effect), but it can also raise labour demand because of the greater productivity it brings (productivity effect). AI can also create new tasks, resulting in the creation of new jobs (reinstatement effect) particularly for workers with skills that are complementary to AI.",
+          "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2023_08785bba-en/full-report/artificial-intelligence-and-jobs-no-signs-of-slowing-labour-demand-yet_5aebe670.html",
+          "year": 2023
+        },
+        {
+          "text": "WEF는 AI·정보처리 기술이 2030년까지 900만 개 일자리를 대체할 것으로 전망한다.",
+          "quote": "AI and data processing alone will create 11 million roles and replace 9 million.",
+          "url": "https://www.weforum.org/stories/2025/01/future-of-jobs-report-2025-the-fastest-growing-and-declining-jobs",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "ILO는 생성형 AI의 주된 영향이 직업 자동화보다 직업 증강일 가능성이 크다고 결론 냈다.",
+          "quote": "This study assesses the potential global exposure of occupations to Generative AI, particularly GPT-4. It predicts that the overwhelming effect of the technology will be to augment occupations, rather than to automate them.",
+          "url": "https://researchrepository.ilo.org/esploro/outputs/encyclopediaEntry/Generative-AI-and-jobs-a-global/995326516102676",
+          "year": 2023
+        },
+        {
+          "text": "ILO는 대부분의 직업·산업이 자동화에 부분적으로만 노출되고, 보완될 가능성이 더 크다고 밝혔다.",
+          "quote": "most jobs and industries are only partly exposed to automation and are more likely to be complemented rather than substituted by the latest wave of Generative AI, such as chatGPT.",
+          "url": "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs",
+          "year": 2023
+        },
+        {
+          "text": "WEF의 2030년 전망은 노동시장 변화로 1억7,000만 개 일자리 창출과 9,200만 개 기존 일자리 대체, 순 7,800만 개 증가를 제시한다.",
+          "quote": "Specifically, macrotrend-driven creation of new jobs is estimated to amount to 170 million jobs, equivalent to 14% of today’s total employment. This growth is expected to be offset by the displacement of 92 million current jobs, or 8% of total employment, resulting in a net growth of 78 million jobs (7% of today’s total employment) by 2030",
+          "url": "https://es.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook",
+          "year": 2025
+        },
+        {
+          "text": "OECD는 지금까지 AI의 가장 큰 영향은 일자리 수보다 일자리 질에 있었다고 요약했다.",
+          "quote": "So far, job quality has been impacted more than job quantity",
+          "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2023_08785bba-en/full-report/executive-summary_92f8509e.html",
+          "year": 2023
+        }
+      ],
+      "missing": "‘모든 일자리’가 사라질 시점·기술 범위·국가 범위가 제시되지 않아 장기 총고용을 검증할 수 있는 예측으로는 성립하지 않는다. 한국 자료도 확인했으나, 검색 결과에서 한국노동연구원 원자료의 과업별 자동화·증강 수치 본문을 확보하지 못해 인용 근거에 넣지 않았다. 위 전망들은 직업 전체의 소멸이 아니라 과업 자동화, 일자리 대체와 신규 일자리 창출을 함께 다루며, 모두 조건부 전망이다.",
+      "dropped": [],
+      "idx": 1,
+      "title": "AI가 모든 일자리를 없앤다는 전망 검증",
+      "kind": "주장 검증",
+      "claim": "AI 때문에 모든 일자리가 사라질 것이다.",
+      "round": 1,
+      "order": "[사용자 입력] \"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 때문에 모든 일자리가 사라질 것이다.\n[지시] 노동경제학 연구, ILO·OECD·WEF 등 신뢰할 수 있는 고용 전망, 직무 자동화와 보완 효과에 관한 실증 근거를 찾아 이 절대적 전망을 판정한다. 직업 전체의 소멸과 업무·과업의 자동화를 구분하고, 전망의 시간 범위가 특정되지 않은 한 장기적 불확실성도 반영한다. 찬성 근거와 반대·제한 근거를 함께 조사한다.\n[다루지 않을 범위] 모 가댓이 실제로 이 말을 했는지 여부와 개인이 취해야 할 대응 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] ‘모든 일자리’ 발언의 화자 확인\n[관련 영상 번호] 6, 7",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 10683,
+      "start": 1798609069.0624561,
+      "end": 1798609090.426413,
+      "problems": [],
+      "loose_numbers": [
+        "1",
+        "7000",
+        "7800",
+        "900",
+        "9200"
+      ]
+    }
+  ],
+  "review_note": "기획된 두 질문 모두 각각 발언의 화자·맥락과 해당 전망의 연구 및 고용전망상 타당성을 직접 판정한 주장으로 답변됐다.",
+  "result": {
+    "answer": "“모든 일자리가 사라진다”는 말은 모 가댓이 AI 전환의 미래를 전망하는 맥락에서 한 발언이다. 다만 이는 현재 사실의 단정이 아니라 그의 전망이며, AI가 모든 일자리를 없앤다는 주장은 과장으로 판정됐다. ILO는 대체로 직업이 완전히 자동화되기보다 부분적으로 영향을 받고 보완될 가능성이 크다고 봤고, WEF 전망도 일자리 대체와 새 일자리 창출을 함께 제시한다. [1][2]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "참고 영상의 영어 원발언에서 모 가댓은 AI가 인간보다 모든 일을 훨씬 잘하게 되면 사람들이 일자리를 잃을 것이라는 기대를 언급한 뒤, 대체 일자리가 생긴다는 설명에 대해 “not gonna happen”이라고 하고 “All of the jobs are going away”라고 말했다. 다만 이는 현재 사실의 단정이 아니라 AI 전환의 미래에 관한 그의 전망이며, 그는 가까운 미래는 혼란스럽고 중기에는 다른 경제 형태가 올 것이라고 맥락을 한정했다.",
+        "support": [
+          {
+            "text": "모 가댓은 대체 일자리가 생길 것이라는 설명을 부정한 직후 “All of the jobs are going away”라고 말했다.",
+            "quote": "And then, you know, they'll put tech executives in a room and they'll ask them, what happens then? And they'll say, no, no, no, there will be replacement jobs. This happened before, you know. Those jobs will go away and humanity will create new jobs. I'm saying not gonna happen. Okay? All of the jobs are going away.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null
+          },
+          {
+            "text": "별도 영문 녹취 자료도 가댓이 대체 일자리를 예상하지 않으며 “All of the jobs are going away”라고 했다고 정리한다.",
+            "quote": "He does not expect replacement jobs. He rejects the tech industry’s promise that new jobs will appear, and expects people to create and exchange value directly with each other. “All of the jobs are going away.”",
+            "url": "https://singjupost.com/transcript-all-jobs-are-going-away-this-is-what-i-would-learn-w-mo-gawdat",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "같은 발언에서 그는 이것을 ‘아주 가까운 미래’의 모습이라고 하지 않고, 가까운 미래와 중기 미래를 구분했다.",
+            "quote": "And this economy in my mind is going to be an interesting vision of what I think the future, not the very near future. The very near future is going to be very disruptive, but the mid-term future is going to look like something like my grandparents days.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null
+          },
+          {
+            "text": "같은 강연에서 그는 자신이 작가 일을 그만두는 대신 더 많이, 더 잘 쓰겠다고 말했다.",
+            "quote": "And so you know what? Instead of me saying I'm going to lose my job as an author, what I decide to do is I'm going to double down and write even more. Okay? Write even better.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null
+          }
+        ],
+        "missing": "참고 영상의 원문 영상으로 제시된 Green Transition Forum 공식 전체 영상 검색 결과는 확인했지만, 도구가 제공한 본문에는 해당 문장의 녹취가 포함되지 않았다. 따라서 문구 자체의 직접 인용은 참고 영상 자막과 별도 영문 녹취로 대조했다.",
+        "dropped": [],
+        "idx": 0,
+        "title": "‘모든 일자리’ 발언의 화자 확인",
+        "kind": "발언 확인",
+        "claim": "모 가댓(Mo Gawdat)은 AI 때문에 “모든 일자리가 사라진다”고 말했다.",
+        "round": 1,
+        "order": "[사용자 입력] \"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?\n[과제 종류] 발언 확인\n[맡은 주장] 모 가댓(Mo Gawdat)은 AI 때문에 “모든 일자리가 사라진다”고 말했다.\n[지시] V07에서 해당 문구의 원 발언자와 발언 맥락을 확인한다. 번역 자막만으로 확정하지 말고, 가능하면 원문 영상·인터뷰·게시물 등 직접 출처를 찾아 표현과 취지를 대조한다.\n[다루지 않을 범위] AI가 실제로 일자리를 얼마나 대체할지, 이 전망의 타당성 평가는 다루지 않는다.\n[다른 워커가 맡은 과제] AI가 모든 일자리를 없앤다는 전망 검증\n[관련 영상 번호] 7",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 1
+        },
+        "pages": 21,
+        "tokens": 30268,
+        "start": 1798609069.062054,
+        "end": 1798609091.9545221,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "AI가 일부 과업을 자동화해 일부 노동을 대체하고 특정 직업을 줄일 위험은 있다. 그러나 ILO는 대부분의 직업·산업이 자동화에 부분적으로만 노출된다고 보며, WEF의 2030년 전망도 9,200만 개 기존 일자리의 대체와 동시에 1억7,000만 개 일자리 창출을 제시한다. 따라서 ‘모든 일자리’라는 절대적·기한 없는 전망은 उपलब्ध 근거보다 훨씬 넓다.",
+        "support": [
+          {
+            "text": "OECD는 AI가 인간 노동을 대체할 수 있지만, 생산성·새 과업을 통해 노동수요와 일자리를 만들 수도 있어 순고용 효과가 이론적으로 불확실하다고 설명한다.",
+            "quote": "Theoretically, the net impact of AI on employment is ambiguous. AI will displace some human labour (displacement effect), but it can also raise labour demand because of the greater productivity it brings (productivity effect). AI can also create new tasks, resulting in the creation of new jobs (reinstatement effect) particularly for workers with skills that are complementary to AI.",
+            "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2023_08785bba-en/full-report/artificial-intelligence-and-jobs-no-signs-of-slowing-labour-demand-yet_5aebe670.html",
+            "year": 2023
+          },
+          {
+            "text": "WEF는 AI·정보처리 기술이 2030년까지 900만 개 일자리를 대체할 것으로 전망한다.",
+            "quote": "AI and data processing alone will create 11 million roles and replace 9 million.",
+            "url": "https://www.weforum.org/stories/2025/01/future-of-jobs-report-2025-the-fastest-growing-and-declining-jobs",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "ILO는 생성형 AI의 주된 영향이 직업 자동화보다 직업 증강일 가능성이 크다고 결론 냈다.",
+            "quote": "This study assesses the potential global exposure of occupations to Generative AI, particularly GPT-4. It predicts that the overwhelming effect of the technology will be to augment occupations, rather than to automate them.",
+            "url": "https://researchrepository.ilo.org/esploro/outputs/encyclopediaEntry/Generative-AI-and-jobs-a-global/995326516102676",
+            "year": 2023
+          },
+          {
+            "text": "ILO는 대부분의 직업·산업이 자동화에 부분적으로만 노출되고, 보완될 가능성이 더 크다고 밝혔다.",
+            "quote": "most jobs and industries are only partly exposed to automation and are more likely to be complemented rather than substituted by the latest wave of Generative AI, such as chatGPT.",
+            "url": "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs",
+            "year": 2023
+          },
+          {
+            "text": "WEF의 2030년 전망은 노동시장 변화로 1억7,000만 개 일자리 창출과 9,200만 개 기존 일자리 대체, 순 7,800만 개 증가를 제시한다.",
+            "quote": "Specifically, macrotrend-driven creation of new jobs is estimated to amount to 170 million jobs, equivalent to 14% of today’s total employment. This growth is expected to be offset by the displacement of 92 million current jobs, or 8% of total employment, resulting in a net growth of 78 million jobs (7% of today’s total employment) by 2030",
+            "url": "https://es.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook",
+            "year": 2025
+          },
+          {
+            "text": "OECD는 지금까지 AI의 가장 큰 영향은 일자리 수보다 일자리 질에 있었다고 요약했다.",
+            "quote": "So far, job quality has been impacted more than job quantity",
+            "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2023_08785bba-en/full-report/executive-summary_92f8509e.html",
+            "year": 2023
+          }
+        ],
+        "missing": "‘모든 일자리’가 사라질 시점·기술 범위·국가 범위가 제시되지 않아 장기 총고용을 검증할 수 있는 예측으로는 성립하지 않는다. 한국 자료도 확인했으나, 검색 결과에서 한국노동연구원 원자료의 과업별 자동화·증강 수치 본문을 확보하지 못해 인용 근거에 넣지 않았다. 위 전망들은 직업 전체의 소멸이 아니라 과업 자동화, 일자리 대체와 신규 일자리 창출을 함께 다루며, 모두 조건부 전망이다.",
+        "dropped": [],
+        "idx": 1,
+        "title": "AI가 모든 일자리를 없앤다는 전망 검증",
+        "kind": "주장 검증",
+        "claim": "AI 때문에 모든 일자리가 사라질 것이다.",
+        "round": 1,
+        "order": "[사용자 입력] \"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 때문에 모든 일자리가 사라질 것이다.\n[지시] 노동경제학 연구, ILO·OECD·WEF 등 신뢰할 수 있는 고용 전망, 직무 자동화와 보완 효과에 관한 실증 근거를 찾아 이 절대적 전망을 판정한다. 직업 전체의 소멸과 업무·과업의 자동화를 구분하고, 전망의 시간 범위가 특정되지 않은 한 장기적 불확실성도 반영한다. 찬성 근거와 반대·제한 근거를 함께 조사한다.\n[다루지 않을 범위] 모 가댓이 실제로 이 말을 했는지 여부와 개인이 취해야 할 대응 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] ‘모든 일자리’ 발언의 화자 확인\n[관련 영상 번호] 6, 7",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 10683,
+        "start": 1798609069.0624561,
+        "end": 1798609090.426413,
+        "problems": [],
+        "loose_numbers": [
+          "1",
+          "7000",
+          "7800",
+          "900",
+          "9200"
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 2개",
+    "     1. ‘모든 일자리’ 발언의 화자 확인",
+    "     2. AI가 모든 일자리를 없앤다는 전망 검증",
+    "   ② 워커 1 [사실] 검색 4, 자막 1, 찬성 2, 반대 2, 버린 근거 0, 23초",
+    "   ② 워커 2 [과장] 검색 4, 자막 0, 찬성 2, 반대 4, 버린 근거 0, 21초",
+    "③ 점검  다시 맡김 0개, 새 과제 0개 | 기획된 두 질문 모두 각각 발언의 화자·맥락과 해당 전망의 연구 및 고용전망상 타당성을 직접 판정한 주장으로 답변됐다.",
+    "④ 종합  주장 2개, 전략 0개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798609060.2724311,
+      "end": 1798609069.061111
+    },
+    {
+      "name": "review",
+      "start": 1798609091.955095,
+      "end": 1798609095.11324
+    },
+    {
+      "name": "synthesize",
+      "start": 1798609095.114182,
+      "end": 1798609098.0173419
+    }
+  ],
+  "stats": {
+    "tokens": 53010,
+    "seconds": 37.7,
+    "calls": {
+      "search_web": 8,
+      "read_video": 1
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-terra"
+    }
+  }
+}

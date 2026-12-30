@@ -1,0 +1,195 @@
+{
+  "question": "AI 때문에 신입 개발자 채용이 줄었다는 말은 사실인가?",
+  "plan_reason": "질문은 AI가 신입 개발자 채용 감소의 원인인지에 관한 단일 인과 주장이다. 채용 추세와 AI의 인과 효과를 함께 검토하되, 경기·과잉채용 등 대안 설명을 비교해야 한다.",
+  "wants_strategy": false,
+  "tasks": [
+    {
+      "title": "AI가 신입 개발자 채용을 줄였다는 인과 주장 검증",
+      "kind": "주장 검증",
+      "claim": "AI 때문에 신입 개발자 채용이 줄었다.",
+      "brief": "한국과 해외의 신뢰할 수 있는 고용·채용 데이터 및 연구를 찾아, AI 도입·노출이 신입(초기 경력) 소프트웨어 개발자 채용 감소와 인과적으로 연결되는지 검증하라. AI 노출이 높은 직무의 청년·초기경력 고용 감소 연구, 개발자 채용 공고 추세, 기업의 AI 활용·채용 관련 조사 등을 확인한다. 경기 둔화, 금리, 코로나 시기 과잉채용 조정, 아웃소싱 등 AI 외 설명과 이를 구분한 연구를 반드시 함께 찾아 ‘사실·과장·사실 아님·판단 보류’ 중 판정하라. 한국 자료가 제한적이면 그 한계를 명시하고 해외 근거와 구분하라.",
+      "exclude": "장기적으로 모든 개발자 일자리가 사라지는지, 개인의 학습·취업 전략, 다른 직종의 고용 영향은 다루지 않는다.",
+      "videos": [
+        3,
+        4,
+        10,
+        24
+      ]
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 1,
+  "cards": [
+    {
+      "verdict": "과장",
+      "reason": "한국과 미국 모두 초기 경력·신입 개발자 고용 또는 채용 감소와 AI 노출 사이의 연관성을 보여주는 자료는 있다. 그러나 한국노동연구원은 금리 인상·경기침체·스타트업 폐업 등 비AI 요인이 함께 작용했다고 명시했고, Stanford 연구도 기업별 충격을 통제한 뒤 감소 시점이 2024년으로 늦어져 초기 감소의 일부는 다른 요인일 가능성이 있다고 설명한다. 따라서 ‘신입 채용이 줄었다’는 현상은 일부 뒷받침되지만, 그 감소가 AI 때문에 일어났다고 단정하면 근거보다 인과 범위가 크다.",
+      "support": [
+        {
+          "text": "한국노동연구원 분석에서는 2022년 이후 20대 개발자 취업자가 정체되고 신입 채용 비중이 53.5%에서 37.4%로 하락했다.",
+          "quote": "분석 결과, 2022년 이후 20대 개발자 취업자 수는 정체된 반면 30대 이상은 증가했으며, 신입 채용 공고는 크게 감소하 여 전체 채용 중 신입 비중이 53.5%에서 37.4%로 하락했다.",
+          "url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.249_2025.12_6.pdf",
+          "year": 2025,
+          "given_url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%EB%85%B8동리뷰_no.249_2025.12_6.pdf"
+        },
+        {
+          "text": "미국 ADP 자료를 이용한 Stanford 연구 발표 자료에서는 2025년 7월 소프트웨어 개발자 22~25세 고용이 2022년 말 정점보다 거의 20% 낮았다.",
+          "quote": "By July, 2025, employment for software developers aged 22-25 declined by nearly 20% compared to its peak in late 2022.",
+          "url": "https://cehd.uchicago.edu/wp-content/uploads/2025/11/Brynjolfsson-etal-Canaries-AI-HO-2025-11-06a%5Fjbb.pdf",
+          "year": 2025
+        },
+        {
+          "text": "Stanford 연구진은 AI 노출이 가장 높은 청년층의 상대적 고용 감소가 기업·시점 고정효과를 통제한 분석에서 2024년에 나타나기 시작했다고 보고했다.",
+          "quote": "However, we do find evidence that, once a broad set of other factors is controlled for, the relationship between AI-exposure and employment decline starts in 2024, not late 2022 or 2023.",
+          "url": "https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers",
+          "year": 2025,
+          "given_url": "https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-the-recent-drivers-of-employment-changes-for-young-workers"
+        }
+      ],
+      "against": [
+        {
+          "text": "한국노동연구원은 최근 소프트웨어 개발 인력 수요 감소에 생성형 AI 확산과 경기 위축의 영향이 섞여 있어 청년 채용 감소를 모두 AI 영향으로 해석하기 어렵다고 밝혔다.",
+          "quote": "다만 생성형 AI 확산 이후의 청년 채용 감소를 모두 생성형 AI의 영향으로 해석하기는 어렵 다. 신입직 소프트웨어 개발자에 대한 채용은 코로나19 이후 디지털 전환이 가속화되면서 공격 적으로 늘어났지만 2022년 이후에는 금리가 인상되고 경기침체로 투자가 줄면서 결과적으로 스타트업 폐업도 늘어났고 IT 기업들의 신규 채용도 줄어들었다(신승윤ㆍ윤보성ㆍ진회승, 2025). 즉, 최근 줄어든 소프트웨어 개발 인력 수요는 생성형 AI의 확산과 경기 위축 영향이 혼재되어 있다는 것이다.",
+          "url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.249_2025.12_6.pdf",
+          "year": 2025,
+          "given_url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%EB%85%B8동리뷰_no.249_2025.12_6.pdf"
+        },
+        {
+          "text": "Stanford 연구진은 기업별 고용 변화를 통제했을 때 2022년 말이나 2023년이 아니라 2024년에야 AI 노출 직무의 감소가 두드러졌다고 설명했다.",
+          "quote": "In our regression analysis with firm-time effects, we find a relative decline in employment for the most-exposed young workers (quintile 5, and to some extent quintile 4 in Figure 3) that starts becoming notable in 2024 (not late 2022 or 2023 as in Figure 2).",
+          "url": "https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers",
+          "year": 2025,
+          "given_url": "https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-the-recent-drivers-of-employment-changes-for-young-workers"
+        }
+      ],
+      "missing": "한국 자료는 신입 채용 비중과 저연차 개발자 취업자 감소를 보여주지만, 기업의 실제 생성형 AI 도입 여부를 무작위 또는 준실험적으로 비교해 감소의 원인을 AI로 식별한 자료는 확인하지 못했다. 한국 채용 공고 감소의 정량 자료는 한국노동연구원 보고서에 의존했으며, 검색 결과에서 정부 통계기관의 AI 도입별 신입 개발자 채용 인과 추정치는 찾지 못했다. 미국 Stanford 자료도 AI 노출과 고용 감소의 연관성을 통제해 분석하지만, 경기·금리·코로나 이후 과잉채용 조정 및 기타 요인을 완전히 분리한 확정적 인과 효과로 보기는 어렵다.",
+      "dropped": [],
+      "idx": 0,
+      "title": "AI가 신입 개발자 채용을 줄였다는 인과 주장 검증",
+      "kind": "주장 검증",
+      "claim": "AI 때문에 신입 개발자 채용이 줄었다.",
+      "round": 1,
+      "order": "[사용자 입력] AI 때문에 신입 개발자 채용이 줄었다는 말은 사실인가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 때문에 신입 개발자 채용이 줄었다.\n[지시] 한국과 해외의 신뢰할 수 있는 고용·채용 데이터 및 연구를 찾아, AI 도입·노출이 신입(초기 경력) 소프트웨어 개발자 채용 감소와 인과적으로 연결되는지 검증하라. AI 노출이 높은 직무의 청년·초기경력 고용 감소 연구, 개발자 채용 공고 추세, 기업의 AI 활용·채용 관련 조사 등을 확인한다. 경기 둔화, 금리, 코로나 시기 과잉채용 조정, 아웃소싱 등 AI 외 설명과 이를 구분한 연구를 반드시 함께 찾아 ‘사실·과장·사실 아님·판단 보류’ 중 판정하라. 한국 자료가 제한적이면 그 한계를 명시하고 해외 근거와 구분하라.\n[다루지 않을 범위] 장기적으로 모든 개발자 일자리가 사라지는지, 개인의 학습·취업 전략, 다른 직종의 고용 영향은 다루지 않는다.\n[다른 워커가 맡은 과제] 없음\n[관련 영상 번호] 3, 4, 10, 24",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 11144,
+      "start": 1798607941.5885282,
+      "end": 1798607956.7324438,
+      "problems": [],
+      "loose_numbers": [
+        "7"
+      ]
+    }
+  ],
+  "review_note": "신입 개발자 채용·고용 감소 현상과 AI의 인과관계를 구분한 근거 및 한계가 모두 제시되어 있어, 질문에 답하는 데 필요한 주장은 빠지지 않았다.",
+  "result": {
+    "answer": "AI 때문에 신입 개발자 채용이 줄었다고 단정하기는 어렵습니다. 한국과 미국에서 신입·초기 경력 개발자 고용 또는 채용 감소와 AI 노출의 연관성은 관찰됐지만, 경기침체·금리 인상·스타트업 폐업 등 비AI 요인도 함께 작용한 것으로 분석돼 이 주장은 과장입니다. [1]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "과장",
+        "reason": "한국과 미국 모두 초기 경력·신입 개발자 고용 또는 채용 감소와 AI 노출 사이의 연관성을 보여주는 자료는 있다. 그러나 한국노동연구원은 금리 인상·경기침체·스타트업 폐업 등 비AI 요인이 함께 작용했다고 명시했고, Stanford 연구도 기업별 충격을 통제한 뒤 감소 시점이 2024년으로 늦어져 초기 감소의 일부는 다른 요인일 가능성이 있다고 설명한다. 따라서 ‘신입 채용이 줄었다’는 현상은 일부 뒷받침되지만, 그 감소가 AI 때문에 일어났다고 단정하면 근거보다 인과 범위가 크다.",
+        "support": [
+          {
+            "text": "한국노동연구원 분석에서는 2022년 이후 20대 개발자 취업자가 정체되고 신입 채용 비중이 53.5%에서 37.4%로 하락했다.",
+            "quote": "분석 결과, 2022년 이후 20대 개발자 취업자 수는 정체된 반면 30대 이상은 증가했으며, 신입 채용 공고는 크게 감소하 여 전체 채용 중 신입 비중이 53.5%에서 37.4%로 하락했다.",
+            "url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.249_2025.12_6.pdf",
+            "year": 2025,
+            "given_url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%EB%85%B8동리뷰_no.249_2025.12_6.pdf"
+          },
+          {
+            "text": "미국 ADP 자료를 이용한 Stanford 연구 발표 자료에서는 2025년 7월 소프트웨어 개발자 22~25세 고용이 2022년 말 정점보다 거의 20% 낮았다.",
+            "quote": "By July, 2025, employment for software developers aged 22-25 declined by nearly 20% compared to its peak in late 2022.",
+            "url": "https://cehd.uchicago.edu/wp-content/uploads/2025/11/Brynjolfsson-etal-Canaries-AI-HO-2025-11-06a%5Fjbb.pdf",
+            "year": 2025
+          },
+          {
+            "text": "Stanford 연구진은 AI 노출이 가장 높은 청년층의 상대적 고용 감소가 기업·시점 고정효과를 통제한 분석에서 2024년에 나타나기 시작했다고 보고했다.",
+            "quote": "However, we do find evidence that, once a broad set of other factors is controlled for, the relationship between AI-exposure and employment decline starts in 2024, not late 2022 or 2023.",
+            "url": "https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers",
+            "year": 2025,
+            "given_url": "https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-the-recent-drivers-of-employment-changes-for-young-workers"
+          }
+        ],
+        "against": [
+          {
+            "text": "한국노동연구원은 최근 소프트웨어 개발 인력 수요 감소에 생성형 AI 확산과 경기 위축의 영향이 섞여 있어 청년 채용 감소를 모두 AI 영향으로 해석하기 어렵다고 밝혔다.",
+            "quote": "다만 생성형 AI 확산 이후의 청년 채용 감소를 모두 생성형 AI의 영향으로 해석하기는 어렵 다. 신입직 소프트웨어 개발자에 대한 채용은 코로나19 이후 디지털 전환이 가속화되면서 공격 적으로 늘어났지만 2022년 이후에는 금리가 인상되고 경기침체로 투자가 줄면서 결과적으로 스타트업 폐업도 늘어났고 IT 기업들의 신규 채용도 줄어들었다(신승윤ㆍ윤보성ㆍ진회승, 2025). 즉, 최근 줄어든 소프트웨어 개발 인력 수요는 생성형 AI의 확산과 경기 위축 영향이 혼재되어 있다는 것이다.",
+            "url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.249_2025.12_6.pdf",
+            "year": 2025,
+            "given_url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%EB%85%B8동리뷰_no.249_2025.12_6.pdf"
+          },
+          {
+            "text": "Stanford 연구진은 기업별 고용 변화를 통제했을 때 2022년 말이나 2023년이 아니라 2024년에야 AI 노출 직무의 감소가 두드러졌다고 설명했다.",
+            "quote": "In our regression analysis with firm-time effects, we find a relative decline in employment for the most-exposed young workers (quintile 5, and to some extent quintile 4 in Figure 3) that starts becoming notable in 2024 (not late 2022 or 2023 as in Figure 2).",
+            "url": "https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers",
+            "year": 2025,
+            "given_url": "https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-the-recent-drivers-of-employment-changes-for-young-workers"
+          }
+        ],
+        "missing": "한국 자료는 신입 채용 비중과 저연차 개발자 취업자 감소를 보여주지만, 기업의 실제 생성형 AI 도입 여부를 무작위 또는 준실험적으로 비교해 감소의 원인을 AI로 식별한 자료는 확인하지 못했다. 한국 채용 공고 감소의 정량 자료는 한국노동연구원 보고서에 의존했으며, 검색 결과에서 정부 통계기관의 AI 도입별 신입 개발자 채용 인과 추정치는 찾지 못했다. 미국 Stanford 자료도 AI 노출과 고용 감소의 연관성을 통제해 분석하지만, 경기·금리·코로나 이후 과잉채용 조정 및 기타 요인을 완전히 분리한 확정적 인과 효과로 보기는 어렵다.",
+        "dropped": [],
+        "idx": 0,
+        "title": "AI가 신입 개발자 채용을 줄였다는 인과 주장 검증",
+        "kind": "주장 검증",
+        "claim": "AI 때문에 신입 개발자 채용이 줄었다.",
+        "round": 1,
+        "order": "[사용자 입력] AI 때문에 신입 개발자 채용이 줄었다는 말은 사실인가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 때문에 신입 개발자 채용이 줄었다.\n[지시] 한국과 해외의 신뢰할 수 있는 고용·채용 데이터 및 연구를 찾아, AI 도입·노출이 신입(초기 경력) 소프트웨어 개발자 채용 감소와 인과적으로 연결되는지 검증하라. AI 노출이 높은 직무의 청년·초기경력 고용 감소 연구, 개발자 채용 공고 추세, 기업의 AI 활용·채용 관련 조사 등을 확인한다. 경기 둔화, 금리, 코로나 시기 과잉채용 조정, 아웃소싱 등 AI 외 설명과 이를 구분한 연구를 반드시 함께 찾아 ‘사실·과장·사실 아님·판단 보류’ 중 판정하라. 한국 자료가 제한적이면 그 한계를 명시하고 해외 근거와 구분하라.\n[다루지 않을 범위] 장기적으로 모든 개발자 일자리가 사라지는지, 개인의 학습·취업 전략, 다른 직종의 고용 영향은 다루지 않는다.\n[다른 워커가 맡은 과제] 없음\n[관련 영상 번호] 3, 4, 10, 24",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 11144,
+        "start": 1798607941.5885282,
+        "end": 1798607956.7324438,
+        "problems": [],
+        "loose_numbers": [
+          "7"
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 1개",
+    "     1. AI가 신입 개발자 채용을 줄였다는 인과 주장 검증",
+    "   ② 워커 1 [과장] 검색 4, 자막 0, 찬성 3, 반대 2, 버린 근거 0, 15초",
+    "③ 점검  다시 맡김 0개, 새 과제 0개 | 신입 개발자 채용·고용 감소 현상과 AI의 인과관계를 구분한 근거 및 한계가 모두 제시되어 있어, 질문에 답하는 데 필요한 주장은 빠지지 않았다.",
+    "④ 종합  주장 1개, 전략 0개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798607935.67504,
+      "end": 1798607941.586967
+    },
+    {
+      "name": "review",
+      "start": 1798607956.733762,
+      "end": 1798607959.527301
+    },
+    {
+      "name": "synthesize",
+      "start": 1798607959.528867,
+      "end": 1798607962.030972
+    }
+  ],
+  "stats": {
+    "tokens": 21331,
+    "seconds": 26.4,
+    "calls": {
+      "search_web": 4,
+      "read_video": 0
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-luna"
+    }
+  }
+}

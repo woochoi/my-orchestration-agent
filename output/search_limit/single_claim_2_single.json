@@ -1,0 +1,97 @@
+{
+  "question": "\"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?",
+  "result": {
+    "answer": "이 말은 전 구글 X 최고사업책임자(CBO)인 **모 가댓(Mo Gawdat)**이 한 발언이다. 그는 AI가 인간보다 모든 일을 훨씬 잘하게 되면 “All of the jobs are going away”라고 주장했지만, 제시된 것은 그의 전망과 비유이지 전체 일자리가 사라짐을 입증하는 연구·통계는 아니다. 따라서 발언 자체는 사실이나, 전망의 근거는 현재 자료만으로 **판단 보류**가 맞다. [1][2]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "영상 자막은 해당 발언자를 모 가댓으로 소개하고, 그가 직접 “All of the jobs are going away”라고 말한 대목을 담고 있다. 따라서 이 표현의 발언자는 모 가댓으로 확인된다.",
+        "support": [
+          {
+            "text": "영상은 모 가댓을 전 구글 X 최고사업책임자라고 소개하며, 그가 모든 일자리가 사라질 것이라고 직접 말한 내용을 전한다.",
+            "quote": "That is what Mo Gawdat, the former Chief Business Officer at Google X, says.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null
+          },
+          {
+            "text": "모 가댓은 새 일자리가 생기지 않을 것이며 모든 일자리가 사라질 것이라고 말했다.",
+            "quote": "I'm saying not gonna happen. Okay? All of the jobs are going away.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null
+          }
+        ],
+        "against": [],
+        "missing": "발언자와 발언 문구는 영상으로 확인했지만, 원 강연의 독립적인 녹화본·공식 기록은 이번 조사에서 확보하지 못했다.",
+        "leads": "",
+        "title": "발언자 확인",
+        "kind": "발언 확인",
+        "claim": "모 가댓은 AI로 인해 “모든 일자리가 사라진다”고 말했다.",
+        "dropped": [],
+        "idx": 0,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "가댓은 AI가 인간보다 모든 일을 잘하게 될 것이라는 자신의 전제를 놓고 결론을 제시했지만, 이 대목에는 전제를 검증할 연구·고용통계·추정 방법이 제시되지 않는다. 오히려 그는 자신은 작가 일을 계속 더 잘하겠다고 말하고 소프트웨어 개발자가 회사를 돕는 미래도 말해, ‘모든 일자리’의 범위와 정의도 일관되게 확정되지 않는다.",
+        "support": [],
+        "against": [],
+        "missing": "국제기구·통계기관·학술 연구의 원자료를 찾기 위해 여러 검색을 했지만 검색 도구가 결과를 반환하지 않아, 상반된 독립 근거 두 곳 이상을 확보하지 못했다. 따라서 이 전망의 실제 타당성을 확정할 수 없다.",
+        "leads": "",
+        "title": "‘모든 일자리’ 전망의 근거",
+        "kind": "주장 검증",
+        "claim": "AI 때문에 모든 일자리가 사라진다는 모 가댓의 전망은 검증 가능한 근거로 뒷받침된다.",
+        "dropped": [
+          {
+            "text": "가댓은 AI가 인간이 하는 모든 일보다 훨씬 잘하게 될 경우 사람들이 일자리를 잃을 것이라고 자신의 전망을 설명한다.",
+            "quote": "Because as the industry sells to you, when artificial intelligence starts to become so much better than us at everything that we can do, then your typical expectation is that we're all gonna run out of jobs. Right? And I probably think that's true.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null,
+            "side": "support",
+            "why": "영상은 판정 근거로 쓰지 않음"
+          },
+          {
+            "text": "가댓은 AI가 글을 더 잘 쓴다고 보면서도 자신은 작가로서 계속 쓰고 더 잘하겠다고 말한다.",
+            "quote": "Instead of me saying I'm going to lose my job as an author, what I decide to do is I'm going to double down and write even more.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null,
+            "side": "against",
+            "why": "영상은 판정 근거로 쓰지 않음"
+          },
+          {
+            "text": "가댓은 미래 경제의 예로 소프트웨어 개발자가 자신의 회사를 돕는다고 말한다.",
+            "quote": "And you're a software developer, you help me run my software company.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null,
+            "side": "against",
+            "why": "영상은 판정 근거로 쓰지 않음"
+          }
+        ],
+        "idx": 1,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "stats": {
+    "tokens": 22305,
+    "seconds": 24.1,
+    "calls": {
+      "search_web": 8,
+      "read_video": 1
+    },
+    "budget": {
+      "search_web": 8,
+      "read_video": 2
+    },
+    "models": {
+      "single": "gpt-5.6-terra"
+    }
+  }
+}

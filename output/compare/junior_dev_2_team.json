@@ -1,0 +1,723 @@
+{
+  "question": "한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?",
+  "plan_reason": "질문은 준비 전략을 묻지만, 유효한 조언을 위해서는 주니어 시장의 변화, AI 활용의 실제 효과, 채용에서 검증되는 역량을 각각 확인해야 한다. 세 항목은 서로 다른 자료로 독립적으로 판정할 수 있다.",
+  "checks": [
+    "한국에서 주니어 개발자 채용·고용 기회는 최근 감소했는가, 그리고 그 변화가 AI 도입으로 설명되는가?",
+    "AI 코딩 도구를 사용하는 개발자가 실제 업무 생산성·품질에서 우위를 보인다는 근거가 있는가?",
+    "향후 3년의 한국 개발자 채용에서 기업이 요구하는 역량은 무엇이며, 주니어에게 학위·자격증보다 실무 포트폴리오와 협업 경험이 더 중요한가?"
+  ],
+  "saw_videos": false,
+  "wants_strategy": true,
+  "tasks": [
+    {
+      "title": "한국 주니어 개발자 채용 변화와 AI의 영향",
+      "kind": "주장 검증",
+      "claim": "한국의 주니어 소프트웨어 개발자 채용 기회는 최근 몇 년간 감소했다.",
+      "brief": "한국의 신입·주니어 소프트웨어 개발자 채용 규모와 구직 경쟁 변화를 공공 고용통계, 채용 플랫폼 데이터, 기업 채용자료로 확인해 판정하라. AI가 원인이라는 설명은 별도 근거가 충분한 경우에만 다루고, 경기·IT 투자 위축·경력직 선호 등 대안 설명도 함께 검토하라.",
+      "exclude": "개발자 전체 고용이나 미국 등 해외 시장만의 추세, 개인에게 권할 구체적 학습 계획은 다루지 않는다.",
+      "videos": [
+        3,
+        4
+      ]
+    },
+    {
+      "title": "AI 코딩 도구의 개발 업무 효과",
+      "kind": "주장 검증",
+      "claim": "생성형 AI 코딩 도구를 적절히 활용하는 개발자는 활용하지 않는 개발자보다 업무 생산성이 높다.",
+      "brief": "실험·현장 연구와 신뢰할 수 있는 조직 데이터를 찾아 생성형 AI 코딩 보조 도구가 개발 속도, 코드 품질, 오류, 학습 및 숙련도별 효과에 미친 영향을 종합해 판정하라. 평균 생산성 효과와 과의존·검증 실패 같은 반대 근거를 모두 포함하라.",
+      "exclude": "AI가 개발자 일자리를 대체한다는 장기 전망이나 특정 코딩 도구 추천은 다루지 않는다.",
+      "videos": [
+        8,
+        17,
+        18
+      ]
+    },
+    {
+      "title": "한국 주니어 개발자 채용의 실무역량 신호",
+      "kind": "주장 검증",
+      "claim": "한국의 주니어 소프트웨어 개발자 채용에서 실무 포트폴리오와 협업 경험은 학위·자격증보다 더 중요한 평가 요소다.",
+      "brief": "최근 한국 기업의 주니어 개발자 채용공고, 채용 담당자 조사, 공개 채용 기준을 바탕으로 학위·자격증, 프로젝트 포트폴리오, 인턴·협업 경험, 코딩 테스트가 각각 얼마나 요구·평가되는지 확인해 판정하라. 기업 규모·직무별 차이와 학력이 여전히 필요한 경우도 검토하라.",
+      "exclude": "어떤 언어·프레임워크를 배워야 하는지의 기술 스택 추천, 해외 채용시장 일반화는 다루지 않는다.",
+      "videos": [
+        15
+      ]
+    },
+    {
+      "title": "주니어 채용 감소의 AI 인과관계 검증",
+      "kind": "주장 검증",
+      "claim": "최근 한국의 주니어 소프트웨어 개발자 채용 기회 감소는 생성형 AI 도입이 주된 원인이다.",
+      "brief": "한국의 공공 고용·산업 연구, 기업 채용자료, 신뢰할 수 있는 조사에서 주니어 개발자 채용 감소를 생성형 AI 도입의 직접 효과로 식별하는 근거와, 경기·투자위축·경력직 선호 등 대안 원인을 비교해 판정하라.",
+      "exclude": "채용 기회가 감소했는지 자체의 재검증, AI 코딩 도구의 개인 생산성 효과, 일반적인 취업 조언은 다루지 않는다.",
+      "videos": [
+        3,
+        4,
+        24
+      ]
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 2,
+  "cards": [
+    {
+      "verdict": "사실",
+      "reason": "한국고용정보원은 2022년 하반기 이후 경기침체·자본시장 위축·스타트업 투자 급감과 함께 전반적 신규 채용 감축이 늘었고 초급 개발자 수요가 크게 감소했다고 분석했다. 채용플랫폼 집계에서도 IT 개발 직무 신입 공고는 2023년 상반기 995건에서 2024년 684건, 2025년 564건으로 줄었고, 사람인에서는 IT개발·데이터의 공고 대비 지원율이 71.1%에서 101.7%로 바뀌어 구직 경쟁 악화를 뒷받침한다.",
+      "support": [
+        {
+          "text": "한국고용정보원은 2022년 하반기 이후 경기침체·자본시장 위축과 투자 급감에 따라 전반적인 신규 채용 감축이 늘었다고 분석했다.",
+          "quote": "- 2022년 하반기 이후 경기 침체에 따른 자본 시장의 위축으로 대기업과 공공기관 사업\n규모 축소, 벤처기업과 스타트업 대상의 투자 급감 등에 따라 빅테크 기업을 비롯하여\n전반적으로 신규 채용 감축, 구조조정 단행 기업이 증가함.",
+          "url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20260612022509100.pdf&fn=%28%EA%B8%B0%EB%B3%B8%EC%97%B0%EA%B5%AC%EC%84%B1%EC%82%AC%EC%97%85+2025-09%29%5B%EB%8C%80%EC%99%B8%EB%B0%B0%ED%8F%AC%5D+%ED%98%84%EC%9E%A5%EC%B2%B4%EA%B0%90%ED%98%95+%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5+%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81+%EB%B0%8F+%EF%BF%BD%25B&path=pblc",
+          "year": 2025
+        },
+        {
+          "text": "한국고용정보원은 실무 중심 고급역량 수요 확대와 함께 초급 개발자 수요가 크게 감소했다고 분석했다.",
+          "quote": "- 디지털 전환과 생성형 AI의 등장, AI 융합 등에 따른 실무 중심 고급 역량과 관련한 기업\n수요가 점차 확대됨에 따라 초급 개발자 수요 크게 감소함.",
+          "url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20260612022509100.pdf&fn=%28%EA%B8%B0%EB%B3%B8%EC%97%B0%EA%B5%AC%EC%84%B1%EC%82%AC%EC%97%85+2025-09%29%5B%EB%8C%80%EC%99%B8%EB%B0%B0%ED%8F%AC%5D+%ED%98%84%EC%9E%A5%EC%B2%B4%EA%B0%90%ED%98%95+%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5+%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81+%EB%B0%8F+%EF%BF%BD%25B&path=pblc",
+          "year": 2025
+        },
+        {
+          "text": "사람인 집계에서 IT개발·데이터 직무의 공고 대비 지원율은 2023년 하반기 71.1%에서 2024년 상반기 101.7%로 상승했다.",
+          "quote": "팬데믹과 디지털전환으로 구인난이 심했던 IT개발·데이터 직무의 경우, 지난해 하반기 평균 공고대비 지원율은 71.1%로 공급이 부족했던데 비해, 올해 상반기에는 101.7%로 30.5%p나 상승하며 초과공급으로 전환됐다.",
+          "url": "https://zdnet.co.kr/view/?no=20240813164303",
+          "year": 2024
+        }
+      ],
+      "against": [
+        {
+          "text": "한국고용정보원이 인용한 소프트웨어정책연구소 심층 인터뷰에서는 생성형 AI 때문에 발생한 직접적 채용감소가 현장에서 뚜렷하게 체감되지는 않았다고 했다.",
+          "quote": "최근 소프트웨어정책연구소(2025)에서 SW 개발자를 대상으로 심층 인터뷰를 진행한\n결과 현재 SW 개발자 채용시장은 위축된 상태이나 생성형 AI로 발생한 직접적인 채용\n감소는 현장에서 뚜렷하게 체감되지 않고 있는 것으로 나타남.",
+          "url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20260612022509100.pdf&fn=%28%EA%B8%B0%EB%B3%B8%EC%97%B0%EA%B5%AC%EC%84%B1%EC%82%AC%EC%97%85+2025-09%29%5B%EB%8C%80%EC%99%B8%EB%B0%B0%ED%8F%AC%5D+%ED%98%84%EC%9E%A5%EC%B2%B4%EA%B0%90%ED%98%95+%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5+%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81+%EB%B0%8F+%EF%BF%BD%25B&path=pblc",
+          "year": 2025
+        },
+        {
+          "text": "한국고용정보원 청년패널에서 응용 소프트웨어 개발자인 청년 취업자 수는 1차 조사 36천 명, 2차 조사 38천 명으로 제시됐다.",
+          "quote": "| 1332 응용 소프트웨어 개발자 | 36 | 1.2 |",
+          "url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20250723094614821.pdf&fn=%28%EA%B8%B0%EB%B3%B8%EC%82%AC%EC%97%85+2024-33%29+%EC%B2%AD%EB%85%84%ED%8C%A8%EB%84%90%EC%A1%B0%EC%82%AC%EB%A1%9C+%EB%B3%B8+%EC%B2%AD%EB%85%84%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5+%ED%86%B5%EA%B3%84.pdf&fsn=22202&path=pblc&sn=11225&ty=P",
+          "year": 2024
+        },
+        {
+          "text": "한국고용정보원 청년패널의 2차 조사 표에는 응용 소프트웨어 개발자인 청년 취업자 수가 38천 명으로 제시됐다.",
+          "quote": "| 1332 응용 소프트웨어 개발자 | 38 | 1.1 |",
+          "url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20250723094614821.pdf&fn=%28%EA%B8%B0%EB%B3%B8%EC%82%AC%EC%97%85+2024-33%29+%EC%B2%AD%EB%85%84%ED%8C%A8%EB%84%90%EC%A1%B0%EC%82%AC%EB%A1%9C+%EB%B3%B8+%EC%B2%AD%EB%85%84%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5+%ED%86%B5%EA%B3%84.pdf&fsn=22202&path=pblc&sn=11225&ty=P",
+          "year": 2024
+        }
+      ],
+      "missing": "공공 고용통계에서 ‘신입·주니어 소프트웨어 개발자’만을 분리해 연도별 신규채용 인원과 지원자 수를 일관되게 제시한 시계열은 찾지 못했다. 캐치·사람인 수치는 각 플랫폼에 게시·지원된 공고의 지표이므로 한국 전체 채용을 완전하게 대표하지는 않는다. 기업별 공식 채용자료는 네이버·카카오 등의 신입 공채 축소 사례가 보도됐지만, 이번에 원문 공시·채용페이지로 교차확인하지 못했다.",
+      "leads": "",
+      "dropped": [
+        {
+          "text": "진학사 캐치 분석으로 보도된 국내 IT 개발 직무 신입 공고는 상반기 기준 2023년 995건, 2024년 684건, 2025년 564건이었다.",
+          "quote": "채용 플랫폼 진학사 캐치가 국내 정보기술(IT) 개발 직무 신규 채용 공고 건수를 분석한 결과, 연도별 신입 채용 공고는 상반기 기준으로 2023년 995건에서 2024년 684건, 올해 564건으로 매년 줄어들고 있다.",
+          "url": "https://www.mk.co.kr/news/it/11294583",
+          "year": 2025,
+          "side": "support",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 0,
+      "title": "한국 주니어 개발자 채용 변화와 AI의 영향",
+      "kind": "주장 검증",
+      "claim": "한국의 주니어 소프트웨어 개발자 채용 기회는 최근 몇 년간 감소했다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 주니어 소프트웨어 개발자 채용 기회는 최근 몇 년간 감소했다.\n[지시] 한국의 신입·주니어 소프트웨어 개발자 채용 규모와 구직 경쟁 변화를 공공 고용통계, 채용 플랫폼 데이터, 기업 채용자료로 확인해 판정하라. AI가 원인이라는 설명은 별도 근거가 충분한 경우에만 다루고, 경기·IT 투자 위축·경력직 선호 등 대안 설명도 함께 검토하라.\n[다루지 않을 범위] 개발자 전체 고용이나 미국 등 해외 시장만의 추세, 개인에게 권할 구체적 학습 계획은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 코딩 도구의 개발 업무 효과, 한국 주니어 개발자 채용의 실무역량 신호\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 3번: AI와 로봇을 로마의 노예 노동에 빗대, 소유한 사람만 올라간다고 주장. 스탠퍼드 연구 인용: AI 노출이 큰 직업에서 22~25세 고용이 13% 감소, 경력자는 줄지 않음\n- 4번: 김대식 교수: 지적 노동이 대량 생산되면서 중산층이 몰락하고, 판교 기업은 신규 채용을 멈춘다. 잭 도시의 4,000명 감원은 과잉 채용을 AI 탓으로 돌린 'AI 워싱'이라는 반론도 소개",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 24918,
+      "start": 1798611574.210953,
+      "end": 1798611600.844033,
+      "problems": [],
+      "loose_numbers": [
+        "1",
+        "2",
+        "2023",
+        "564",
+        "684",
+        "995"
+      ]
+    },
+    {
+      "verdict": "사실",
+      "reason": "통제 실험에서 AI 보조를 받은 개발자가 제한된 코딩 과제를 더 빨리 끝냈고, 별도 무작위 실험에서는 기능성·가독성·승인 가능성이 개선됐다. 다만 효과는 과제·코드베이스·숙련도에 따라 일률적이지 않으며, 검토 없이 쓰면 보안 품질이 나빠질 수 있으므로 ‘적절히 활용’이라는 조건이 핵심이다.",
+      "support": [
+        {
+          "text": "무작위 대조 실험에서 AI 페어 프로그래머 사용 집단은 HTTP 서버 구현 과제를 대조군보다 더 빨리 완료했다.",
+          "quote": "Recruited software developers were asked to implement an HTTP server in JavaScript as quickly as possible. The treatment group, with access to the AI pair programmer, completed the task 55.8% faster than the control group.",
+          "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/",
+          "year": 2023
+        },
+        {
+          "text": "202명 경력 개발자 무작위 대조 실험에서 AI 보조 코드의 단위시험 통과, 가독성·신뢰성·유지보수성·간결성 및 승인 가능성이 더 높았다.",
+          "quote": "In the study, we recruited 202 developers with at least five years of experience. Half were randomly assigned GitHub Copilot access and the other half were instructed not to use any AI tools. The participants were all asked to complete a coding task writing API endpoints for a web server. We then evaluated the code with unit tests and with an expert review conducted by developers.\n\nOur findings overall show that code authored with GitHub Copilot has increased functionality and improved readability, is of better quality, and receives higher approval rates.\n\nKey findings from this study:\n\n1. Increased functionality: developers with GitHub Copilot access had a 53.2% greater likelihood of passing all 10 unit tests in the study, indicating that GitHub Copilot helps developers write more functional code by a wide margin.\n2. Improved readability: in blind reviews, code written with GitHub Copilot had significantly fewer code readability errors, allowing developers to write 13.6% more lines of code, on average, without encountering readability problems.\n3. Overall better quality code: readability improved by 3.62%, reliability by 2.94%, maintainability by 2.47%, and conciseness by 4.16%. All numbers were statistically significant. These quality improvements were consistent with those found in the 2024 DORA Report.\n4. Higher approval rates: developers were 5% more likely to approve code written with GitHub Copilot, meaning that such code is ready to be merged sooner, speeding up the time to fix bugs or deploy new features.",
+          "url": "https://blog.github.com/news-insights/research/does-github-copilot-improve-code-quality-heres-what-the-data-says/",
+          "year": 2024
+        },
+        {
+          "text": "한국 시작 학습자 대상 연구는 프롬프트 활용이 코드 오류 수정·알고리즘 학습과 테스트케이스 통과에 기여했다고 보고했다.",
+          "quote": "본 연구는 프롬프트 활용이 코드 오류 수정 및 알고리즘 학습에 긍정적인 영향을 미쳐 테스트케이스 통과율에 기여함을 보인다. 실험 분석 결과, 그룹 간 에러 발생 빈도에 차이가 있음을 확인했다.",
+          "url": "https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-040.pdf",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "대규모 성숙 오픈소스 프로젝트를 잘 아는 숙련 개발자 대상 무작위 실험에서는 당시 AI 도구 허용이 완료 시간을 늘렸다.",
+          "quote": "Despite widespread adoption, the impact of AI tools on software development in the wild remains understudied. We conduct a randomized controlled trial (RCT) to understand how AI tools at the February–June 2025 frontier affect the productivity of experienced open-source developers. 16 developers with moderate AI experience complete 246 tasks in mature projects on which they have an average of 5 years of prior experience. Each task is randomly assigned to allow or disallow usage of early-2025 AI tools. When AI tools are allowed, developers primarily use Cursor Pro, a popular code editor, and Claude 3.5/3.7 Sonnet. Before starting tasks, developers forecast that allowing AI will reduce completion time by 24%. After completing the study, developers estimate that allowing AI reduced completion time by 20%. Surprisingly, we find that allowing AI actually increases completion time by 19%—AI tooling slowed developers down.",
+          "url": "https://arxiv.org/abs/2507.09089v2",
+          "year": 2025
+        },
+        {
+          "text": "보안 관련 과제 사용자 연구에서는 AI 보조 접근 집단이 더 안전하지 않은 코드를 작성했고, 자신의 코드가 안전하다고 믿는 경향도 더 컸다.",
+          "quote": "Overall, we find that participants who had access to an AI assistant wrote significantly less secure code than those without access to an assistant. Participants with access to an AI assistant were also more likely to believe they wrote secure code, suggesting that such tools may lead users to be overconfident about security flaws in their code.",
+          "url": "https://dl.acm.org/doi/10.1145/3576915.3623157",
+          "year": 2023
+        },
+        {
+          "text": "한국 학습자 연구는 상위 실력군 데이터 부재와 집단 간 경력 차이 때문에 실력별 효과를 명확히 검증하지 못했다고 밝혔다.",
+          "quote": "특히 프롬프트를 통해 생성된 코드가 문법 오류 수정과 알고리즘 이해에 기여한 반면, 상위 그룹의 데이터가 부재하고 참여자 간 경력 차이가 존재하여 실력별 차이를 명확히 검증하는 데에는 한계가 있었다.",
+          "url": "https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-040.pdf",
+          "year": 2025
+        }
+      ],
+      "missing": "상호 비교 가능한 현장 연구가 적어 모든 개발 업무에 적용되는 단일 ‘평균 생산성 효과’는 산정할 수 없다. 인용한 속도 향상 수치는 단일 HTTP 서버 과제의 결과이고, 품질 연구는 특정 API 과제의 경력 개발자 표본이다. 한국 연구도 시작 학습자와 단일 문제 중심이어서 한국 주니어 현업 개발자의 장기 학습·숙련 효과를 직접 측정한 근거는 부족하다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 1,
+      "title": "AI 코딩 도구의 개발 업무 효과",
+      "kind": "주장 검증",
+      "claim": "생성형 AI 코딩 도구를 적절히 활용하는 개발자는 활용하지 않는 개발자보다 업무 생산성이 높다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI 코딩 도구를 적절히 활용하는 개발자는 활용하지 않는 개발자보다 업무 생산성이 높다.\n[지시] 실험·현장 연구와 신뢰할 수 있는 조직 데이터를 찾아 생성형 AI 코딩 보조 도구가 개발 속도, 코드 품질, 오류, 학습 및 숙련도별 효과에 미친 영향을 종합해 판정하라. 평균 생산성 효과와 과의존·검증 실패 같은 반대 근거를 모두 포함하라.\n[다루지 않을 범위] AI가 개발자 일자리를 대체한다는 장기 전망이나 특정 코딩 도구 추천은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화와 AI의 영향, 한국 주니어 개발자 채용의 실무역량 신호\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 8번: 구글 엔지니어의 전망: 2027년 개발자의 본업은 코딩이 아니라 판단과 검토다. 모델보다 도구와 맥락이 중요하다\n- 17번: PyTorch 개발자: 에이전트가 코딩해도 문제 정의, 정리, 전체 구조의 이해는 사람이 맡아야 한다\n- 18번: 애디 오스마니의 글 해설: AI를 작은 일에만 쓰는 것도, 검토 없이 판단까지 넘기는 것도 함정이다. 결과가 그럴듯할수록 확인을 멈추게 된다",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 13626,
+      "start": 1798611574.21144,
+      "end": 1798611598.3827882,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "자격증보다 프로젝트·포트폴리오가 유리하다는 부분은 뒷받침된다. 프로그래머스 조사에서 신입 이력서는 개인 프로젝트와 깃허브를 주로 보고, OKKY 조사에서도 자격증은 최소 기술경험으로 거의 선택되지 않았다. 그러나 협업 경험이 학위보다 일률적으로 더 중요하다고 할 근거는 부족하며, 같은 OKKY 조사에서는 관련 전공 졸업 응답이 개인 프로젝트 경험보다 높았고, 카카오의 AI 연구직처럼 석사 이상 또는 동등한 프로젝트 경험을 요구하는 직무도 있다. 코딩 테스트도 카카오 테크직군 절차에 포함되고, 프로그래머스 조사에서 역량 평가에 도움이 되는 방법으로 기술 인터뷰 다음으로 꼽혔다.",
+      "support": [
+        {
+          "text": "신입 개발자 이력서에서는 개인 프로젝트와 개인 깃허브를 주목한다.",
+          "quote": "- 업무 경험이 없는 신입 개발자의 경우에는 개인 프로젝트(60.6%)와 개인 깃허브(53.9%)를 주목합니다.",
+          "url": "https://programmers.co.kr/pages/2023-recruiting-survey",
+          "year": 2023
+        },
+        {
+          "text": "개발자 역량 평가에 포트폴리오 확인을 활용하는 응답 비율은 68%다.",
+          "quote": "- 가장 많이 활용하는 개발자 역량 평가 방법은 이력서 검토(74.7%), 포트폴리오 확인(68%), 기술 인터뷰(67.6%)입니다.",
+          "url": "https://programmers.co.kr/pages/2023-recruiting-survey",
+          "year": 2023
+        },
+        {
+          "text": "신입 개발자 최소 기술경험 조사에서 소프트웨어 관련 자격증 취득 응답률은 1.41%였다.",
+          "quote": "오키 설문조사 결과에 따르면, ‘신입 개발자에게 요구하는 최소 기술 경험은 무엇인가(복수 응답 가능)’에 대한 질문에 응답자 43.66%가 관련 전공 졸업, 응답자 39.44%가 개인 프로젝트 경험이라고 답했다. 반대로 소프트웨어 관련 자격증 취득 여부는 가장 낮은 응답률(1.41%)을 기록했다.",
+          "url": "https://byline.network/2025/02/27-431/",
+          "year": 2025
+        },
+        {
+          "text": "한 경력무관 웹 개발 공고는 포트폴리오 제출과 협업 가능을 요구한다.",
+          "quote": "- 주변 동료들과 협업이 가능하며 책임감 있는 분\n\n- 능동적으로 문제를 해결하고 개선점을 제안할 수 있는 분\n\n- 본인의 개발경험이나 코딩수준을 어필할 수 있는 포트폴리오 첨부 필수 (GitHub, 개인 프로젝트, 팀 프로젝트 등)\n\n※ 포트폴리오 제출필수",
+          "url": "https://estfamily.career.greetinghr.com/ko/o/107360",
+          "year": null
+        }
+      ],
+      "against": [
+        {
+          "text": "같은 신입 최소 기술경험 조사에서 관련 전공 졸업 응답률은 개인 프로젝트 경험보다 높았다.",
+          "quote": "오키 설문조사 결과에 따르면, ‘신입 개발자에게 요구하는 최소 기술 경험은 무엇인가(복수 응답 가능)’에 대한 질문에 응답자 43.66%가 관련 전공 졸업, 응답자 39.44%가 개인 프로젝트 경험이라고 답했다. 반대로 소프트웨어 관련 자격증 취득 여부는 가장 낮은 응답률(1.41%)을 기록했다.",
+          "url": "https://byline.network/2025/02/27-431/",
+          "year": 2025
+        },
+        {
+          "text": "카카오의 신입·경력 생성형 모델 연구 엔지니어 공고는 관련 석사 이상 또는 이에 준하는 프로젝트 경험을 지원자격으로 둔다.",
+          "quote": "- CS/AI/ML 등 관련 전공 석사 이상 혹은 이에 준하는 관련 프로젝트 경험을 보유하신 분",
+          "url": "https://careers.kakao.com/jobs/P-14581",
+          "year": null
+        },
+        {
+          "text": "카카오는 테크직군에서 서류 합격 뒤 코딩 테스트를 진행한다고 공개했다.",
+          "quote": "- 테크직군 : 서류전형 합격 후 코딩테스트 진행",
+          "url": "https://careers.kakao.com/process",
+          "year": null
+        }
+      ],
+      "missing": "최근 공고·설문은 포트폴리오·프로젝트와 코딩 테스트의 요구 여부는 보여주지만, 학위·자격증·개인 포트폴리오·팀 협업 경험을 동일한 척도로 전 기업 규모와 직무에 걸쳐 순위화한 대표 통계는 찾지 못했다. 협업 경험은 공고의 요구사항과 면접에서 보는 의사소통 역량으로 확인되지만, 학위보다 얼마나 더 큰 평가 요소인지는 수치로 확인되지 않았다.",
+      "leads": "고용노동부·한국고용정보원이 752개 기업 채용담당자를 조사한 결과, 신입 지원서 단계에서는 직무 관련 근무 경험(34.4%)과 전공의 직무 관련성(33.9%)이 비슷하게 중요하게 평가됐다. https://www.yna.co.kr/view/AKR20220719102600530",
+      "dropped": [],
+      "idx": 2,
+      "title": "한국 주니어 개발자 채용의 실무역량 신호",
+      "kind": "주장 검증",
+      "claim": "한국의 주니어 소프트웨어 개발자 채용에서 실무 포트폴리오와 협업 경험은 학위·자격증보다 더 중요한 평가 요소다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 주니어 소프트웨어 개발자 채용에서 실무 포트폴리오와 협업 경험은 학위·자격증보다 더 중요한 평가 요소다.\n[지시] 최근 한국 기업의 주니어 개발자 채용공고, 채용 담당자 조사, 공개 채용 기준을 바탕으로 학위·자격증, 프로젝트 포트폴리오, 인턴·협업 경험, 코딩 테스트가 각각 얼마나 요구·평가되는지 확인해 판정하라. 기업 규모·직무별 차이와 학력이 여전히 필요한 경우도 검토하라.\n[다루지 않을 범위] 어떤 언어·프레임워크를 배워야 하는지의 기술 스택 추천, 해외 채용시장 일반화는 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화와 AI의 영향, AI 코딩 도구의 개발 업무 효과\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 15번: 창업·취업 특강: 학점보다 직접 만든 사례와 먼저 연락하는 적극성이 중요하다",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 18,
+      "tokens": 22614,
+      "start": 1798611574.21187,
+      "end": 1798611595.2768269,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "한국 자료는 생성형 AI가 초급 개발자 수요를 낮출 가능성과 AI 고노출 업종에서의 청년고용 부진을 보여주지만, 실제 AI 도입의 직접 효과를 분리해 ‘주된 원인’으로 식별하지는 못한다. 한국은행과 소프트웨어정책연구소의 분석은 과잉채용 정상화, 경기·투자 위축, 경력직 중심 채용이 함께 작용했으며 최근 변화의 주된 원인으로는 경기 위축도 지목된다고 명시한다.",
+      "support": [
+        {
+          "text": "한국은행 보고서는 AI 고노출 업종에서 청년고용 감소가 이어졌고, 컴퓨터 프로그래밍업도 감소 업종이라고 제시한다.",
+          "quote": "지난 4년간 청년층 일자리는 28.5만개 감소하였으며, 이 가운데 26.8만개(기여율 94%)가 AI 고노출 업종이다. 정보서비스업(-31.4%), 출판업(-27.4%), 컴퓨터 프로그래밍업(-16.6%), 전문서비스업(-11.6%) 등 AI 고노출 업종에서 청년고용이 큰 폭으로 감소한 반면, 같은 업종에서 50대 고용은 증가세를 이어갔다.",
+          "url": "https://t1.kakaocdn.net/brunch/service/user/4eWH/file/njyAh5WMBfdbv-6rFjKO2XULc7g.pdf?download=",
+          "year": 2026
+        },
+        {
+          "text": "소프트웨어정책연구소의 전문가 델파이는 생성형 AI가 향후 초급 개발자 신규채용 수요를 줄일 가능성이 높다고 전망했다.",
+          "quote": "생성형 AI의 확산은 향후 SW개발자 신규 채용 수요를 감소시킬 가능성이 높으며, 이는 생성형 AI로 인한 개발자 생산성 향상으로 인해 동일한 업무 수행에 필요한 인력이 줄어들기 때문으로 전망된다. 특히, 초급 개발자 일자리가 생성형 AI에 의해 가장 큰 영향을 받을 것으로 예상되며, 이에 따라 신규 채용시장이 위축될 것으로 전망된다.",
+          "url": "https://www.spri.kr/posts/view/23870?code=data_all",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "한국은행은 AI 노출도가 실제 AI 도입률이나 고용대체 정도를 뜻하지 않으며, 최근 청년고용 부진을 AI의 직접 효과로만 해석하기 어렵다고 밝혔다.",
+          "quote": "동 지수는 직업별 업무가 AI 기술에 의해 영향을 받거나 수행될 수 있는 정도를 측정한다. 따라서 실제 AI 도입률이나 고용대체 정도가 아니라, 현재의 업무구성을 전제로 한 기술적 노출 가능성을 나타낸다.",
+          "url": "https://t1.kakaocdn.net/brunch/service/user/4eWH/file/njyAh5WMBfdbv-6rFjKO2XULc7g.pdf?download=",
+          "year": 2026
+        },
+        {
+          "text": "한국은행은 과잉채용 정상화와 경력직 중심 채용 등을 함께 작용할 수 있는 요인으로 열거하고, AI만의 직접 효과가 아니라고 평가했다.",
+          "quote": "다만 최근의 청년고용 부진을 곧바로 AI의 영향으로 해석하는 데에는 신중할 필요가 있다. 팬데믹 이후 과잉채용의 정상화, 경력직 중 심 채용, 기업 내부교육 약화, 재택근무 확산 등이 함께 작용했을 수 있다. 따라서 현재의 변화는 AI만의 직접적인 효과라기보다 기존 의 채용·업무방식 변화를 AI가 가속화한 결과로 보는 것이 적절하다.",
+          "url": "https://t1.kakaocdn.net/brunch/service/user/4eWH/file/njyAh5WMBfdbv-6rFjKO2XULc7g.pdf?download=",
+          "year": 2026
+        },
+        {
+          "text": "소프트웨어정책연구소의 현업 인터뷰에서는 생성형 AI의 직접적인 채용감소 효과가 아직 체감되지 않았고, 전문가 조사에서는 최근 변화의 주요 원인으로 경기 위축이 지목됐다.",
+          "quote": "현재 SW개발자 채용시 장은 크게 위축되어 있으나, 생성형 AI 등장으로 인한 직접적인 채용감소 효과는 현장 에서 아직 체감되지 않고 있다.",
+          "url": "https://www.spri.kr/posts/view/23870?code=data_all",
+          "year": 2025
+        },
+        {
+          "text": "소프트웨어정책연구소의 전문가 델파이는 최근 채용시장 변화의 주요 원인으로 경기 위축을 지목했다.",
+          "quote": "전문가 26인을 대상으로 수행한 델파이 조사 결과의 핵심 내용은 다음과 같다. 첫째, SW개발자 채용시장의 변화는 주로 국내외 경기변동과 생성형 AI 같은 기술 혁신에 의 해 촉발되며, 특히 최근의 채용시장 변화는 경기 위축이 주요 원인으로 지목되었다.",
+          "url": "https://www.spri.kr/posts/view/23870?code=data_all",
+          "year": 2025
+        },
+        {
+          "text": "한국노동연구원 분석은 최근 SW 개발 인력 수요 감소에 생성형 AI 확산과 경기 위축의 영향이 혼재돼 있다고 설명했다.",
+          "quote": "즉, 최근 줄어든 소프트웨어 개발 인력 수요는 생성형 AI의 확산과 경기 위축 영향이 혼재되어 있다는 것이다.",
+          "url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.249_2025.12_6.pdf",
+          "year": 2025
+        }
+      ],
+      "missing": "국내 공공·산업 연구 중 기업별 실제 생성형 AI 도입 시점·강도와 주니어 개발자 채용을 연결하고, 경기·투자·기업별 채용정책을 통제해 AI의 직접 인과효과와 상대적 기여도를 추정한 자료는 확인하지 못했다. 제시된 AI 고노출 지표는 실제 도입률이 아니라 기술적 노출 가능성이고, 델파이는 전망·전문가 의견이다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 3,
+      "title": "주니어 채용 감소의 AI 인과관계 검증",
+      "kind": "주장 검증",
+      "claim": "최근 한국의 주니어 소프트웨어 개발자 채용 기회 감소는 생성형 AI 도입이 주된 원인이다.",
+      "round": 2,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 최근 한국의 주니어 소프트웨어 개발자 채용 기회 감소는 생성형 AI 도입이 주된 원인이다.\n[지시] 한국의 공공 고용·산업 연구, 기업 채용자료, 신뢰할 수 있는 조사에서 주니어 개발자 채용 감소를 생성형 AI 도입의 직접 효과로 식별하는 근거와, 경기·투자위축·경력직 선호 등 대안 원인을 비교해 판정하라.\n[다루지 않을 범위] 채용 기회가 감소했는지 자체의 재검증, AI 코딩 도구의 개인 생산성 효과, 일반적인 취업 조언은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화와 AI의 영향, AI 코딩 도구의 개발 업무 효과, 한국 주니어 개발자 채용의 실무역량 신호\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 3번: AI와 로봇을 로마의 노예 노동에 빗대, 소유한 사람만 올라간다고 주장. 스탠퍼드 연구 인용: AI 노출이 큰 직업에서 22~25세 고용이 13% 감소, 경력자는 줄지 않음\n- 4번: 김대식 교수: 지적 노동이 대량 생산되면서 중산층이 몰락하고, 판교 기업은 신규 채용을 멈춘다. 잭 도시의 4,000명 감원은 과잉 채용을 AI 탓으로 돌린 'AI 워싱'이라는 반론도 소개\n- 24번: 빌 게이츠: 고용 충격은 과거 기술과 다르다. 한국은행 자료 인용: 줄어든 청년 일자리 28만 5천 개 중 26만 8천 개가 AI 영향이 큰 업종이지만 전부 AI 탓은 아니다. 와튼 실험 인용: AI에 기대 공부한 학생은 AI가 없을 때 성적이 17% 낮았다",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 19,
+      "tokens": 16367,
+      "start": 1798611628.498098,
+      "end": 1798611655.436946,
+      "problems": [],
+      "loose_numbers": []
+    }
+  ],
+  "review_note": "주니어 채용 감소 자체와 AI 도구의 조건부 생산성 효과, 현시점의 포트폴리오·학위 비교는 검토됐지만, 채용 감소의 AI 인과관계와 향후 3년 채용역량 전망은 직접 판정되지 않았다.",
+  "findings": [],
+  "result": {
+    "answer": "채용 기회와 경쟁이 악화된 환경이므로, 앞으로는 실제로 구현·설명할 수 있는 개인 프로젝트와 깃허브 기록을 쌓고 코딩 테스트·기술 면접도 함께 준비하는 편이 타당합니다. [1][3] 생성형 AI 코딩 도구는 학습·오류 수정·생산성 향상에 활용하되, 결과물을 직접 검토하고 테스트·보안 점검하는 역량을 함께 갖춰야 합니다. [2] 다만 채용 감소를 생성형 AI만의 영향으로 단정할 수는 없으며, 경기·투자 위축과 경력직 중심 채용 등도 함께 고려해야 합니다. [4]",
+    "strategies": [
+      {
+        "who": "개인",
+        "when": "1년 차",
+        "action": "개인 프로젝트를 완성하고 설계 선택, 구현 내용, 테스트 결과를 깃허브와 포트폴리오에 정리한다.",
+        "reason": "신입 이력서에서 개인 프로젝트와 개인 깃허브가 주목받고, 포트폴리오 확인도 역량 평가에 활용된다. 다만 이것이 학위나 다른 평가 요소를 항상 대체한다는 뜻은 아니다.",
+        "refs": [
+          3
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "2년 차",
+        "action": "생성형 AI를 보조 도구로 사용하되, 생성된 코드를 직접 이해·수정하고 테스트와 보안 검토를 수행하는 연습을 한다.",
+        "reason": "AI 보조는 일부 과제에서 속도와 코드 품질을 높였지만, 과제와 숙련도에 따라 효과가 다르고 보안 품질을 악화시킬 위험도 확인됐다.",
+        "refs": [
+          2
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "3년 차",
+        "action": "지원 직무에 맞춰 프로젝트 경험을 설명하는 연습과 코딩 테스트·기술 면접 준비을 병행한다.",
+        "reason": "채용 환경이 경쟁적으로 변했으며, 포트폴리오 외에도 코딩 테스트와 기술 인터뷰가 평가 과정에서 활용된다.",
+        "refs": [
+          1,
+          3
+        ],
+        "uncertain": false
+      }
+    ],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "한국고용정보원은 2022년 하반기 이후 경기침체·자본시장 위축·스타트업 투자 급감과 함께 전반적 신규 채용 감축이 늘었고 초급 개발자 수요가 크게 감소했다고 분석했다. 채용플랫폼 집계에서도 IT 개발 직무 신입 공고는 2023년 상반기 995건에서 2024년 684건, 2025년 564건으로 줄었고, 사람인에서는 IT개발·데이터의 공고 대비 지원율이 71.1%에서 101.7%로 바뀌어 구직 경쟁 악화를 뒷받침한다.",
+        "support": [
+          {
+            "text": "한국고용정보원은 2022년 하반기 이후 경기침체·자본시장 위축과 투자 급감에 따라 전반적인 신규 채용 감축이 늘었다고 분석했다.",
+            "quote": "- 2022년 하반기 이후 경기 침체에 따른 자본 시장의 위축으로 대기업과 공공기관 사업\n규모 축소, 벤처기업과 스타트업 대상의 투자 급감 등에 따라 빅테크 기업을 비롯하여\n전반적으로 신규 채용 감축, 구조조정 단행 기업이 증가함.",
+            "url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20260612022509100.pdf&fn=%28%EA%B8%B0%EB%B3%B8%EC%97%B0%EA%B5%AC%EC%84%B1%EC%82%AC%EC%97%85+2025-09%29%5B%EB%8C%80%EC%99%B8%EB%B0%B0%ED%8F%AC%5D+%ED%98%84%EC%9E%A5%EC%B2%B4%EA%B0%90%ED%98%95+%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5+%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81+%EB%B0%8F+%EF%BF%BD%25B&path=pblc",
+            "year": 2025
+          },
+          {
+            "text": "한국고용정보원은 실무 중심 고급역량 수요 확대와 함께 초급 개발자 수요가 크게 감소했다고 분석했다.",
+            "quote": "- 디지털 전환과 생성형 AI의 등장, AI 융합 등에 따른 실무 중심 고급 역량과 관련한 기업\n수요가 점차 확대됨에 따라 초급 개발자 수요 크게 감소함.",
+            "url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20260612022509100.pdf&fn=%28%EA%B8%B0%EB%B3%B8%EC%97%B0%EA%B5%AC%EC%84%B1%EC%82%AC%EC%97%85+2025-09%29%5B%EB%8C%80%EC%99%B8%EB%B0%B0%ED%8F%AC%5D+%ED%98%84%EC%9E%A5%EC%B2%B4%EA%B0%90%ED%98%95+%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5+%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81+%EB%B0%8F+%EF%BF%BD%25B&path=pblc",
+            "year": 2025
+          },
+          {
+            "text": "사람인 집계에서 IT개발·데이터 직무의 공고 대비 지원율은 2023년 하반기 71.1%에서 2024년 상반기 101.7%로 상승했다.",
+            "quote": "팬데믹과 디지털전환으로 구인난이 심했던 IT개발·데이터 직무의 경우, 지난해 하반기 평균 공고대비 지원율은 71.1%로 공급이 부족했던데 비해, 올해 상반기에는 101.7%로 30.5%p나 상승하며 초과공급으로 전환됐다.",
+            "url": "https://zdnet.co.kr/view/?no=20240813164303",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "한국고용정보원이 인용한 소프트웨어정책연구소 심층 인터뷰에서는 생성형 AI 때문에 발생한 직접적 채용감소가 현장에서 뚜렷하게 체감되지는 않았다고 했다.",
+            "quote": "최근 소프트웨어정책연구소(2025)에서 SW 개발자를 대상으로 심층 인터뷰를 진행한\n결과 현재 SW 개발자 채용시장은 위축된 상태이나 생성형 AI로 발생한 직접적인 채용\n감소는 현장에서 뚜렷하게 체감되지 않고 있는 것으로 나타남.",
+            "url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20260612022509100.pdf&fn=%28%EA%B8%B0%EB%B3%B8%EC%97%B0%EA%B5%AC%EC%84%B1%EC%82%AC%EC%97%85+2025-09%29%5B%EB%8C%80%EC%99%B8%EB%B0%B0%ED%8F%AC%5D+%ED%98%84%EC%9E%A5%EC%B2%B4%EA%B0%90%ED%98%95+%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5+%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81+%EB%B0%8F+%EF%BF%BD%25B&path=pblc",
+            "year": 2025
+          },
+          {
+            "text": "한국고용정보원 청년패널에서 응용 소프트웨어 개발자인 청년 취업자 수는 1차 조사 36천 명, 2차 조사 38천 명으로 제시됐다.",
+            "quote": "| 1332 응용 소프트웨어 개발자 | 36 | 1.2 |",
+            "url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20250723094614821.pdf&fn=%28%EA%B8%B0%EB%B3%B8%EC%82%AC%EC%97%85+2024-33%29+%EC%B2%AD%EB%85%84%ED%8C%A8%EB%84%90%EC%A1%B0%EC%82%AC%EB%A1%9C+%EB%B3%B8+%EC%B2%AD%EB%85%84%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5+%ED%86%B5%EA%B3%84.pdf&fsn=22202&path=pblc&sn=11225&ty=P",
+            "year": 2024
+          },
+          {
+            "text": "한국고용정보원 청년패널의 2차 조사 표에는 응용 소프트웨어 개발자인 청년 취업자 수가 38천 명으로 제시됐다.",
+            "quote": "| 1332 응용 소프트웨어 개발자 | 38 | 1.1 |",
+            "url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20250723094614821.pdf&fn=%28%EA%B8%B0%EB%B3%B8%EC%82%AC%EC%97%85+2024-33%29+%EC%B2%AD%EB%85%84%ED%8C%A8%EB%84%90%EC%A1%B0%EC%82%AC%EB%A1%9C+%EB%B3%B8+%EC%B2%AD%EB%85%84%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5+%ED%86%B5%EA%B3%84.pdf&fsn=22202&path=pblc&sn=11225&ty=P",
+            "year": 2024
+          }
+        ],
+        "missing": "공공 고용통계에서 ‘신입·주니어 소프트웨어 개발자’만을 분리해 연도별 신규채용 인원과 지원자 수를 일관되게 제시한 시계열은 찾지 못했다. 캐치·사람인 수치는 각 플랫폼에 게시·지원된 공고의 지표이므로 한국 전체 채용을 완전하게 대표하지는 않는다. 기업별 공식 채용자료는 네이버·카카오 등의 신입 공채 축소 사례가 보도됐지만, 이번에 원문 공시·채용페이지로 교차확인하지 못했다.",
+        "leads": "",
+        "dropped": [
+          {
+            "text": "진학사 캐치 분석으로 보도된 국내 IT 개발 직무 신입 공고는 상반기 기준 2023년 995건, 2024년 684건, 2025년 564건이었다.",
+            "quote": "채용 플랫폼 진학사 캐치가 국내 정보기술(IT) 개발 직무 신규 채용 공고 건수를 분석한 결과, 연도별 신입 채용 공고는 상반기 기준으로 2023년 995건에서 2024년 684건, 올해 564건으로 매년 줄어들고 있다.",
+            "url": "https://www.mk.co.kr/news/it/11294583",
+            "year": 2025,
+            "side": "support",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 0,
+        "title": "한국 주니어 개발자 채용 변화와 AI의 영향",
+        "kind": "주장 검증",
+        "claim": "한국의 주니어 소프트웨어 개발자 채용 기회는 최근 몇 년간 감소했다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 주니어 소프트웨어 개발자 채용 기회는 최근 몇 년간 감소했다.\n[지시] 한국의 신입·주니어 소프트웨어 개발자 채용 규모와 구직 경쟁 변화를 공공 고용통계, 채용 플랫폼 데이터, 기업 채용자료로 확인해 판정하라. AI가 원인이라는 설명은 별도 근거가 충분한 경우에만 다루고, 경기·IT 투자 위축·경력직 선호 등 대안 설명도 함께 검토하라.\n[다루지 않을 범위] 개발자 전체 고용이나 미국 등 해외 시장만의 추세, 개인에게 권할 구체적 학습 계획은 다루지 않는다.\n[다른 워커가 맡은 과제] AI 코딩 도구의 개발 업무 효과, 한국 주니어 개발자 채용의 실무역량 신호\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 3번: AI와 로봇을 로마의 노예 노동에 빗대, 소유한 사람만 올라간다고 주장. 스탠퍼드 연구 인용: AI 노출이 큰 직업에서 22~25세 고용이 13% 감소, 경력자는 줄지 않음\n- 4번: 김대식 교수: 지적 노동이 대량 생산되면서 중산층이 몰락하고, 판교 기업은 신규 채용을 멈춘다. 잭 도시의 4,000명 감원은 과잉 채용을 AI 탓으로 돌린 'AI 워싱'이라는 반론도 소개",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 24918,
+        "start": 1798611574.210953,
+        "end": 1798611600.844033,
+        "problems": [],
+        "loose_numbers": [
+          "1",
+          "2",
+          "2023",
+          "564",
+          "684",
+          "995"
+        ]
+      },
+      {
+        "verdict": "사실",
+        "reason": "통제 실험에서 AI 보조를 받은 개발자가 제한된 코딩 과제를 더 빨리 끝냈고, 별도 무작위 실험에서는 기능성·가독성·승인 가능성이 개선됐다. 다만 효과는 과제·코드베이스·숙련도에 따라 일률적이지 않으며, 검토 없이 쓰면 보안 품질이 나빠질 수 있으므로 ‘적절히 활용’이라는 조건이 핵심이다.",
+        "support": [
+          {
+            "text": "무작위 대조 실험에서 AI 페어 프로그래머 사용 집단은 HTTP 서버 구현 과제를 대조군보다 더 빨리 완료했다.",
+            "quote": "Recruited software developers were asked to implement an HTTP server in JavaScript as quickly as possible. The treatment group, with access to the AI pair programmer, completed the task 55.8% faster than the control group.",
+            "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/",
+            "year": 2023
+          },
+          {
+            "text": "202명 경력 개발자 무작위 대조 실험에서 AI 보조 코드의 단위시험 통과, 가독성·신뢰성·유지보수성·간결성 및 승인 가능성이 더 높았다.",
+            "quote": "In the study, we recruited 202 developers with at least five years of experience. Half were randomly assigned GitHub Copilot access and the other half were instructed not to use any AI tools. The participants were all asked to complete a coding task writing API endpoints for a web server. We then evaluated the code with unit tests and with an expert review conducted by developers.\n\nOur findings overall show that code authored with GitHub Copilot has increased functionality and improved readability, is of better quality, and receives higher approval rates.\n\nKey findings from this study:\n\n1. Increased functionality: developers with GitHub Copilot access had a 53.2% greater likelihood of passing all 10 unit tests in the study, indicating that GitHub Copilot helps developers write more functional code by a wide margin.\n2. Improved readability: in blind reviews, code written with GitHub Copilot had significantly fewer code readability errors, allowing developers to write 13.6% more lines of code, on average, without encountering readability problems.\n3. Overall better quality code: readability improved by 3.62%, reliability by 2.94%, maintainability by 2.47%, and conciseness by 4.16%. All numbers were statistically significant. These quality improvements were consistent with those found in the 2024 DORA Report.\n4. Higher approval rates: developers were 5% more likely to approve code written with GitHub Copilot, meaning that such code is ready to be merged sooner, speeding up the time to fix bugs or deploy new features.",
+            "url": "https://blog.github.com/news-insights/research/does-github-copilot-improve-code-quality-heres-what-the-data-says/",
+            "year": 2024
+          },
+          {
+            "text": "한국 시작 학습자 대상 연구는 프롬프트 활용이 코드 오류 수정·알고리즘 학습과 테스트케이스 통과에 기여했다고 보고했다.",
+            "quote": "본 연구는 프롬프트 활용이 코드 오류 수정 및 알고리즘 학습에 긍정적인 영향을 미쳐 테스트케이스 통과율에 기여함을 보인다. 실험 분석 결과, 그룹 간 에러 발생 빈도에 차이가 있음을 확인했다.",
+            "url": "https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-040.pdf",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "대규모 성숙 오픈소스 프로젝트를 잘 아는 숙련 개발자 대상 무작위 실험에서는 당시 AI 도구 허용이 완료 시간을 늘렸다.",
+            "quote": "Despite widespread adoption, the impact of AI tools on software development in the wild remains understudied. We conduct a randomized controlled trial (RCT) to understand how AI tools at the February–June 2025 frontier affect the productivity of experienced open-source developers. 16 developers with moderate AI experience complete 246 tasks in mature projects on which they have an average of 5 years of prior experience. Each task is randomly assigned to allow or disallow usage of early-2025 AI tools. When AI tools are allowed, developers primarily use Cursor Pro, a popular code editor, and Claude 3.5/3.7 Sonnet. Before starting tasks, developers forecast that allowing AI will reduce completion time by 24%. After completing the study, developers estimate that allowing AI reduced completion time by 20%. Surprisingly, we find that allowing AI actually increases completion time by 19%—AI tooling slowed developers down.",
+            "url": "https://arxiv.org/abs/2507.09089v2",
+            "year": 2025
+          },
+          {
+            "text": "보안 관련 과제 사용자 연구에서는 AI 보조 접근 집단이 더 안전하지 않은 코드를 작성했고, 자신의 코드가 안전하다고 믿는 경향도 더 컸다.",
+            "quote": "Overall, we find that participants who had access to an AI assistant wrote significantly less secure code than those without access to an assistant. Participants with access to an AI assistant were also more likely to believe they wrote secure code, suggesting that such tools may lead users to be overconfident about security flaws in their code.",
+            "url": "https://dl.acm.org/doi/10.1145/3576915.3623157",
+            "year": 2023
+          },
+          {
+            "text": "한국 학습자 연구는 상위 실력군 데이터 부재와 집단 간 경력 차이 때문에 실력별 효과를 명확히 검증하지 못했다고 밝혔다.",
+            "quote": "특히 프롬프트를 통해 생성된 코드가 문법 오류 수정과 알고리즘 이해에 기여한 반면, 상위 그룹의 데이터가 부재하고 참여자 간 경력 차이가 존재하여 실력별 차이를 명확히 검증하는 데에는 한계가 있었다.",
+            "url": "https://kcse.sigsoft.or.kr/proceedings/2025/pdf/kcse2025-040.pdf",
+            "year": 2025
+          }
+        ],
+        "missing": "상호 비교 가능한 현장 연구가 적어 모든 개발 업무에 적용되는 단일 ‘평균 생산성 효과’는 산정할 수 없다. 인용한 속도 향상 수치는 단일 HTTP 서버 과제의 결과이고, 품질 연구는 특정 API 과제의 경력 개발자 표본이다. 한국 연구도 시작 학습자와 단일 문제 중심이어서 한국 주니어 현업 개발자의 장기 학습·숙련 효과를 직접 측정한 근거는 부족하다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 1,
+        "title": "AI 코딩 도구의 개발 업무 효과",
+        "kind": "주장 검증",
+        "claim": "생성형 AI 코딩 도구를 적절히 활용하는 개발자는 활용하지 않는 개발자보다 업무 생산성이 높다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI 코딩 도구를 적절히 활용하는 개발자는 활용하지 않는 개발자보다 업무 생산성이 높다.\n[지시] 실험·현장 연구와 신뢰할 수 있는 조직 데이터를 찾아 생성형 AI 코딩 보조 도구가 개발 속도, 코드 품질, 오류, 학습 및 숙련도별 효과에 미친 영향을 종합해 판정하라. 평균 생산성 효과와 과의존·검증 실패 같은 반대 근거를 모두 포함하라.\n[다루지 않을 범위] AI가 개발자 일자리를 대체한다는 장기 전망이나 특정 코딩 도구 추천은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화와 AI의 영향, 한국 주니어 개발자 채용의 실무역량 신호\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 8번: 구글 엔지니어의 전망: 2027년 개발자의 본업은 코딩이 아니라 판단과 검토다. 모델보다 도구와 맥락이 중요하다\n- 17번: PyTorch 개발자: 에이전트가 코딩해도 문제 정의, 정리, 전체 구조의 이해는 사람이 맡아야 한다\n- 18번: 애디 오스마니의 글 해설: AI를 작은 일에만 쓰는 것도, 검토 없이 판단까지 넘기는 것도 함정이다. 결과가 그럴듯할수록 확인을 멈추게 된다",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 13626,
+        "start": 1798611574.21144,
+        "end": 1798611598.3827882,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "자격증보다 프로젝트·포트폴리오가 유리하다는 부분은 뒷받침된다. 프로그래머스 조사에서 신입 이력서는 개인 프로젝트와 깃허브를 주로 보고, OKKY 조사에서도 자격증은 최소 기술경험으로 거의 선택되지 않았다. 그러나 협업 경험이 학위보다 일률적으로 더 중요하다고 할 근거는 부족하며, 같은 OKKY 조사에서는 관련 전공 졸업 응답이 개인 프로젝트 경험보다 높았고, 카카오의 AI 연구직처럼 석사 이상 또는 동등한 프로젝트 경험을 요구하는 직무도 있다. 코딩 테스트도 카카오 테크직군 절차에 포함되고, 프로그래머스 조사에서 역량 평가에 도움이 되는 방법으로 기술 인터뷰 다음으로 꼽혔다.",
+        "support": [
+          {
+            "text": "신입 개발자 이력서에서는 개인 프로젝트와 개인 깃허브를 주목한다.",
+            "quote": "- 업무 경험이 없는 신입 개발자의 경우에는 개인 프로젝트(60.6%)와 개인 깃허브(53.9%)를 주목합니다.",
+            "url": "https://programmers.co.kr/pages/2023-recruiting-survey",
+            "year": 2023
+          },
+          {
+            "text": "개발자 역량 평가에 포트폴리오 확인을 활용하는 응답 비율은 68%다.",
+            "quote": "- 가장 많이 활용하는 개발자 역량 평가 방법은 이력서 검토(74.7%), 포트폴리오 확인(68%), 기술 인터뷰(67.6%)입니다.",
+            "url": "https://programmers.co.kr/pages/2023-recruiting-survey",
+            "year": 2023
+          },
+          {
+            "text": "신입 개발자 최소 기술경험 조사에서 소프트웨어 관련 자격증 취득 응답률은 1.41%였다.",
+            "quote": "오키 설문조사 결과에 따르면, ‘신입 개발자에게 요구하는 최소 기술 경험은 무엇인가(복수 응답 가능)’에 대한 질문에 응답자 43.66%가 관련 전공 졸업, 응답자 39.44%가 개인 프로젝트 경험이라고 답했다. 반대로 소프트웨어 관련 자격증 취득 여부는 가장 낮은 응답률(1.41%)을 기록했다.",
+            "url": "https://byline.network/2025/02/27-431/",
+            "year": 2025
+          },
+          {
+            "text": "한 경력무관 웹 개발 공고는 포트폴리오 제출과 협업 가능을 요구한다.",
+            "quote": "- 주변 동료들과 협업이 가능하며 책임감 있는 분\n\n- 능동적으로 문제를 해결하고 개선점을 제안할 수 있는 분\n\n- 본인의 개발경험이나 코딩수준을 어필할 수 있는 포트폴리오 첨부 필수 (GitHub, 개인 프로젝트, 팀 프로젝트 등)\n\n※ 포트폴리오 제출필수",
+            "url": "https://estfamily.career.greetinghr.com/ko/o/107360",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "같은 신입 최소 기술경험 조사에서 관련 전공 졸업 응답률은 개인 프로젝트 경험보다 높았다.",
+            "quote": "오키 설문조사 결과에 따르면, ‘신입 개발자에게 요구하는 최소 기술 경험은 무엇인가(복수 응답 가능)’에 대한 질문에 응답자 43.66%가 관련 전공 졸업, 응답자 39.44%가 개인 프로젝트 경험이라고 답했다. 반대로 소프트웨어 관련 자격증 취득 여부는 가장 낮은 응답률(1.41%)을 기록했다.",
+            "url": "https://byline.network/2025/02/27-431/",
+            "year": 2025
+          },
+          {
+            "text": "카카오의 신입·경력 생성형 모델 연구 엔지니어 공고는 관련 석사 이상 또는 이에 준하는 프로젝트 경험을 지원자격으로 둔다.",
+            "quote": "- CS/AI/ML 등 관련 전공 석사 이상 혹은 이에 준하는 관련 프로젝트 경험을 보유하신 분",
+            "url": "https://careers.kakao.com/jobs/P-14581",
+            "year": null
+          },
+          {
+            "text": "카카오는 테크직군에서 서류 합격 뒤 코딩 테스트를 진행한다고 공개했다.",
+            "quote": "- 테크직군 : 서류전형 합격 후 코딩테스트 진행",
+            "url": "https://careers.kakao.com/process",
+            "year": null
+          }
+        ],
+        "missing": "최근 공고·설문은 포트폴리오·프로젝트와 코딩 테스트의 요구 여부는 보여주지만, 학위·자격증·개인 포트폴리오·팀 협업 경험을 동일한 척도로 전 기업 규모와 직무에 걸쳐 순위화한 대표 통계는 찾지 못했다. 협업 경험은 공고의 요구사항과 면접에서 보는 의사소통 역량으로 확인되지만, 학위보다 얼마나 더 큰 평가 요소인지는 수치로 확인되지 않았다.",
+        "leads": "고용노동부·한국고용정보원이 752개 기업 채용담당자를 조사한 결과, 신입 지원서 단계에서는 직무 관련 근무 경험(34.4%)과 전공의 직무 관련성(33.9%)이 비슷하게 중요하게 평가됐다. https://www.yna.co.kr/view/AKR20220719102600530",
+        "dropped": [],
+        "idx": 2,
+        "title": "한국 주니어 개발자 채용의 실무역량 신호",
+        "kind": "주장 검증",
+        "claim": "한국의 주니어 소프트웨어 개발자 채용에서 실무 포트폴리오와 협업 경험은 학위·자격증보다 더 중요한 평가 요소다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 주니어 소프트웨어 개발자 채용에서 실무 포트폴리오와 협업 경험은 학위·자격증보다 더 중요한 평가 요소다.\n[지시] 최근 한국 기업의 주니어 개발자 채용공고, 채용 담당자 조사, 공개 채용 기준을 바탕으로 학위·자격증, 프로젝트 포트폴리오, 인턴·협업 경험, 코딩 테스트가 각각 얼마나 요구·평가되는지 확인해 판정하라. 기업 규모·직무별 차이와 학력이 여전히 필요한 경우도 검토하라.\n[다루지 않을 범위] 어떤 언어·프레임워크를 배워야 하는지의 기술 스택 추천, 해외 채용시장 일반화는 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화와 AI의 영향, AI 코딩 도구의 개발 업무 효과\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 15번: 창업·취업 특강: 학점보다 직접 만든 사례와 먼저 연락하는 적극성이 중요하다",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 18,
+        "tokens": 22614,
+        "start": 1798611574.21187,
+        "end": 1798611595.2768269,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "한국 자료는 생성형 AI가 초급 개발자 수요를 낮출 가능성과 AI 고노출 업종에서의 청년고용 부진을 보여주지만, 실제 AI 도입의 직접 효과를 분리해 ‘주된 원인’으로 식별하지는 못한다. 한국은행과 소프트웨어정책연구소의 분석은 과잉채용 정상화, 경기·투자 위축, 경력직 중심 채용이 함께 작용했으며 최근 변화의 주된 원인으로는 경기 위축도 지목된다고 명시한다.",
+        "support": [
+          {
+            "text": "한국은행 보고서는 AI 고노출 업종에서 청년고용 감소가 이어졌고, 컴퓨터 프로그래밍업도 감소 업종이라고 제시한다.",
+            "quote": "지난 4년간 청년층 일자리는 28.5만개 감소하였으며, 이 가운데 26.8만개(기여율 94%)가 AI 고노출 업종이다. 정보서비스업(-31.4%), 출판업(-27.4%), 컴퓨터 프로그래밍업(-16.6%), 전문서비스업(-11.6%) 등 AI 고노출 업종에서 청년고용이 큰 폭으로 감소한 반면, 같은 업종에서 50대 고용은 증가세를 이어갔다.",
+            "url": "https://t1.kakaocdn.net/brunch/service/user/4eWH/file/njyAh5WMBfdbv-6rFjKO2XULc7g.pdf?download=",
+            "year": 2026
+          },
+          {
+            "text": "소프트웨어정책연구소의 전문가 델파이는 생성형 AI가 향후 초급 개발자 신규채용 수요를 줄일 가능성이 높다고 전망했다.",
+            "quote": "생성형 AI의 확산은 향후 SW개발자 신규 채용 수요를 감소시킬 가능성이 높으며, 이는 생성형 AI로 인한 개발자 생산성 향상으로 인해 동일한 업무 수행에 필요한 인력이 줄어들기 때문으로 전망된다. 특히, 초급 개발자 일자리가 생성형 AI에 의해 가장 큰 영향을 받을 것으로 예상되며, 이에 따라 신규 채용시장이 위축될 것으로 전망된다.",
+            "url": "https://www.spri.kr/posts/view/23870?code=data_all",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "한국은행은 AI 노출도가 실제 AI 도입률이나 고용대체 정도를 뜻하지 않으며, 최근 청년고용 부진을 AI의 직접 효과로만 해석하기 어렵다고 밝혔다.",
+            "quote": "동 지수는 직업별 업무가 AI 기술에 의해 영향을 받거나 수행될 수 있는 정도를 측정한다. 따라서 실제 AI 도입률이나 고용대체 정도가 아니라, 현재의 업무구성을 전제로 한 기술적 노출 가능성을 나타낸다.",
+            "url": "https://t1.kakaocdn.net/brunch/service/user/4eWH/file/njyAh5WMBfdbv-6rFjKO2XULc7g.pdf?download=",
+            "year": 2026
+          },
+          {
+            "text": "한국은행은 과잉채용 정상화와 경력직 중심 채용 등을 함께 작용할 수 있는 요인으로 열거하고, AI만의 직접 효과가 아니라고 평가했다.",
+            "quote": "다만 최근의 청년고용 부진을 곧바로 AI의 영향으로 해석하는 데에는 신중할 필요가 있다. 팬데믹 이후 과잉채용의 정상화, 경력직 중 심 채용, 기업 내부교육 약화, 재택근무 확산 등이 함께 작용했을 수 있다. 따라서 현재의 변화는 AI만의 직접적인 효과라기보다 기존 의 채용·업무방식 변화를 AI가 가속화한 결과로 보는 것이 적절하다.",
+            "url": "https://t1.kakaocdn.net/brunch/service/user/4eWH/file/njyAh5WMBfdbv-6rFjKO2XULc7g.pdf?download=",
+            "year": 2026
+          },
+          {
+            "text": "소프트웨어정책연구소의 현업 인터뷰에서는 생성형 AI의 직접적인 채용감소 효과가 아직 체감되지 않았고, 전문가 조사에서는 최근 변화의 주요 원인으로 경기 위축이 지목됐다.",
+            "quote": "현재 SW개발자 채용시 장은 크게 위축되어 있으나, 생성형 AI 등장으로 인한 직접적인 채용감소 효과는 현장 에서 아직 체감되지 않고 있다.",
+            "url": "https://www.spri.kr/posts/view/23870?code=data_all",
+            "year": 2025
+          },
+          {
+            "text": "소프트웨어정책연구소의 전문가 델파이는 최근 채용시장 변화의 주요 원인으로 경기 위축을 지목했다.",
+            "quote": "전문가 26인을 대상으로 수행한 델파이 조사 결과의 핵심 내용은 다음과 같다. 첫째, SW개발자 채용시장의 변화는 주로 국내외 경기변동과 생성형 AI 같은 기술 혁신에 의 해 촉발되며, 특히 최근의 채용시장 변화는 경기 위축이 주요 원인으로 지목되었다.",
+            "url": "https://www.spri.kr/posts/view/23870?code=data_all",
+            "year": 2025
+          },
+          {
+            "text": "한국노동연구원 분석은 최근 SW 개발 인력 수요 감소에 생성형 AI 확산과 경기 위축의 영향이 혼재돼 있다고 설명했다.",
+            "quote": "즉, 최근 줄어든 소프트웨어 개발 인력 수요는 생성형 AI의 확산과 경기 위축 영향이 혼재되어 있다는 것이다.",
+            "url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.249_2025.12_6.pdf",
+            "year": 2025
+          }
+        ],
+        "missing": "국내 공공·산업 연구 중 기업별 실제 생성형 AI 도입 시점·강도와 주니어 개발자 채용을 연결하고, 경기·투자·기업별 채용정책을 통제해 AI의 직접 인과효과와 상대적 기여도를 추정한 자료는 확인하지 못했다. 제시된 AI 고노출 지표는 실제 도입률이 아니라 기술적 노출 가능성이고, 델파이는 전망·전문가 의견이다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 3,
+        "title": "주니어 채용 감소의 AI 인과관계 검증",
+        "kind": "주장 검증",
+        "claim": "최근 한국의 주니어 소프트웨어 개발자 채용 기회 감소는 생성형 AI 도입이 주된 원인이다.",
+        "round": 2,
+        "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 최근 한국의 주니어 소프트웨어 개발자 채용 기회 감소는 생성형 AI 도입이 주된 원인이다.\n[지시] 한국의 공공 고용·산업 연구, 기업 채용자료, 신뢰할 수 있는 조사에서 주니어 개발자 채용 감소를 생성형 AI 도입의 직접 효과로 식별하는 근거와, 경기·투자위축·경력직 선호 등 대안 원인을 비교해 판정하라.\n[다루지 않을 범위] 채용 기회가 감소했는지 자체의 재검증, AI 코딩 도구의 개인 생산성 효과, 일반적인 취업 조언은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화와 AI의 영향, AI 코딩 도구의 개발 업무 효과, 한국 주니어 개발자 채용의 실무역량 신호\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 3번: AI와 로봇을 로마의 노예 노동에 빗대, 소유한 사람만 올라간다고 주장. 스탠퍼드 연구 인용: AI 노출이 큰 직업에서 22~25세 고용이 13% 감소, 경력자는 줄지 않음\n- 4번: 김대식 교수: 지적 노동이 대량 생산되면서 중산층이 몰락하고, 판교 기업은 신규 채용을 멈춘다. 잭 도시의 4,000명 감원은 과잉 채용을 AI 탓으로 돌린 'AI 워싱'이라는 반론도 소개\n- 24번: 빌 게이츠: 고용 충격은 과거 기술과 다르다. 한국은행 자료 인용: 줄어든 청년 일자리 28만 5천 개 중 26만 8천 개가 AI 영향이 큰 업종이지만 전부 AI 탓은 아니다. 와튼 실험 인용: AI에 기대 공부한 학생은 AI가 없을 때 성적이 17% 낮았다",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 19,
+        "tokens": 16367,
+        "start": 1798611628.498098,
+        "end": 1798611655.436946,
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 3개",
+    "     1. 한국 주니어 개발자 채용 변화와 AI의 영향",
+    "     2. AI 코딩 도구의 개발 업무 효과",
+    "     3. 한국 주니어 개발자 채용의 실무역량 신호",
+    "   ② 워커 1 [사실] 검색 4, 자막 0, 찬성 3, 반대 3, 버린 근거 1, 27초",
+    "   ② 워커 2 [사실] 검색 4, 자막 0, 찬성 3, 반대 3, 버린 근거 0, 24초",
+    "   ② 워커 3 [과장] 검색 4, 자막 0, 찬성 4, 반대 3, 버린 근거 0, 21초",
+    "③ 점검  다시 맡김 0개, 새 과제 1개 | 주니어 채용 감소 자체와 AI 도구의 조건부 생산성 효과, 현시점의 포트폴리오·학위 비교는 검토됐지만, 채용 감소의 AI 인과관계와 향후 3년 채용역량 전망은 직접 판정되지 않았다.",
+    "     4. 주니어 채용 감소의 AI 인과관계 검증",
+    "   ② 워커 4 [과장] 검색 4, 자막 0, 찬성 2, 반대 5, 버린 근거 0, 27초",
+    "③ 점검  바퀴 상한 2에 닿아 종합으로",
+    "④ 종합  주장 4개, 전략 3개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798611557.7668679,
+      "end": 1798611574.209944
+    },
+    {
+      "name": "review",
+      "start": 1798611600.844735,
+      "end": 1798611628.497479
+    },
+    {
+      "name": "review",
+      "start": 1798611655.4375381,
+      "end": 1798611655.43754
+    },
+    {
+      "name": "synthesize",
+      "start": 1798611655.437928,
+      "end": 1798611666.9987252
+    }
+  ],
+  "stats": {
+    "tokens": 96389,
+    "seconds": 109.2,
+    "calls": {
+      "search_web": 16,
+      "read_video": 0
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-terra",
+      "used": [
+        "gpt-5.6-terra"
+      ]
+    }
+  }
+}

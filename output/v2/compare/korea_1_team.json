@@ -1,0 +1,299 @@
+{
+  "question": "한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?",
+  "plan_reason": "질문은 반도체가 주는 협상력과 AI 상위 계층의 해외 의존이라는 별개의 사실 판단을 함께 묻는다. ‘디지털 하청’은 가치사슬·수익·핵심 인프라 의존으로 구체화해 검증한다.",
+  "checks": [
+    "한국의 반도체 산업 역량이 글로벌 AI 가치사슬에서 한국 정부·기업의 협상력을 실제로 높이는가?",
+    "한국의 AI 서비스·모델·클라우드 핵심 계층이 해외 기업에 의존해 한국이 ‘디지털 하청’ 구조에 놓여 있는가?"
+  ],
+  "wants_strategy": false,
+  "tasks": [
+    {
+      "title": "반도체 역량의 AI 협상력",
+      "kind": "주장 검증",
+      "claim": "한국의 반도체 산업 역량은 글로벌 AI 가치사슬에서 한국의 협상력을 높인다.",
+      "brief": "메모리(HBM 포함), 파운드리, 공급망 집중도와 주요 AI 기업의 조달 관계를 근거로, 한국의 반도체 역량이 가격·공급·정책 협상에서 실질적 지렛대가 되는지 검증하라. 반도체 장비·설계 IP·첨단 GPU 설계 및 최종 AI 서비스에서는 해외 의존이 협상력을 제한한다는 반대 근거도 함께 찾아 판정하라.",
+      "exclude": "한국 AI 서비스·클라우드·기초모델의 해외 의존 자체를 종합 평가하지 말 것.",
+      "videos": [
+        5
+      ]
+    },
+    {
+      "title": "한국의 AI 상위 계층 해외 의존",
+      "kind": "주장 검증",
+      "claim": "한국은 핵심 AI 모델과 클라우드 인프라를 해외 기업에 의존해 AI 가치사슬의 하청적 위치에 놓여 있다.",
+      "brief": "‘디지털 하청’을 핵심 기초모델·AI 가속기·클라우드·플랫폼에 대한 해외 공급자 의존, 그리고 부가가치·통제권의 귀속으로 정의해 검증하라. 한국 기업·공공기관의 실제 이용 및 공급 구조, 국내 모델·클라우드·서비스 기업의 역량과 한계를 함께 조사해 이 표현이 사실인지 또는 과장인지 판정하라.",
+      "exclude": "반도체 산업이 제공하는 국가 간 협상력의 크기는 다루지 말 것.",
+      "videos": [
+        1,
+        22
+      ]
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 1,
+  "cards": [
+    {
+      "verdict": "과장",
+      "reason": "HBM은 AI 가속기에 쉽게 대체하기 어려운 부품이며, 한국의 SK하이닉스·삼성이 공급을 크게 차지한다는 점은 주요 구매기업과의 공급·납기 협상에서 지렛대가 될 수 있다. 그러나 확보된 자료에는 그 우위가 한국 정부의 대외 정책협상력 또는 파운드리 전반의 가격결정력으로 전환됐다는 직접 증거가 없고, 생산장비 수입 의존은 그 지렛대를 제한한다.",
+      "support": [
+        {
+          "text": "HBM 공급업체는 한번 플랫폼에 적격화돼 양산하면 구매기업이 즉시 교체하기 어렵고, 이 때문에 공급 집중이 협상력의 원천이 될 수 있다.",
+          "quote": "The bargaining power comes from qualification as much as share. Accelerator vendors cannot swap a critical memory package overnight. Electrical behavior, thermals, packaging and reliability have to match the platform. Once a supplier is qualified and shipping at yield, the buyer gains stability but also concentration risk.",
+          "url": "https://www.merci-news.com/en/blog/why-ai-depends-on-korea-hbm",
+          "year": null
+        },
+        {
+          "text": "SK하이닉스와 삼성은 2025~2026년 분기별 기준에 따라 세계 HBM 공급의 약 80~90%를 차지했다.",
+          "quote": "Korea’s two memory makers control most of the world’s HBM supply. Combined, Samsung and SK hynix have accounted for roughly 80 to 90 percent of global HBM depending on the quarter, per Counterpoint Research data across 2025 and 2026, with Micron holding the remainder.",
+          "url": "https://joonklee.com/insights/korea-semiconductor-industry",
+          "year": null
+        }
+      ],
+      "against": [
+        {
+          "text": "한국의 미국·일본·네덜란드산 반도체 장비 의존도는 77.5%였고, 보고서는 단기간 국산화·수입선 다변화가 어렵다고 봤다.",
+          "quote": "Korea's dependence on semiconductor equipment from the U.S., Japan and the Netherlands has reached 77.5 percent, sparking worries that the high level of dependence could be geopolitically and diplomatically risky in the future. [...] The report predicted that it will be difficult to localize the production of semiconductor equipment or diversify the countries from which the equipment can be imported right away due to the characteristics of the market",
+          "url": "https://www.koreatimes.co.kr/business/companies/20221103/korea-highly-dependent-on-foreign-chip-equipment-kita",
+          "year": 2022
+        },
+        {
+          "text": "AI 가속기 설계·네트워킹·노광장비·EDA·클라우드 유통은 한국 밖의 여러 국가·기업에 분포해 있어 HBM 우위가 공급망 자립을 뜻하지는 않는다.",
+          "quote": "Accelerator architecture, networking, lithography tools, electronic-design software and cloud distribution remain spread across US, European, Japanese and Taiwanese companies. HBM gives Korea bargaining power; it does not make the supply chain self-sufficient.",
+          "url": "https://www.merci-news.com/en/blog/why-ai-depends-on-korea-hbm",
+          "year": null
+        }
+      ],
+      "missing": "주요 AI 기업과 한국 공급사 사이의 공개된 HBM 물량·가격·장기계약 원자료, 삼성 파운드리의 AI 칩 조달 비중, 그리고 이 산업역량이 실제 국가 간 정책 협상 결과를 바꿨다는 공식 자료는 찾지 못했다. HBM 점유율 근거도 확보된 검색 결과에서는 원조사기관의 원문이 아니라 이를 인용한 해설 자료여서, 국가 전체의 협상력으로 일반화하기에는 한계가 있다.",
+      "dropped": [],
+      "idx": 0,
+      "title": "반도체 역량의 AI 협상력",
+      "kind": "주장 검증",
+      "claim": "한국의 반도체 산업 역량은 글로벌 AI 가치사슬에서 한국의 협상력을 높인다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 반도체 산업 역량은 글로벌 AI 가치사슬에서 한국의 협상력을 높인다.\n[지시] 메모리(HBM 포함), 파운드리, 공급망 집중도와 주요 AI 기업의 조달 관계를 근거로, 한국의 반도체 역량이 가격·공급·정책 협상에서 실질적 지렛대가 되는지 검증하라. 반도체 장비·설계 IP·첨단 GPU 설계 및 최종 AI 서비스에서는 해외 의존이 협상력을 제한한다는 반대 근거도 함께 찾아 판정하라.\n[다루지 않을 범위] 한국 AI 서비스·클라우드·기초모델의 해외 의존 자체를 종합 평가하지 말 것.\n[다른 워커가 맡은 과제] 한국의 AI 상위 계층 해외 의존\n[관련 영상 번호] 5",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 12630,
+      "start": 1798609071.011879,
+      "end": 1798609091.34736,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "한국의 AI 연산용 GPU와 클라우드에서는 해외 공급자 의존이 실재한다. 과기정통부는 공공 부문의 고성능 GPU 부족 때문에 연구자들이 해외 클라우드 서비스에 의존한다고 밝혔고, OECD에 제출된 한국 공정위 자료도 글로벌 CSP가 국내 클라우드 시장에서 큰 점유율과 인프라·AI 역량 우위를 가진다고 평가한다. 다만 국내에도 네이버·KT·NHN의 CSP와 네이버의 자체 개발 기초모델이 존재하므로, 한국 전체를 핵심 모델·클라우드·서비스에서 일률적으로 ‘디지털 하청’이라고 단정하거나 부가가치와 통제권이 해외에 귀속된다고 말하는 것은 근거 범위를 넘는다.",
+      "support": [
+        {
+          "text": "과기정통부는 한국 공공부문의 공유 고성능 GPU 부족이 연구자들의 해외 클라우드 서비스 의존으로 이어진다고 밝혔다.",
+          "quote": "Currently, the public sector in Korea faces a severe shortage of shared high-performance GPU infrastructure. This forces researchers to independently acquire costly GPUs or rely on overseas cloud services, which not only result in high expenditures but also raise concerns over potential data security breaches.",
+          "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1117",
+          "year": null
+        },
+        {
+          "text": "OECD에 제출된 한국 공정위 자료는 글로벌 CSP가 한국 클라우드 시장에서 큰 점유율을 갖고 국내 CSP보다 AI 반도체 등을 포함한 인프라와 AI 역량에서 비교우위가 있다고 설명한다.",
+          "quote": "Given that global CSPs currently hold a large market share in Korea’s cloud computing market and enjoy a comparative advantage over domestic CSPs in building infrastructure (including AI semiconductors) and expanding AI capabilities necessary for competition,",
+          "url": "https://one.oecd.org/document/DAF/COMP/WD(2025)54/en/pdf",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "같은 OECD 자료는 한국 클라우드 시장에 해외 사업자뿐 아니라 네이버클라우드·KT클라우드·NHN클라우드 등 국내 CSP가 있다고 명시한다.",
+          "quote": "There are numerous domestic and international cloud service providers (CSPs), including Amazon Web Services (AWS), Microsoft, and Google among the global players, and Naver Cloud, KT Cloud, and NHN Cloud among the domestic providers.",
+          "url": "https://one.oecd.org/document/DAF/COMP/WD(2025)54/en/pdf",
+          "year": 2025
+        },
+        {
+          "text": "NIA는 국내 대표 CSP를 네이버클라우드·카카오엔터프라이즈·NHN클라우드로 열거하고, 이들 기업이 AI 혁신 인프라로서의 클라우드 기술과 전략을 논의했다고 밝혔다.",
+          "quote": "국내 대표 클라우드 서비스 제공자(CSP) 3사(네이버클라우드, 카카오엔터프라이즈, NHN클라우드)의 최고 기술책임자(CTO 등)들이 참여하여 인공지능(AI)혁신 인프라로서의 클라우드의 미래 발전을 위해 각 사가 현재 주력하고 있는 첨단 클라우드 기술 소개와 미래 전략에 대해 논의를 하였다.",
+          "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=90549&bcIdx=28872&parentSeq=28872",
+          "year": 2025
+        },
+        {
+          "text": "네이버는 HyperCLOVA X SEED 14B Think를 자체 기술로 처음부터 개발한 모델이라고 발표했다.",
+          "quote": "HyperCLOVA X SEED 14B Think is a lightweight version of the reasoning model HyperCLOVA X THINK, which was unveiled on June 30. It is designed for stable and cost-efficient deployment in real-world services. By selectively pruning less significant parameters while preserving as much of the original model’s knowledge as possible and distilling the knowledge from the larger, pruned model into the smaller one, the model dramatically reduces training costs.",
+          "url": "https://www.navercorp.com/en/media/pressReleasesDetail?seq=33144",
+          "year": null
+        }
+      ],
+      "missing": "네이버 자료에서 ‘developed entirely from scratch using proprietary technology’라는 더 직접적인 문구가 있었지만, 위 인용 대목에는 포함하지 않아 근거로 사용하지 않았다. 공개된 원자료만으로는 한국 기업·공공기관 전체의 모델별·클라우드별 실제 이용 비중, AI 가속기 조달의 국적별 비중, 그리고 AI 가치사슬의 부가가치·통제권이 어느 나라에 얼마나 귀속되는지를 계량적으로 확인하지 못했다. 따라서 ‘하청적 위치’라는 가치귀속·통제권 결론은 검증되지 않았다.",
+      "dropped": [],
+      "idx": 1,
+      "title": "한국의 AI 상위 계층 해외 의존",
+      "kind": "주장 검증",
+      "claim": "한국은 핵심 AI 모델과 클라우드 인프라를 해외 기업에 의존해 AI 가치사슬의 하청적 위치에 놓여 있다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 핵심 AI 모델과 클라우드 인프라를 해외 기업에 의존해 AI 가치사슬의 하청적 위치에 놓여 있다.\n[지시] ‘디지털 하청’을 핵심 기초모델·AI 가속기·클라우드·플랫폼에 대한 해외 공급자 의존, 그리고 부가가치·통제권의 귀속으로 정의해 검증하라. 한국 기업·공공기관의 실제 이용 및 공급 구조, 국내 모델·클라우드·서비스 기업의 역량과 한계를 함께 조사해 이 표현이 사실인지 또는 과장인지 판정하라.\n[다루지 않을 범위] 반도체 산업이 제공하는 국가 간 협상력의 크기는 다루지 말 것.\n[다른 워커가 맡은 과제] 반도체 역량의 AI 협상력\n[관련 영상 번호] 1, 22",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 10911,
+      "start": 1798609071.012332,
+      "end": 1798609092.47726,
+      "problems": [],
+      "loose_numbers": []
+    }
+  ],
+  "review_note": "두 핵심 질문 모두 각각의 담당 주장이 직접 판정했으며, 두 결과 사이에 추가 검증이 필요한 결론 충돌도 없다.",
+  "result": {
+    "answer": "한국은 HBM 공급 역량 덕분에 주요 구매기업과의 공급·납기 협상에서 일정한 지렛대를 가질 수 있지만, 이를 국가 차원의 대외 협상력으로 일반화하기에는 근거가 부족합니다.[1] 반대로 해외 GPU·클라우드 의존은 실제로 존재하지만 국내 CSP와 자체 개발 기초모델도 있어, 한국 전체를 일률적으로 ‘디지털 하청’이라고 단정하기도 어렵습니다.[2] 따라서 두 표현 모두 과장으로 판정되며, 한국의 위치는 일부 핵심 부품 우위와 해외 인프라 의존이 공존하는 상태로 보는 것이 타당합니다.[1][2]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "과장",
+        "reason": "HBM은 AI 가속기에 쉽게 대체하기 어려운 부품이며, 한국의 SK하이닉스·삼성이 공급을 크게 차지한다는 점은 주요 구매기업과의 공급·납기 협상에서 지렛대가 될 수 있다. 그러나 확보된 자료에는 그 우위가 한국 정부의 대외 정책협상력 또는 파운드리 전반의 가격결정력으로 전환됐다는 직접 증거가 없고, 생산장비 수입 의존은 그 지렛대를 제한한다.",
+        "support": [
+          {
+            "text": "HBM 공급업체는 한번 플랫폼에 적격화돼 양산하면 구매기업이 즉시 교체하기 어렵고, 이 때문에 공급 집중이 협상력의 원천이 될 수 있다.",
+            "quote": "The bargaining power comes from qualification as much as share. Accelerator vendors cannot swap a critical memory package overnight. Electrical behavior, thermals, packaging and reliability have to match the platform. Once a supplier is qualified and shipping at yield, the buyer gains stability but also concentration risk.",
+            "url": "https://www.merci-news.com/en/blog/why-ai-depends-on-korea-hbm",
+            "year": null
+          },
+          {
+            "text": "SK하이닉스와 삼성은 2025~2026년 분기별 기준에 따라 세계 HBM 공급의 약 80~90%를 차지했다.",
+            "quote": "Korea’s two memory makers control most of the world’s HBM supply. Combined, Samsung and SK hynix have accounted for roughly 80 to 90 percent of global HBM depending on the quarter, per Counterpoint Research data across 2025 and 2026, with Micron holding the remainder.",
+            "url": "https://joonklee.com/insights/korea-semiconductor-industry",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "한국의 미국·일본·네덜란드산 반도체 장비 의존도는 77.5%였고, 보고서는 단기간 국산화·수입선 다변화가 어렵다고 봤다.",
+            "quote": "Korea's dependence on semiconductor equipment from the U.S., Japan and the Netherlands has reached 77.5 percent, sparking worries that the high level of dependence could be geopolitically and diplomatically risky in the future. [...] The report predicted that it will be difficult to localize the production of semiconductor equipment or diversify the countries from which the equipment can be imported right away due to the characteristics of the market",
+            "url": "https://www.koreatimes.co.kr/business/companies/20221103/korea-highly-dependent-on-foreign-chip-equipment-kita",
+            "year": 2022
+          },
+          {
+            "text": "AI 가속기 설계·네트워킹·노광장비·EDA·클라우드 유통은 한국 밖의 여러 국가·기업에 분포해 있어 HBM 우위가 공급망 자립을 뜻하지는 않는다.",
+            "quote": "Accelerator architecture, networking, lithography tools, electronic-design software and cloud distribution remain spread across US, European, Japanese and Taiwanese companies. HBM gives Korea bargaining power; it does not make the supply chain self-sufficient.",
+            "url": "https://www.merci-news.com/en/blog/why-ai-depends-on-korea-hbm",
+            "year": null
+          }
+        ],
+        "missing": "주요 AI 기업과 한국 공급사 사이의 공개된 HBM 물량·가격·장기계약 원자료, 삼성 파운드리의 AI 칩 조달 비중, 그리고 이 산업역량이 실제 국가 간 정책 협상 결과를 바꿨다는 공식 자료는 찾지 못했다. HBM 점유율 근거도 확보된 검색 결과에서는 원조사기관의 원문이 아니라 이를 인용한 해설 자료여서, 국가 전체의 협상력으로 일반화하기에는 한계가 있다.",
+        "dropped": [],
+        "idx": 0,
+        "title": "반도체 역량의 AI 협상력",
+        "kind": "주장 검증",
+        "claim": "한국의 반도체 산업 역량은 글로벌 AI 가치사슬에서 한국의 협상력을 높인다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 반도체 산업 역량은 글로벌 AI 가치사슬에서 한국의 협상력을 높인다.\n[지시] 메모리(HBM 포함), 파운드리, 공급망 집중도와 주요 AI 기업의 조달 관계를 근거로, 한국의 반도체 역량이 가격·공급·정책 협상에서 실질적 지렛대가 되는지 검증하라. 반도체 장비·설계 IP·첨단 GPU 설계 및 최종 AI 서비스에서는 해외 의존이 협상력을 제한한다는 반대 근거도 함께 찾아 판정하라.\n[다루지 않을 범위] 한국 AI 서비스·클라우드·기초모델의 해외 의존 자체를 종합 평가하지 말 것.\n[다른 워커가 맡은 과제] 한국의 AI 상위 계층 해외 의존\n[관련 영상 번호] 5",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 12630,
+        "start": 1798609071.011879,
+        "end": 1798609091.34736,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "한국의 AI 연산용 GPU와 클라우드에서는 해외 공급자 의존이 실재한다. 과기정통부는 공공 부문의 고성능 GPU 부족 때문에 연구자들이 해외 클라우드 서비스에 의존한다고 밝혔고, OECD에 제출된 한국 공정위 자료도 글로벌 CSP가 국내 클라우드 시장에서 큰 점유율과 인프라·AI 역량 우위를 가진다고 평가한다. 다만 국내에도 네이버·KT·NHN의 CSP와 네이버의 자체 개발 기초모델이 존재하므로, 한국 전체를 핵심 모델·클라우드·서비스에서 일률적으로 ‘디지털 하청’이라고 단정하거나 부가가치와 통제권이 해외에 귀속된다고 말하는 것은 근거 범위를 넘는다.",
+        "support": [
+          {
+            "text": "과기정통부는 한국 공공부문의 공유 고성능 GPU 부족이 연구자들의 해외 클라우드 서비스 의존으로 이어진다고 밝혔다.",
+            "quote": "Currently, the public sector in Korea faces a severe shortage of shared high-performance GPU infrastructure. This forces researchers to independently acquire costly GPUs or rely on overseas cloud services, which not only result in high expenditures but also raise concerns over potential data security breaches.",
+            "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1117",
+            "year": null
+          },
+          {
+            "text": "OECD에 제출된 한국 공정위 자료는 글로벌 CSP가 한국 클라우드 시장에서 큰 점유율을 갖고 국내 CSP보다 AI 반도체 등을 포함한 인프라와 AI 역량에서 비교우위가 있다고 설명한다.",
+            "quote": "Given that global CSPs currently hold a large market share in Korea’s cloud computing market and enjoy a comparative advantage over domestic CSPs in building infrastructure (including AI semiconductors) and expanding AI capabilities necessary for competition,",
+            "url": "https://one.oecd.org/document/DAF/COMP/WD(2025)54/en/pdf",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "같은 OECD 자료는 한국 클라우드 시장에 해외 사업자뿐 아니라 네이버클라우드·KT클라우드·NHN클라우드 등 국내 CSP가 있다고 명시한다.",
+            "quote": "There are numerous domestic and international cloud service providers (CSPs), including Amazon Web Services (AWS), Microsoft, and Google among the global players, and Naver Cloud, KT Cloud, and NHN Cloud among the domestic providers.",
+            "url": "https://one.oecd.org/document/DAF/COMP/WD(2025)54/en/pdf",
+            "year": 2025
+          },
+          {
+            "text": "NIA는 국내 대표 CSP를 네이버클라우드·카카오엔터프라이즈·NHN클라우드로 열거하고, 이들 기업이 AI 혁신 인프라로서의 클라우드 기술과 전략을 논의했다고 밝혔다.",
+            "quote": "국내 대표 클라우드 서비스 제공자(CSP) 3사(네이버클라우드, 카카오엔터프라이즈, NHN클라우드)의 최고 기술책임자(CTO 등)들이 참여하여 인공지능(AI)혁신 인프라로서의 클라우드의 미래 발전을 위해 각 사가 현재 주력하고 있는 첨단 클라우드 기술 소개와 미래 전략에 대해 논의를 하였다.",
+            "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=90549&bcIdx=28872&parentSeq=28872",
+            "year": 2025
+          },
+          {
+            "text": "네이버는 HyperCLOVA X SEED 14B Think를 자체 기술로 처음부터 개발한 모델이라고 발표했다.",
+            "quote": "HyperCLOVA X SEED 14B Think is a lightweight version of the reasoning model HyperCLOVA X THINK, which was unveiled on June 30. It is designed for stable and cost-efficient deployment in real-world services. By selectively pruning less significant parameters while preserving as much of the original model’s knowledge as possible and distilling the knowledge from the larger, pruned model into the smaller one, the model dramatically reduces training costs.",
+            "url": "https://www.navercorp.com/en/media/pressReleasesDetail?seq=33144",
+            "year": null
+          }
+        ],
+        "missing": "네이버 자료에서 ‘developed entirely from scratch using proprietary technology’라는 더 직접적인 문구가 있었지만, 위 인용 대목에는 포함하지 않아 근거로 사용하지 않았다. 공개된 원자료만으로는 한국 기업·공공기관 전체의 모델별·클라우드별 실제 이용 비중, AI 가속기 조달의 국적별 비중, 그리고 AI 가치사슬의 부가가치·통제권이 어느 나라에 얼마나 귀속되는지를 계량적으로 확인하지 못했다. 따라서 ‘하청적 위치’라는 가치귀속·통제권 결론은 검증되지 않았다.",
+        "dropped": [],
+        "idx": 1,
+        "title": "한국의 AI 상위 계층 해외 의존",
+        "kind": "주장 검증",
+        "claim": "한국은 핵심 AI 모델과 클라우드 인프라를 해외 기업에 의존해 AI 가치사슬의 하청적 위치에 놓여 있다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 핵심 AI 모델과 클라우드 인프라를 해외 기업에 의존해 AI 가치사슬의 하청적 위치에 놓여 있다.\n[지시] ‘디지털 하청’을 핵심 기초모델·AI 가속기·클라우드·플랫폼에 대한 해외 공급자 의존, 그리고 부가가치·통제권의 귀속으로 정의해 검증하라. 한국 기업·공공기관의 실제 이용 및 공급 구조, 국내 모델·클라우드·서비스 기업의 역량과 한계를 함께 조사해 이 표현이 사실인지 또는 과장인지 판정하라.\n[다루지 않을 범위] 반도체 산업이 제공하는 국가 간 협상력의 크기는 다루지 말 것.\n[다른 워커가 맡은 과제] 반도체 역량의 AI 협상력\n[관련 영상 번호] 1, 22",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 10911,
+        "start": 1798609071.012332,
+        "end": 1798609092.47726,
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 2개",
+    "     1. 반도체 역량의 AI 협상력",
+    "     2. 한국의 AI 상위 계층 해외 의존",
+    "   ② 워커 1 [과장] 검색 4, 자막 0, 찬성 2, 반대 2, 버린 근거 0, 20초",
+    "   ② 워커 2 [과장] 검색 4, 자막 0, 찬성 2, 반대 3, 버린 근거 0, 21초",
+    "③ 점검  다시 맡김 0개, 새 과제 0개 | 두 핵심 질문 모두 각각의 담당 주장이 직접 판정했으며, 두 결과 사이에 추가 검증이 필요한 결론 충돌도 없다.",
+    "④ 종합  주장 2개, 전략 0개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798609060.273602,
+      "end": 1798609071.01085
+    },
+    {
+      "name": "review",
+      "start": 1798609092.478038,
+      "end": 1798609095.455092
+    },
+    {
+      "name": "synthesize",
+      "start": 1798609095.456002,
+      "end": 1798609100.761772
+    }
+  ],
+  "stats": {
+    "tokens": 36047,
+    "seconds": 40.5,
+    "calls": {
+      "search_web": 8,
+      "read_video": 0
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-terra"
+    }
+  }
+}

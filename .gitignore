@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+data/transcripts/
+
+# 강의 자료와 개인 도구 설정은 올리지 않는다
+*.pdf
+*.ipynb
+.claude/

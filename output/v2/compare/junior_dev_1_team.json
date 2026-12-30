@@ -1,0 +1,505 @@
+{
+  "question": "한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?",
+  "plan_reason": "질문에 실질적으로 답하려면 취업 환경의 변화, AI 도구 활용의 효과와 부작용, 기업이 요구하는 역량 변화를 각각 독립적으로 확인해야 한다. 이를 바탕으로 준비 우선순위는 종합 단계에서 제시한다.",
+  "checks": [
+    "한국의 주니어 개발자 채용은 최근 실제로 어떻게 변했으며, 그 변화 중 생성형 AI의 영향은 경기·투자 위축과 구분되는가?",
+    "AI 코딩 도구를 사용하는 초급 개발자는 생산성과 학습·코드 품질 측면에서 어떤 이득과 한계를 보이는가?",
+    "향후 3년의 주니어 개발자에게 코딩 외에 문제 정의·코드 검토·시스템 이해 역량의 중요성이 높아진다는 근거가 있는가?"
+  ],
+  "wants_strategy": true,
+  "tasks": [
+    {
+      "title": "한국 주니어 개발자 채용 변화와 AI의 기여도",
+      "kind": "주장 검증",
+      "claim": "한국의 주니어 소프트웨어 개발자 채용은 생성형 AI 확산 이후 감소했으며, 그 감소의 주된 원인은 AI다.",
+      "brief": "한국의 신입·주니어 소프트웨어 개발자 채용 공고, 고용통계, 기업 채용 자료와 신뢰할 수 있는 연구를 찾아 최근 추세를 확인하라. AI가 원인이라는 직접 근거와, 경기·벤처투자·과잉채용 조정·산업 구조 변화 등 대안 설명을 함께 비교해 판정하라. 한국 자료가 부족하면 해외의 엄밀한 인과 연구는 보조 근거로 쓰되 한국에 그대로 일반화하지 말라.",
+      "exclude": "개별 기업의 채용 중단 사례만으로 전체 시장을 결론내리지 말 것. 향후 3년의 구체적 채용 규모 예측이나 개인의 준비 전략은 다루지 말 것.",
+      "videos": [
+        3,
+        4,
+        10,
+        11,
+        24
+      ]
+    },
+    {
+      "title": "AI 코딩 도구가 초급 개발자의 성과와 학습에 미치는 영향",
+      "kind": "주장 검증",
+      "claim": "생성형 AI 코딩 도구는 초급 개발자의 개발 생산성을 높이지만, 검토 역량 없이 의존하면 학습과 코드 품질을 떨어뜨린다.",
+      "brief": "무작위 실험, 현장 연구, 체계적 문헌검토를 우선하여 초급·주니어 개발자 또는 프로그래밍 학습자를 대상으로 한 AI 코딩 보조의 생산성, 과제 정확도, 결함·보안, 이해도 및 도구를 제거했을 때의 수행능력 결과를 조사하라. 두 효과가 모두 일관되게 입증되는지, 과제 난이도·사용 방식·숙련도에 따라 달라지는지를 판정하라. 홍보성 벤더 설문은 낮은 비중으로 다뤄라.",
+      "exclude": "AI가 모든 개발자를 대체하는지 여부, 특정 코딩 도구의 추천·구매 비교, 일반적인 AI 학습 조언은 다루지 말 것.",
+      "videos": [
+        18,
+        21,
+        23,
+        24
+      ]
+    },
+    {
+      "title": "주니어 개발자에게 요구되는 역량의 변화",
+      "kind": "주장 검증",
+      "claim": "생성형 AI 확산으로 주니어 소프트웨어 개발자 채용에서 문제 정의, AI 산출물 검토, 시스템 이해 역량의 중요성이 코드를 직접 작성하는 역량보다 높아지고 있다.",
+      "brief": "한국 및 비교 가능한 해외의 채용공고 분석, 고용주 조사, 실제 업무 연구를 찾아 주니어 개발자 채용·업무에서 요구 역량이 어떻게 변했는지 확인하라. ‘코딩 역량보다 높아지고 있다’는 상대 비교를 뒷받침하는 증거가 있는지, 또는 코딩 기초가 여전히 전제조건이라는 반론이 강한지 함께 평가하라. 유명 인사의 전망은 근거가 아니라 발언으로만 취급하라.",
+      "exclude": "개발자 직업 전체의 장기 소멸 전망, 특정 언어·프레임워크의 학습 순서, 개인별 포트폴리오 작성법은 다루지 말 것.",
+      "videos": [
+        8,
+        9,
+        17
+      ]
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 1,
+  "cards": [
+    {
+      "verdict": "과장",
+      "reason": "한국 소프트웨어 개발직 채용공고에서 신입 비중은 2022년 53.5%에서 2024년 37.4%로 낮아졌고, 3년 미만 개발자 수도 2024년에 감소했다는 집계가 있어 ‘감소’ 부분은 뒷받침된다. 그러나 이 추세는 생성형 AI 등장 뒤의 단순 동행 자료이며, AI가 감소의 주된 원인이라는 한국의 인과 추정은 제시되지 않았다. 같은 기간 스타트업 투자 위축, 경기·수익성 중심의 구조조정, 전체 직무의 신입공고 감소도 확인된다.",
+      "support": [
+        {
+          "text": "한국노동연구원 보고서를 인용한 보도에 따르면, 소프트웨어 개발직 공고에서 신입 비중은 2022년 53.5%에서 2024년 37.4%로 줄었다.",
+          "quote": "소프트웨어 개발직 채용 공고에서 신입이 차지한 비중은 2022년 53.5%에서 2024년 37.4%로 2년 새 16.1% 포인트 급감했다.",
+          "url": "https://amp.seoul.co.kr/seoul/20260106500238",
+          "year": 2026
+        },
+        {
+          "text": "같은 자료 인용 보도에서는 2024년에 경력 3년 미만 개발자 수가 줄고 3년 이상 경력자는 늘었다고 제시한다.",
+          "quote": "3년 미만 신입은 2024년 기준 전년 대비 9000명 감소했으나 3년 이상 경력자는 전년 대비 4만 2000명 증가했다.",
+          "url": "https://amp.seoul.co.kr/seoul/20260106500238",
+          "year": 2026
+        },
+        {
+          "text": "채용공고 자료를 분석한 연구는 생성형 AI와 주니어 채용 감소 사이의 인과관계 확립이 어렵다고 명시한다.",
+          "quote": "However, it is important to note that establishing a causal link between GenAI adoption and the decline in junior hiring remains challenging.",
+          "url": "https://arxiv.org/html/2607.17067v1",
+          "year": 2026
+        }
+      ],
+      "against": [
+        {
+          "text": "한국노동연구원 보고서 인용 수치상 연구·공학 및 전체 직무에서도 신입 비중이 함께 하락해, 개발직 감소를 AI만으로 분리하기 어렵다.",
+          "quote": "채용시장 한파로 같은 기간 11.8% 포인트 감소한 연구·공학 분야와 5.6% 포인트 감소한 다른 모든 직무와 비교해도 내림 폭이 컸다.",
+          "url": "https://amp.seoul.co.kr/seoul/20260106500238",
+          "year": 2026
+        },
+        {
+          "text": "중소벤처기업부의 설명자료는 2022년 하반기 동일 기준 벤처·스타트업 고용이 증가했다고 밝히며, 벤처기업 수 감소도 제도 개편 효과를 지적한다.",
+          "quote": "ㅇ ’22년 12월말 기준 벤처·스타트업 3.3만개사의 고용 규모는 ’22년 12월말 74.6만명, 6월말 72.7만명으로 ’22년 하반기 동안 1.8만명 증가했습니다.",
+          "url": "https://www.iljarihub.or.kr/wesc/bbs/B0000005/view.do?nttId=11366&menuNo=200157&pageIndex=647",
+          "year": 2023
+        }
+      ],
+      "missing": "신입·주니어 개발자 채용 감소에 대해 기업별 생성형 AI 도입 시점·강도와 채용을 비교해 경기, 투자, 코로나19 시기 과잉채용 조정 등을 통제한 한국의 인과 연구를 찾지 못했다. 첫 번째 근거의 원자료인 한국노동연구원 보고서 전문도 검색 결과에서 직접 확보하지 못해, 해당 수치는 보고서 인용 보도로만 확인했다.",
+      "dropped": [
+        {
+          "text": "스타트업·중소기업 투자 집계에서는 2023년 투자 건수와 금액이 전년보다 크게 줄었다.",
+          "quote": "2023년 한국 국적의 스타트업 및 중소기업 대상 투자는 총 1,429건, 7조 309.5억원으로 나타났다. 투자 건수는 전년도의 2,236건에 비해 36.1% 감소한 수치다.\\n\\n투자 금액은 전년대비 52.8% 감소해 투자 건수보다 투자 금액의 감소폭이 컸다.",
+          "url": "https://thevc.kr/discussions/2023-한국-스타트업-투자-브리핑-6_63moGZ01",
+          "year": 2023,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 0,
+      "title": "한국 주니어 개발자 채용 변화와 AI의 기여도",
+      "kind": "주장 검증",
+      "claim": "한국의 주니어 소프트웨어 개발자 채용은 생성형 AI 확산 이후 감소했으며, 그 감소의 주된 원인은 AI다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 주니어 소프트웨어 개발자 채용은 생성형 AI 확산 이후 감소했으며, 그 감소의 주된 원인은 AI다.\n[지시] 한국의 신입·주니어 소프트웨어 개발자 채용 공고, 고용통계, 기업 채용 자료와 신뢰할 수 있는 연구를 찾아 최근 추세를 확인하라. AI가 원인이라는 직접 근거와, 경기·벤처투자·과잉채용 조정·산업 구조 변화 등 대안 설명을 함께 비교해 판정하라. 한국 자료가 부족하면 해외의 엄밀한 인과 연구는 보조 근거로 쓰되 한국에 그대로 일반화하지 말라.\n[다루지 않을 범위] 개별 기업의 채용 중단 사례만으로 전체 시장을 결론내리지 말 것. 향후 3년의 구체적 채용 규모 예측이나 개인의 준비 전략은 다루지 말 것.\n[다른 워커가 맡은 과제] AI 코딩 도구가 초급 개발자의 성과와 학습에 미치는 영향, 주니어 개발자에게 요구되는 역량의 변화\n[관련 영상 번호] 3, 4, 10, 11, 24",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 14091,
+      "start": 1798609080.610689,
+      "end": 1798609100.243114,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "통제연구 종합에서는 AI 보조 학습자가 비사용자보다 과제 수행 성과에서 우세하다는 결과가 있고, 초보자의 과제 완료·점수도 높아질 수 있다. 그러나 ‘검토 역량 없이 의존하면’ 코드 품질까지 떨어진다는 효과가 초급자에게 일관되게 입증됐다고 보기는 어렵다. 현장 프로젝트 연구는 생산성과 코드 품질이 비슷한 반면 코드베이스 이해와 학습 과정은 나빠졌다고 보고했고, 다른 초보자 실험에서는 AI를 제거한 뒤의 수동 수정·일주일 뒤 검사에서 불이익을 발견하지 못했다. 즉 단기 산출·과제 성과와 이해·학습을 구분해야 하며, 과제 유형·사용 방식·사전 지식에 따라 결과가 달라진다는 쪽이 근거에 더 맞는다.",
+      "support": [
+        {
+          "text": "35개 통제연구를 분석한 체계적 문헌검토·메타분석은 AI 도구 사용 학습자가 비사용자보다 더 좋은 성과를 냈다고 보고한다.",
+          "quote": "A total of 35 controlled studies published between 2020 and 2024 were analysed to assess the effectiveness of AI-assisted learning. The results indicate that students using AI tools outperformed those without such aids.",
+          "url": "https://www.mdpi.com/2073-431X/14/5/185",
+          "year": 2025
+        },
+        {
+          "text": "초보자 69명을 대상으로 한 통제실험에서는 Codex 사용 조건의 과제 완료율과 점수가 더 높았다.",
+          "quote": "69 novices aged 10 to 17 worked on 45 Python tasks; half had access to the code generator OpenAI Codex. With Codex the completion rate was 1.15 times and scores 1.8 times higher.",
+          "url": "https://moskaliuk.com/en/evidence/kazemitabaar-2023-ki-codegenerator-anfaenger",
+          "year": 2023
+        },
+        {
+          "text": "주니어 개발자 팀을 비교한 현장 프로젝트 연구는 AI 코딩 에이전트 조건에서 코드베이스 이해와 기술·사회적 학습에 부정적 영향이 있었다고 보고한다.",
+          "quote": "The results show similar code quality and overall productivity, but reduced codebase comprehension and a negative impact on the team's technical and social learning processes when using the AI coding agent.",
+          "url": "https://www.researchgate.net/publication/414529347_Impact_of_AI_Coding_Agents_on_Software_Engineering_with_Junior_Developers_An_Experiment_in_Situ",
+          "year": null
+        }
+      ],
+      "against": [
+        {
+          "text": "같은 초보자 통제실험에서는 AI를 쓰지 않는 후속 수동 코드 수정 과제와 일주일 뒤 검사에서 불이익이 확인되지 않았다고 보고한다.",
+          "quote": "There was no disadvantage on subsequent manual code-modification tasks. In post-tests one week later the Codex group did slightly better, though not significantly.",
+          "url": "https://moskaliuk.com/en/evidence/kazemitabaar-2023-ki-codegenerator-anfaenger",
+          "year": 2023
+        },
+        {
+          "text": "현장 프로젝트 연구의 비교 결과는 AI 에이전트 사용 팀의 전체 생산성과 코드 품질이 다른 팀과 유사했다고 한다.",
+          "quote": "The results show similar code quality and overall productivity, but reduced codebase comprehension and a negative impact on the team's technical and social learning processes when using the AI coding agent.",
+          "url": "https://www.researchgate.net/publication/414529347_Impact_of_AI_Coding_Agents_on_Software_Engineering_with_Junior_Developers_An_Experiment_in_Situ",
+          "year": null
+        },
+        {
+          "text": "초보자 실험의 요약은 사전 지식이 더 많은 학습자일수록 보존 검사에서 더 큰 이득을 보았다고 전한다.",
+          "quote": "Learners with more prior knowledge benefited more on retention.",
+          "url": "https://moskaliuk.com/en/evidence/kazemitabaar-2023-ki-codegenerator-anfaenger",
+          "year": 2023
+        }
+      ],
+      "missing": "초급·주니어 개발자를 대상으로 AI 사용 뒤 실제 배포 코드의 결함률·보안 취약점·장기 유지보수성을 무작위로 측정한 원자료는 이번 조사에서 충분히 찾지 못했다. 따라서 ‘검토 없이 의존하면 코드 품질이 떨어진다’를 결함·보안까지 일반화할 근거는 부족하다. 한국의 초급 개발자 표본에서 동일한 결과를 재현한 고품질 실험도 확인하지 못했다.",
+      "dropped": [],
+      "idx": 1,
+      "title": "AI 코딩 도구가 초급 개발자의 성과와 학습에 미치는 영향",
+      "kind": "주장 검증",
+      "claim": "생성형 AI 코딩 도구는 초급 개발자의 개발 생산성을 높이지만, 검토 역량 없이 의존하면 학습과 코드 품질을 떨어뜨린다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI 코딩 도구는 초급 개발자의 개발 생산성을 높이지만, 검토 역량 없이 의존하면 학습과 코드 품질을 떨어뜨린다.\n[지시] 무작위 실험, 현장 연구, 체계적 문헌검토를 우선하여 초급·주니어 개발자 또는 프로그래밍 학습자를 대상으로 한 AI 코딩 보조의 생산성, 과제 정확도, 결함·보안, 이해도 및 도구를 제거했을 때의 수행능력 결과를 조사하라. 두 효과가 모두 일관되게 입증되는지, 과제 난이도·사용 방식·숙련도에 따라 달라지는지를 판정하라. 홍보성 벤더 설문은 낮은 비중으로 다뤄라.\n[다루지 않을 범위] AI가 모든 개발자를 대체하는지 여부, 특정 코딩 도구의 추천·구매 비교, 일반적인 AI 학습 조언은 다루지 말 것.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화와 AI의 기여도, 주니어 개발자에게 요구되는 역량의 변화\n[관련 영상 번호] 18, 21, 23, 24",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 11711,
+      "start": 1798609080.611434,
+      "end": 1798609107.0286632,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "국내 SPRi 연구의 현업 인터뷰는 AI 도구 활용·통합 시스템 설계·협업·창의적 문제 해결을 단순 코딩 검증보다 더 중시하는 방향을 전망해, 주장한 변화 방향에는 근거가 있다. 그러나 이는 소수 인터뷰에 기반한 전망이며, 채용 평가 자료에서는 알고리듬·SQL·자료구조와 실무 코딩 과제가 여전히 핵심·강한 준비도 지표로 제시된다. 따라서 이 역량들이 코딩 역량 자체보다 전반적으로 더 중요해졌다고 단정하기보다, 코딩 기초 위에 문제 해결·설계·AI 산출물 검토가 추가로 요구된다고 보는 편이 타당하다.",
+      "support": [
+        {
+          "text": "SPRi 연구를 소개한 보도는 채용 평가가 단순 코딩 검증에서 AI 도구 활용, 통합 시스템 설계, 협업, 창의적 문제 해결을 더 보는 방향으로 변할 것이라고 전한다.",
+          "quote": "단순 코딩 능력 검증에서 벗어나 통합적인 시스템 설계, AI 도구 활용, 협업과 창의적 문제 해결 능력 등 소프트 스킬이 더욱 중요해질 것으로 전망했다.",
+          "url": "https://mobile.newsis.com/view/NISX20250107_0003024056",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "해커랭크 채용·역량 분석을 소개한 자료는 알고리듬·SQL·자료구조가 평가 건수 기준으로 가장 많이 요구된 기술이었다고 말한다.",
+          "quote": "평가 건수 기준으로 가장 많이 요구된 기술은 알고리듬, SQL, 자료구조였다. 자바와 파이썬은 평가 언어에서 압도적인 비중을 차지하며, 실무에 즉시 투입 가능한 기초 역량을 중시하는 채용 기조가 유지되고 있다.",
+          "url": "https://gttkorea.com/news/articleView.html?idxno=23879",
+          "year": 2026
+        }
+      ],
+      "missing": "한국과 해외의 대표성 있는 ‘주니어 개발자 채용공고’ 원자료에서 코딩 요구와 문제 정의·AI 산출물 검토·시스템 이해 요구의 비중을 같은 분류·기간으로 직접 비교한 분석은 확인하지 못했다. 국내 SPRi 근거는 7명의 현업 종사자 심층 인터뷰를 바탕으로 한 전망으로, 실제 채용공고 전체의 상대적 중요도를 입증하지는 않는다. AI 산출물 검토 역량이 코드 작성 역량을 넘어섰다는 직접적 채용 통계도 찾지 못했다.",
+      "dropped": [
+        {
+          "text": "BairesDev 설문 결과를 인용한 발표문에서는 주니어 응답자의 문제 해결·분석적 사고 선택 비율이 AI 도구 숙련 선택 비율보다 높다고 말한다.",
+          "quote": "48% of junior developers rank problem-solving and analytical thinking as the top skill for getting hired today — nearly three times the 18% who cite AI tool proficiency.",
+          "url": "https://natlawreview.com/press-releases/only-16-senior-developers-say-junior-engineers-fully-understa",
+          "year": 2026,
+          "side": "support",
+          "why": "받은 적 없는 주소"
+        },
+        {
+          "text": "BairesDev 설문을 인용한 발표문에서 고위 개발자는 실무 프로젝트 경험 다음으로 실무 코딩 과제 성과를 주니어 준비도 지표로 꼽았다.",
+          "quote": "70% of senior developers rank real-world project experience as the strongest indicator that a junior developer is job-ready, followed by internships (56%) and strong performance in practical coding tasks (53%).",
+          "url": "https://natlawreview.com/press-releases/only-16-senior-developers-say-junior-engineers-fully-understa",
+          "year": 2026,
+          "side": "against",
+          "why": "받은 적 없는 주소"
+        }
+      ],
+      "idx": 2,
+      "title": "주니어 개발자에게 요구되는 역량의 변화",
+      "kind": "주장 검증",
+      "claim": "생성형 AI 확산으로 주니어 소프트웨어 개발자 채용에서 문제 정의, AI 산출물 검토, 시스템 이해 역량의 중요성이 코드를 직접 작성하는 역량보다 높아지고 있다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI 확산으로 주니어 소프트웨어 개발자 채용에서 문제 정의, AI 산출물 검토, 시스템 이해 역량의 중요성이 코드를 직접 작성하는 역량보다 높아지고 있다.\n[지시] 한국 및 비교 가능한 해외의 채용공고 분석, 고용주 조사, 실제 업무 연구를 찾아 주니어 개발자 채용·업무에서 요구 역량이 어떻게 변했는지 확인하라. ‘코딩 역량보다 높아지고 있다’는 상대 비교를 뒷받침하는 증거가 있는지, 또는 코딩 기초가 여전히 전제조건이라는 반론이 강한지 함께 평가하라. 유명 인사의 전망은 근거가 아니라 발언으로만 취급하라.\n[다루지 않을 범위] 개발자 직업 전체의 장기 소멸 전망, 특정 언어·프레임워크의 학습 순서, 개인별 포트폴리오 작성법은 다루지 말 것.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화와 AI의 기여도, AI 코딩 도구가 초급 개발자의 성과와 학습에 미치는 영향\n[관련 영상 번호] 8, 9, 17",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 2
+      },
+      "pages": 22,
+      "tokens": 30014,
+      "start": 1798609080.611795,
+      "end": 1798609110.3534799,
+      "problems": [],
+      "loose_numbers": []
+    }
+  ],
+  "review_note": "기획 질문 세 가지가 각각 채용 변화와 AI 인과성, 초급자의 AI 코딩 도구 효과와 한계, 코딩 외 역량의 채용상 중요도 변화를 직접 판정한 주장으로 모두 다뤄졌다.",
+  "result": {
+    "answer": "향후 3년은 채용 감소를 AI만의 영향으로 단정하기보다, 더 경쟁적인 환경에 대비하는 기간으로 보는 것이 타당합니다.[1] 코딩 기초를 유지하면서 알고리듬·SQL·자료구조와 실무 코딩을 준비하고, 그 위에 문제 정의·시스템 이해·AI 산출물 검토 역량을 함께 쌓으세요.[3] AI 도구는 과제 수행을 도울 수 있지만, 학습과 이해에 미치는 영향은 사용 방식과 사전 지식에 따라 달라지므로 결과물을 직접 검증하고 설명하는 연습을 병행하는 편이 좋습니다.[2]",
+    "strategies": [
+      {
+        "who": "개인",
+        "when": "1년 차(제안)",
+        "action": "알고리듬·SQL·자료구조와 실무 코딩 과제를 꾸준히 풀며 코딩 기초를 다진다.",
+        "reason": "이 영역들은 채용·역량 평가에서 여전히 가장 많이 요구되는 기술로 제시된다.[3]",
+        "refs": [
+          3
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "2년 차(제안)",
+        "action": "AI 도구로 만든 코드도 직접 수정·설명·검토하는 방식으로 사용한다.",
+        "reason": "AI 도구는 과제 성과를 높일 수 있지만, 현장 연구에서는 코드베이스 이해와 학습 과정의 부정적 영향도 보고됐다.[2]",
+        "refs": [
+          2
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "3년 차(제안)",
+        "action": "작은 프로젝트에서 요구사항을 문제로 정의하고 시스템 구조와 AI 산출물의 적절성을 설명하는 연습을 한다.",
+        "reason": "AI 도구 활용, 통합 시스템 설계, 협업, 창의적 문제 해결의 중요성이 커질 수 있다는 전망이 있으나, 코딩 역량을 대체한다고 단정할 근거는 부족하다.[3]",
+        "refs": [
+          3
+        ],
+        "uncertain": false
+      }
+    ],
+    "cards": [
+      {
+        "verdict": "과장",
+        "reason": "한국 소프트웨어 개발직 채용공고에서 신입 비중은 2022년 53.5%에서 2024년 37.4%로 낮아졌고, 3년 미만 개발자 수도 2024년에 감소했다는 집계가 있어 ‘감소’ 부분은 뒷받침된다. 그러나 이 추세는 생성형 AI 등장 뒤의 단순 동행 자료이며, AI가 감소의 주된 원인이라는 한국의 인과 추정은 제시되지 않았다. 같은 기간 스타트업 투자 위축, 경기·수익성 중심의 구조조정, 전체 직무의 신입공고 감소도 확인된다.",
+        "support": [
+          {
+            "text": "한국노동연구원 보고서를 인용한 보도에 따르면, 소프트웨어 개발직 공고에서 신입 비중은 2022년 53.5%에서 2024년 37.4%로 줄었다.",
+            "quote": "소프트웨어 개발직 채용 공고에서 신입이 차지한 비중은 2022년 53.5%에서 2024년 37.4%로 2년 새 16.1% 포인트 급감했다.",
+            "url": "https://amp.seoul.co.kr/seoul/20260106500238",
+            "year": 2026
+          },
+          {
+            "text": "같은 자료 인용 보도에서는 2024년에 경력 3년 미만 개발자 수가 줄고 3년 이상 경력자는 늘었다고 제시한다.",
+            "quote": "3년 미만 신입은 2024년 기준 전년 대비 9000명 감소했으나 3년 이상 경력자는 전년 대비 4만 2000명 증가했다.",
+            "url": "https://amp.seoul.co.kr/seoul/20260106500238",
+            "year": 2026
+          },
+          {
+            "text": "채용공고 자료를 분석한 연구는 생성형 AI와 주니어 채용 감소 사이의 인과관계 확립이 어렵다고 명시한다.",
+            "quote": "However, it is important to note that establishing a causal link between GenAI adoption and the decline in junior hiring remains challenging.",
+            "url": "https://arxiv.org/html/2607.17067v1",
+            "year": 2026
+          }
+        ],
+        "against": [
+          {
+            "text": "한국노동연구원 보고서 인용 수치상 연구·공학 및 전체 직무에서도 신입 비중이 함께 하락해, 개발직 감소를 AI만으로 분리하기 어렵다.",
+            "quote": "채용시장 한파로 같은 기간 11.8% 포인트 감소한 연구·공학 분야와 5.6% 포인트 감소한 다른 모든 직무와 비교해도 내림 폭이 컸다.",
+            "url": "https://amp.seoul.co.kr/seoul/20260106500238",
+            "year": 2026
+          },
+          {
+            "text": "중소벤처기업부의 설명자료는 2022년 하반기 동일 기준 벤처·스타트업 고용이 증가했다고 밝히며, 벤처기업 수 감소도 제도 개편 효과를 지적한다.",
+            "quote": "ㅇ ’22년 12월말 기준 벤처·스타트업 3.3만개사의 고용 규모는 ’22년 12월말 74.6만명, 6월말 72.7만명으로 ’22년 하반기 동안 1.8만명 증가했습니다.",
+            "url": "https://www.iljarihub.or.kr/wesc/bbs/B0000005/view.do?nttId=11366&menuNo=200157&pageIndex=647",
+            "year": 2023
+          }
+        ],
+        "missing": "신입·주니어 개발자 채용 감소에 대해 기업별 생성형 AI 도입 시점·강도와 채용을 비교해 경기, 투자, 코로나19 시기 과잉채용 조정 등을 통제한 한국의 인과 연구를 찾지 못했다. 첫 번째 근거의 원자료인 한국노동연구원 보고서 전문도 검색 결과에서 직접 확보하지 못해, 해당 수치는 보고서 인용 보도로만 확인했다.",
+        "dropped": [
+          {
+            "text": "스타트업·중소기업 투자 집계에서는 2023년 투자 건수와 금액이 전년보다 크게 줄었다.",
+            "quote": "2023년 한국 국적의 스타트업 및 중소기업 대상 투자는 총 1,429건, 7조 309.5억원으로 나타났다. 투자 건수는 전년도의 2,236건에 비해 36.1% 감소한 수치다.\\n\\n투자 금액은 전년대비 52.8% 감소해 투자 건수보다 투자 금액의 감소폭이 컸다.",
+            "url": "https://thevc.kr/discussions/2023-한국-스타트업-투자-브리핑-6_63moGZ01",
+            "year": 2023,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 0,
+        "title": "한국 주니어 개발자 채용 변화와 AI의 기여도",
+        "kind": "주장 검증",
+        "claim": "한국의 주니어 소프트웨어 개발자 채용은 생성형 AI 확산 이후 감소했으며, 그 감소의 주된 원인은 AI다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 주니어 소프트웨어 개발자 채용은 생성형 AI 확산 이후 감소했으며, 그 감소의 주된 원인은 AI다.\n[지시] 한국의 신입·주니어 소프트웨어 개발자 채용 공고, 고용통계, 기업 채용 자료와 신뢰할 수 있는 연구를 찾아 최근 추세를 확인하라. AI가 원인이라는 직접 근거와, 경기·벤처투자·과잉채용 조정·산업 구조 변화 등 대안 설명을 함께 비교해 판정하라. 한국 자료가 부족하면 해외의 엄밀한 인과 연구는 보조 근거로 쓰되 한국에 그대로 일반화하지 말라.\n[다루지 않을 범위] 개별 기업의 채용 중단 사례만으로 전체 시장을 결론내리지 말 것. 향후 3년의 구체적 채용 규모 예측이나 개인의 준비 전략은 다루지 말 것.\n[다른 워커가 맡은 과제] AI 코딩 도구가 초급 개발자의 성과와 학습에 미치는 영향, 주니어 개발자에게 요구되는 역량의 변화\n[관련 영상 번호] 3, 4, 10, 11, 24",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 14091,
+        "start": 1798609080.610689,
+        "end": 1798609100.243114,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "통제연구 종합에서는 AI 보조 학습자가 비사용자보다 과제 수행 성과에서 우세하다는 결과가 있고, 초보자의 과제 완료·점수도 높아질 수 있다. 그러나 ‘검토 역량 없이 의존하면’ 코드 품질까지 떨어진다는 효과가 초급자에게 일관되게 입증됐다고 보기는 어렵다. 현장 프로젝트 연구는 생산성과 코드 품질이 비슷한 반면 코드베이스 이해와 학습 과정은 나빠졌다고 보고했고, 다른 초보자 실험에서는 AI를 제거한 뒤의 수동 수정·일주일 뒤 검사에서 불이익을 발견하지 못했다. 즉 단기 산출·과제 성과와 이해·학습을 구분해야 하며, 과제 유형·사용 방식·사전 지식에 따라 결과가 달라진다는 쪽이 근거에 더 맞는다.",
+        "support": [
+          {
+            "text": "35개 통제연구를 분석한 체계적 문헌검토·메타분석은 AI 도구 사용 학습자가 비사용자보다 더 좋은 성과를 냈다고 보고한다.",
+            "quote": "A total of 35 controlled studies published between 2020 and 2024 were analysed to assess the effectiveness of AI-assisted learning. The results indicate that students using AI tools outperformed those without such aids.",
+            "url": "https://www.mdpi.com/2073-431X/14/5/185",
+            "year": 2025
+          },
+          {
+            "text": "초보자 69명을 대상으로 한 통제실험에서는 Codex 사용 조건의 과제 완료율과 점수가 더 높았다.",
+            "quote": "69 novices aged 10 to 17 worked on 45 Python tasks; half had access to the code generator OpenAI Codex. With Codex the completion rate was 1.15 times and scores 1.8 times higher.",
+            "url": "https://moskaliuk.com/en/evidence/kazemitabaar-2023-ki-codegenerator-anfaenger",
+            "year": 2023
+          },
+          {
+            "text": "주니어 개발자 팀을 비교한 현장 프로젝트 연구는 AI 코딩 에이전트 조건에서 코드베이스 이해와 기술·사회적 학습에 부정적 영향이 있었다고 보고한다.",
+            "quote": "The results show similar code quality and overall productivity, but reduced codebase comprehension and a negative impact on the team's technical and social learning processes when using the AI coding agent.",
+            "url": "https://www.researchgate.net/publication/414529347_Impact_of_AI_Coding_Agents_on_Software_Engineering_with_Junior_Developers_An_Experiment_in_Situ",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "같은 초보자 통제실험에서는 AI를 쓰지 않는 후속 수동 코드 수정 과제와 일주일 뒤 검사에서 불이익이 확인되지 않았다고 보고한다.",
+            "quote": "There was no disadvantage on subsequent manual code-modification tasks. In post-tests one week later the Codex group did slightly better, though not significantly.",
+            "url": "https://moskaliuk.com/en/evidence/kazemitabaar-2023-ki-codegenerator-anfaenger",
+            "year": 2023
+          },
+          {
+            "text": "현장 프로젝트 연구의 비교 결과는 AI 에이전트 사용 팀의 전체 생산성과 코드 품질이 다른 팀과 유사했다고 한다.",
+            "quote": "The results show similar code quality and overall productivity, but reduced codebase comprehension and a negative impact on the team's technical and social learning processes when using the AI coding agent.",
+            "url": "https://www.researchgate.net/publication/414529347_Impact_of_AI_Coding_Agents_on_Software_Engineering_with_Junior_Developers_An_Experiment_in_Situ",
+            "year": null
+          },
+          {
+            "text": "초보자 실험의 요약은 사전 지식이 더 많은 학습자일수록 보존 검사에서 더 큰 이득을 보았다고 전한다.",
+            "quote": "Learners with more prior knowledge benefited more on retention.",
+            "url": "https://moskaliuk.com/en/evidence/kazemitabaar-2023-ki-codegenerator-anfaenger",
+            "year": 2023
+          }
+        ],
+        "missing": "초급·주니어 개발자를 대상으로 AI 사용 뒤 실제 배포 코드의 결함률·보안 취약점·장기 유지보수성을 무작위로 측정한 원자료는 이번 조사에서 충분히 찾지 못했다. 따라서 ‘검토 없이 의존하면 코드 품질이 떨어진다’를 결함·보안까지 일반화할 근거는 부족하다. 한국의 초급 개발자 표본에서 동일한 결과를 재현한 고품질 실험도 확인하지 못했다.",
+        "dropped": [],
+        "idx": 1,
+        "title": "AI 코딩 도구가 초급 개발자의 성과와 학습에 미치는 영향",
+        "kind": "주장 검증",
+        "claim": "생성형 AI 코딩 도구는 초급 개발자의 개발 생산성을 높이지만, 검토 역량 없이 의존하면 학습과 코드 품질을 떨어뜨린다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI 코딩 도구는 초급 개발자의 개발 생산성을 높이지만, 검토 역량 없이 의존하면 학습과 코드 품질을 떨어뜨린다.\n[지시] 무작위 실험, 현장 연구, 체계적 문헌검토를 우선하여 초급·주니어 개발자 또는 프로그래밍 학습자를 대상으로 한 AI 코딩 보조의 생산성, 과제 정확도, 결함·보안, 이해도 및 도구를 제거했을 때의 수행능력 결과를 조사하라. 두 효과가 모두 일관되게 입증되는지, 과제 난이도·사용 방식·숙련도에 따라 달라지는지를 판정하라. 홍보성 벤더 설문은 낮은 비중으로 다뤄라.\n[다루지 않을 범위] AI가 모든 개발자를 대체하는지 여부, 특정 코딩 도구의 추천·구매 비교, 일반적인 AI 학습 조언은 다루지 말 것.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화와 AI의 기여도, 주니어 개발자에게 요구되는 역량의 변화\n[관련 영상 번호] 18, 21, 23, 24",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 11711,
+        "start": 1798609080.611434,
+        "end": 1798609107.0286632,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "국내 SPRi 연구의 현업 인터뷰는 AI 도구 활용·통합 시스템 설계·협업·창의적 문제 해결을 단순 코딩 검증보다 더 중시하는 방향을 전망해, 주장한 변화 방향에는 근거가 있다. 그러나 이는 소수 인터뷰에 기반한 전망이며, 채용 평가 자료에서는 알고리듬·SQL·자료구조와 실무 코딩 과제가 여전히 핵심·강한 준비도 지표로 제시된다. 따라서 이 역량들이 코딩 역량 자체보다 전반적으로 더 중요해졌다고 단정하기보다, 코딩 기초 위에 문제 해결·설계·AI 산출물 검토가 추가로 요구된다고 보는 편이 타당하다.",
+        "support": [
+          {
+            "text": "SPRi 연구를 소개한 보도는 채용 평가가 단순 코딩 검증에서 AI 도구 활용, 통합 시스템 설계, 협업, 창의적 문제 해결을 더 보는 방향으로 변할 것이라고 전한다.",
+            "quote": "단순 코딩 능력 검증에서 벗어나 통합적인 시스템 설계, AI 도구 활용, 협업과 창의적 문제 해결 능력 등 소프트 스킬이 더욱 중요해질 것으로 전망했다.",
+            "url": "https://mobile.newsis.com/view/NISX20250107_0003024056",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "해커랭크 채용·역량 분석을 소개한 자료는 알고리듬·SQL·자료구조가 평가 건수 기준으로 가장 많이 요구된 기술이었다고 말한다.",
+            "quote": "평가 건수 기준으로 가장 많이 요구된 기술은 알고리듬, SQL, 자료구조였다. 자바와 파이썬은 평가 언어에서 압도적인 비중을 차지하며, 실무에 즉시 투입 가능한 기초 역량을 중시하는 채용 기조가 유지되고 있다.",
+            "url": "https://gttkorea.com/news/articleView.html?idxno=23879",
+            "year": 2026
+          }
+        ],
+        "missing": "한국과 해외의 대표성 있는 ‘주니어 개발자 채용공고’ 원자료에서 코딩 요구와 문제 정의·AI 산출물 검토·시스템 이해 요구의 비중을 같은 분류·기간으로 직접 비교한 분석은 확인하지 못했다. 국내 SPRi 근거는 7명의 현업 종사자 심층 인터뷰를 바탕으로 한 전망으로, 실제 채용공고 전체의 상대적 중요도를 입증하지는 않는다. AI 산출물 검토 역량이 코드 작성 역량을 넘어섰다는 직접적 채용 통계도 찾지 못했다.",
+        "dropped": [
+          {
+            "text": "BairesDev 설문 결과를 인용한 발표문에서는 주니어 응답자의 문제 해결·분석적 사고 선택 비율이 AI 도구 숙련 선택 비율보다 높다고 말한다.",
+            "quote": "48% of junior developers rank problem-solving and analytical thinking as the top skill for getting hired today — nearly three times the 18% who cite AI tool proficiency.",
+            "url": "https://natlawreview.com/press-releases/only-16-senior-developers-say-junior-engineers-fully-understa",
+            "year": 2026,
+            "side": "support",
+            "why": "받은 적 없는 주소"
+          },
+          {
+            "text": "BairesDev 설문을 인용한 발표문에서 고위 개발자는 실무 프로젝트 경험 다음으로 실무 코딩 과제 성과를 주니어 준비도 지표로 꼽았다.",
+            "quote": "70% of senior developers rank real-world project experience as the strongest indicator that a junior developer is job-ready, followed by internships (56%) and strong performance in practical coding tasks (53%).",
+            "url": "https://natlawreview.com/press-releases/only-16-senior-developers-say-junior-engineers-fully-understa",
+            "year": 2026,
+            "side": "against",
+            "why": "받은 적 없는 주소"
+          }
+        ],
+        "idx": 2,
+        "title": "주니어 개발자에게 요구되는 역량의 변화",
+        "kind": "주장 검증",
+        "claim": "생성형 AI 확산으로 주니어 소프트웨어 개발자 채용에서 문제 정의, AI 산출물 검토, 시스템 이해 역량의 중요성이 코드를 직접 작성하는 역량보다 높아지고 있다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI 확산으로 주니어 소프트웨어 개발자 채용에서 문제 정의, AI 산출물 검토, 시스템 이해 역량의 중요성이 코드를 직접 작성하는 역량보다 높아지고 있다.\n[지시] 한국 및 비교 가능한 해외의 채용공고 분석, 고용주 조사, 실제 업무 연구를 찾아 주니어 개발자 채용·업무에서 요구 역량이 어떻게 변했는지 확인하라. ‘코딩 역량보다 높아지고 있다’는 상대 비교를 뒷받침하는 증거가 있는지, 또는 코딩 기초가 여전히 전제조건이라는 반론이 강한지 함께 평가하라. 유명 인사의 전망은 근거가 아니라 발언으로만 취급하라.\n[다루지 않을 범위] 개발자 직업 전체의 장기 소멸 전망, 특정 언어·프레임워크의 학습 순서, 개인별 포트폴리오 작성법은 다루지 말 것.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화와 AI의 기여도, AI 코딩 도구가 초급 개발자의 성과와 학습에 미치는 영향\n[관련 영상 번호] 8, 9, 17",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 2
+        },
+        "pages": 22,
+        "tokens": 30014,
+        "start": 1798609080.611795,
+        "end": 1798609110.3534799,
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 3개",
+    "     1. 한국 주니어 개발자 채용 변화와 AI의 기여도",
+    "     2. AI 코딩 도구가 초급 개발자의 성과와 학습에 미치는 영향",
+    "     3. 주니어 개발자에게 요구되는 역량의 변화",
+    "   ② 워커 1 [과장] 검색 4, 자막 0, 찬성 3, 반대 2, 버린 근거 1, 20초",
+    "   ② 워커 2 [과장] 검색 4, 자막 0, 찬성 3, 반대 3, 버린 근거 0, 26초",
+    "   ② 워커 3 [과장] 검색 4, 자막 2, 찬성 1, 반대 1, 버린 근거 2, 30초",
+    "③ 점검  다시 맡김 0개, 새 과제 0개 | 기획 질문 세 가지가 각각 채용 변화와 AI 인과성, 초급자의 AI 코딩 도구 효과와 한계, 코딩 외 역량의 채용상 중요도 변화를 직접 판정한 주장으로 모두 다뤄졌다.",
+    "④ 종합  주장 3개, 전략 3개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798609060.274679,
+      "end": 1798609080.6094122
+    },
+    {
+      "name": "review",
+      "start": 1798609110.354124,
+      "end": 1798609113.751456
+    },
+    {
+      "name": "synthesize",
+      "start": 1798609113.7524538,
+      "end": 1798609121.042947
+    }
+  ],
+  "stats": {
+    "tokens": 70671,
+    "seconds": 60.8,
+    "calls": {
+      "search_web": 12,
+      "read_video": 2
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-terra"
+    }
+  }
+}

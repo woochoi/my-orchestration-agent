@@ -1,0 +1,425 @@
+{
+  "question": "한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?",
+  "plan_reason": "질문은 반도체의 공급망 지위, 그 지위가 외교·산업상 협상력으로 전환되는지, 그리고 AI 가치사슬의 해외 의존도라는 서로 다른 사실판단을 함께 묻는다.",
+  "checks": [
+    "한국 기업이 AI용 첨단 메모리 반도체 공급망에서 실제로 큰 비중과 대체하기 어려운 지위를 갖고 있는가?",
+    "한국의 반도체 역량이 AI 관련 대외 협상에서 실질적 협상력으로 작동했다는 확인 가능한 사례와, 그렇지 못하게 하는 제약은 무엇인가?",
+    "한국의 AI 서비스·클라우드·기초모델이 해외 기업 인프라와 모델에 얼마나 의존하며, 이를 ‘디지털 하청’이라고 부를 근거가 있는가?"
+  ],
+  "wants_strategy": false,
+  "tasks": [
+    {
+      "title": "한국의 AI 반도체 공급망 지위",
+      "kind": "주장 검증",
+      "claim": "한국 기업은 AI 가속기에 쓰이는 고대역폭메모리(HBM) 공급에서 세계적으로 중요한 지위를 차지한다.",
+      "brief": "삼성전자·SK하이닉스 등 한국 기업의 HBM 및 AI 메모리 시장 점유·공급 구조, 주요 고객의 조달 의존, 경쟁국의 대체 가능성을 최신 기업 공시·시장조사·공급망 자료로 확인한다. 중요한 지위라는 표현이 과장인지도 반대 근거와 함께 판정한다.",
+      "exclude": "이 공급 지위가 국가의 외교·통상 협상력으로 실제 전환되는지, 한국의 모델·클라우드 해외 의존도는 다루지 않는다.",
+      "videos": []
+    },
+    {
+      "title": "반도체가 만든 국가 협상력",
+      "kind": "주장 검증",
+      "claim": "한국의 반도체 생산 역량은 AI 시대에 한국 정부의 대외 협상력을 높인다.",
+      "brief": "‘협상력’을 통상협상, 수출통제·공급망 협의, 투자 유치 또는 기술 협력에서 한국이 더 유리한 조건을 얻는 능력으로 구체화한다. 한국 반도체 역량이 그러한 결과에 기여한 사례와, 장비·설계·고객·핵심 기술의 해외 의존 때문에 협상력이 제한된 사례를 찾아 주장 자체를 판정한다.",
+      "exclude": "HBM 시장 점유율 자체의 상세 판정과 국내 AI 서비스의 해외 모델·클라우드 의존도 평가는 다루지 않는다.",
+      "videos": [
+        5
+      ]
+    },
+    {
+      "title": "한국 AI 가치사슬의 해외 의존",
+      "kind": "주장 검증",
+      "claim": "한국의 AI 산업은 핵심 클라우드 인프라와 최첨단 기초모델에서 해외 기업 의존도가 높다.",
+      "brief": "한국의 AI 기업·공공 부문이 사용하는 클라우드, AI 가속기, 기초모델/API의 국내외 공급 구성을 자료로 확인한다. 네이버·LG AI연구원·업스테이지 등 국내 모델과 데이터센터 역량도 함께 조사해, 해외 의존도가 높다는 주장이 사실인지 또는 과장인지 판정한다. ‘디지털 하청’은 비유이므로 의존도라는 검증 가능한 내용으로 한정한다.",
+      "exclude": "반도체 공급망에서 한국의 시장 지위나 그것이 외교 협상력으로 이어지는지 여부는 다루지 않는다.",
+      "videos": [
+        1,
+        5,
+        22
+      ]
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 1,
+  "cards": [
+    {
+      "verdict": "사실",
+      "reason": "2025년 2분기 출하량 기준 카운터포인트리서치 집계에서 SK하이닉스와 삼성전자의 합산 점유율은 79%였다. 또한 SK하이닉스는 2025년 생산분이 최대 고객인 엔비디아를 포함해 판매 완료됐다고 밝혀, 한국 기업들이 AI 가속기용 HBM 공급에서 중요한 위치라는 표현은 뒷받침된다. 다만 마이크론이 21%를 차지했고 삼성의 비중도 17%여서, 이 지위는 한국 기업의 독점이나 대체 불가능성을 뜻하지는 않는다.",
+      "support": [
+        {
+          "text": "카운터포인트리서치 집계상 2025년 2분기 HBM 시장에서 SK하이닉스와 삼성전자의 합산 점유율은 79%였다.",
+          "quote": "24일 시장조사업체 카운터포인트리서치에 따르면, 올해 2분기 HBM 시장 점유율은 SK하이닉스 62%, 마이크론 21%, 삼성전자 17% 순으로 집계됐다.\n\nSK하이닉스와 삼성전자의 합산 점유율은 79%에 달해, 전 세계에서 공급되는 HBM 제품 10개 중 8개가 한국 기업 제품인 것으로 나타났다.",
+          "url": "https://www.hdnews.co.kr/news/articleView.html?idxno=329181",
+          "year": 2025
+        },
+        {
+          "text": "SK하이닉스는 2025년 HBM 생산 계획분이 판매 완료됐고 엔비디아가 최대 고객이라고 발표했다.",
+          "quote": "The Korean chip giant earlier announced that its planned 2025 production of HBM has been sold out, with Nvidia as the biggest customer.",
+          "url": "https://en.yna.co.kr/view/AEN20250109001200320",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "같은 2025년 2분기 집계에서 미국 기업 마이크론은 HBM 시장의 21%를 차지했다.",
+          "quote": "24일 시장조사업체 카운터포인트리서치에 따르면, 올해 2분기 HBM 시장 점유율은 SK하이닉스 62%, 마이크론 21%, 삼성전자 17% 순으로 집계됐다.",
+          "url": "https://www.hdnews.co.kr/news/articleView.html?idxno=329181",
+          "year": 2025
+        },
+        {
+          "text": "카운터포인트리서치는 삼성전자의 HBM 점유율이 2026년에 30%를 넘을 것으로 전망했다.",
+          "quote": "카운터포인트리서치는 “올해 말 출시 예정인 HBM4(6세대) 역시 기존 시장 지배력을 유지할 것”이라며, 삼성전자가 HBM3E의 엔비디아 퀄 테스트 통과와 연내 HBM4 양산을 발판으로 2026년에는 점유율 30%를 넘어설 것으로 전망했다.",
+          "url": "https://www.hdnews.co.kr/news/articleView.html?idxno=329181",
+          "year": 2025
+        }
+      ],
+      "missing": "시장점유율의 직접 원자료인 카운터포인트리서치 원문 공개본은 확보하지 못해 이를 인용한 한국 언론 본문을 사용했다. 주요 AI 가속기 고객별(엔비디아·AMD·구글 등) 실제 조달 물량·계약 비중과 중국 업체 등의 장기적 대체 가능성을 보여 주는 최신 공개 공시·공식 공급망 자료는 이번 자료에서 확인하지 못했다.",
+      "dropped": [],
+      "idx": 0,
+      "title": "한국의 AI 반도체 공급망 지위",
+      "kind": "주장 검증",
+      "claim": "한국 기업은 AI 가속기에 쓰이는 고대역폭메모리(HBM) 공급에서 세계적으로 중요한 지위를 차지한다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 기업은 AI 가속기에 쓰이는 고대역폭메모리(HBM) 공급에서 세계적으로 중요한 지위를 차지한다.\n[지시] 삼성전자·SK하이닉스 등 한국 기업의 HBM 및 AI 메모리 시장 점유·공급 구조, 주요 고객의 조달 의존, 경쟁국의 대체 가능성을 최신 기업 공시·시장조사·공급망 자료로 확인한다. 중요한 지위라는 표현이 과장인지도 반대 근거와 함께 판정한다.\n[다루지 않을 범위] 이 공급 지위가 국가의 외교·통상 협상력으로 실제 전환되는지, 한국의 모델·클라우드 해외 의존도는 다루지 않는다.\n[다른 워커가 맡은 과제] 반도체가 만든 국가 협상력, 한국 AI 가치사슬의 해외 의존\n[관련 영상 번호] 없음",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 9590,
+      "start": 1798609074.0856252,
+      "end": 1798609089.710325,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "한국은 주요 반도체 생산국으로서 미국·일본·EU와 함께 반도체 정부·업계 협의체(GAMS)에 참여하며 공급망 협의의 통로를 갖고 있다. 또 한국 정부는 미국에 한국 기업의 중국 사업장 운영이 글로벌 공급망 안정에 중요하다고 제시해 왔다. 그러나 이는 ‘더 유리한 조건을 얻었다’는 결과를 입증하지 않으며, 미국의 수출통제에 계속 협의로 대응해야 하고 장비 공급의 해외 의존도도 높아 협상력이 자동으로 커진다고 보기는 어렵다.",
+      "support": [
+        {
+          "text": "미국·일본·한국·유럽연합 집행위원회는 반도체 산업 과제에 공동 대응하기 위한 반도체 정부·당국 회의(GAMS)를 설립했다.",
+          "quote": "The United States, Japan, Korea, and the European Commission established the Government/Authorities Meeting on Semiconductors (GAMS) which aims to promote the growth of the global semiconductor market through improved mutual understanding between industries and governments and cooperative efforts to respond to challenges facing the semiconductor industry.",
+          "url": "https://www.ustr.gov/issue-areas/industry-manufacturing/industry-initiatives/semiconductors",
+          "year": null
+        },
+        {
+          "text": "한국 정부는 한국 반도체 기업의 중국 사업장 운영이 글로벌 반도체 공급망 안정에 중요하다고 미국 정부에 강조해 왔다.",
+          "quote": "정부는 그간 미국 상무부와 VEU 제도의 조정 가능성에 관하여 긴밀히 소통하여 왔으며, 우리 반도체 기업의 원활한 중국 사업장 운영이 글로벌 반도체 공급망 안정에 있어 중요함을 미국 정부에 대해 강조하여 왔다.",
+          "url": "https://www.motie.go.kr/kor/search?kwd=vEU",
+          "year": 2025
+        },
+        {
+          "text": "반도체 생산은 소수 경제권에 집중돼 있고, 2018년 중국·한국·대만은 세계 반도체 부가가치의 약 60%를 차지했다.",
+          "quote": "In 2018, China, Korea and Chinese Taipei accounted for around 60% of global semiconductor value added.",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/vulnerabilities-in-the-semiconductor-supply-chain_f4de7491/6bed616f-en.pdf",
+          "year": 2023
+        }
+      ],
+      "against": [
+        {
+          "text": "미국의 AI 수출통제는 미국이 국가안보 관점에서 독자적으로 시행한 조치이며, 한국 정부는 그 영향을 최소화하기 위해 미국과 계속 협의하겠다고 밝혔다.",
+          "quote": "이번 조치는 미국이 국가안보적 관점에서 독자적으로 시행하는 조치로, 기본적으로 한국이 면제국가에 포함된 만큼 우리 기업, 기관 또는 개인이 미국으로부터 첨단 AI 칩·모델을 수입하는 데에는 영향이 없을 예정이다. 다만, 한국에 소재한 기업·기관·개인이더라도 미국이 지정한 무기금수국에 본사를 두고 있을 경우에는 허가가 면제되지 않으므로 주의가 필요하다. 정부는 이번 미국 조치를 면밀히 분석하고 우리 업계에 미칠 수 있는 영향을 최소화하기 위한 노력을 지속하는 한편, 앞으로도 미측과도 반도체 공급망 안정 및 수출통제 관련 협력을 긴밀히 진행해 나갈 계획이다.",
+          "url": "https://www.motie.go.kr/kor/search?kwd=vEU",
+          "year": 2025
+        },
+        {
+          "text": "한국의 반도체 장비 수입은 미국·일본·네덜란드에 77.5% 의존했다.",
+          "quote": "As of last year, Korea's dependence on equipment imported from the U.S, Japan and the Netherlands reached 77.5 percent, which is higher than Taiwan (70.6 percent) and China (56.2 percent).",
+          "url": "https://www.koreatimes.co.kr/business/companies/20221103/korea-highly-dependent-on-foreign-chip-equipment-kita",
+          "year": 2022
+        },
+        {
+          "text": "OECD는 반도체 제조장비 수출이 반도체 자체 수출보다도 지리적으로 더 집중돼 있다고 지적한다.",
+          "quote": "Exports of semiconductor machinery are even more geographically concentrated than exports of semiconductors",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/vulnerabilities-in-the-semiconductor-supply-chain_f4de7491/6bed616f-en.pdf",
+          "year": 2023
+        }
+      ],
+      "missing": "한국의 생산 역량 때문에 한국 정부가 실제로 통상협상·수출통제·투자유치·기술협력에서 상대국으로부터 특정 양보를 받아냈다는, 교차 검증 가능한 공식 합의문·평가 자료는 검색 결과에서 확인하지 못했다. 장비 의존 수치는 한국무역협회 분석을 인용한 보도이며, 해당 분석 원문은 확보하지 못했다.",
+      "dropped": [],
+      "idx": 1,
+      "title": "반도체가 만든 국가 협상력",
+      "kind": "주장 검증",
+      "claim": "한국의 반도체 생산 역량은 AI 시대에 한국 정부의 대외 협상력을 높인다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 반도체 생산 역량은 AI 시대에 한국 정부의 대외 협상력을 높인다.\n[지시] ‘협상력’을 통상협상, 수출통제·공급망 협의, 투자 유치 또는 기술 협력에서 한국이 더 유리한 조건을 얻는 능력으로 구체화한다. 한국 반도체 역량이 그러한 결과에 기여한 사례와, 장비·설계·고객·핵심 기술의 해외 의존 때문에 협상력이 제한된 사례를 찾아 주장 자체를 판정한다.\n[다루지 않을 범위] HBM 시장 점유율 자체의 상세 판정과 국내 AI 서비스의 해외 모델·클라우드 의존도 평가는 다루지 않는다.\n[다른 워커가 맡은 과제] 한국의 AI 반도체 공급망 지위, 한국 AI 가치사슬의 해외 의존\n[관련 영상 번호] 5",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 18661,
+      "start": 1798609074.0862038,
+      "end": 1798609100.3057668,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "AI 가속기에서는 정부가 엔비디아 GPU 의존을 줄이기 위해 국산 NPU 활용을 추진한다고 밝힌 보도가 있어 해외 의존이라는 진단에 근거가 있다. 그러나 확보된 자료만으로 한국의 AI 기업·공공 부문 클라우드와 기초모델/API 사용량이 해외 공급자에게 ‘높게’ 집중됐다고 수치로 확인되지는 않았고, 네이버·LG AI연구원·업스테이지 등 국내 기초모델 공급도 확인된다. 따라서 세 층위 모두에서 해외 의존도가 높다고 일반화한 주장은 범위가 넓다.",
+      "support": [
+        {
+          "text": "정부는 GPU 중심 AI 컴퓨팅 구조에서 벗어나 국산 NPU를 적극 활용해 엔비디아 GPU 의존도를 낮추려 한다.",
+          "quote": "The government is moving to build an \"open AI computing\" ecosystem that uses a range of computing resources, moving away from a graphics processing unit (GPU)-centered AI computing structure. It aims to actively use domestically made neural processing units (NPUs) to reduce dependence on Nvidia GPUs and to build a full-stack system that combines power efficiency and software.",
+          "url": "https://www.digitaltoday.co.kr/en/view/94884/south-korea-launches-open-ai-computing-ecosystem-to-cut-gpu-reliance",
+          "year": null
+        },
+        {
+          "text": "국정원은 공공 분야에서 AI·클라우드 기술 도입 확대와 관련한 클라우드 구축 방안·보안 기준을 논의했다고 밝혔다.",
+          "quote": "이 날 회의에서 국정원은 공공분야 AIㆍ클라우드 기술 도입 확대 등과 관련하여 현재 진행중인 망보안정책 개선 방안인 다층보안체계 추진 방향에 대해 설명하고, 이에 따른 클라우드 구축 방안 및 보안기준을 논의했다.",
+          "url": "https://www.nis.go.kr/CM/1_4/view.do?seq=302",
+          "year": 2024
+        }
+      ],
+      "against": [
+        {
+          "text": "네이버·LG AI연구원·업스테이지는 한국어에 최적화된 기초모델을 개발했다.",
+          "quote": "The large conglomerates, Naver with HyperCLOVA X and LG AI Research with EXAONE, have developed Korean-optimised foundation models that serve domestic enterprise and consumer applications. However, among Korean startups, only one company has produced a large language model that ranks in the global top 10 on international benchmarks: Upstage, with its Solar Pro 2 model.",
+          "url": "https://kmoonshot.com/ecosystem/startups/upstage",
+          "year": null
+        },
+        {
+          "text": "자료는 자체 개발 기초모델을 공개한 한국 조직 9곳과 각 조직의 모델 계열을 열거한다.",
+          "quote": "The tool covers foundation models from 9 Korean organizations that released self-developed foundation models on Hugging Face: LG AI Research (EXAONE), SKT (A.X), Upstage (SOLAR), NCSOFT (VARCO), NAVER (HyperCLOVA X), Kakao (Kanana), KT (Mi:dm), Motif Technologies (Motif), and VIDRAFT (AETHER) — spanning large enterprises, telcos, mid-size firms, and startups.",
+          "url": "https://user_name:token@huggingface.co/spaces/mayafree/Model-Genome-Korea/blob/d82cb26bffe76d565eb35269c012f49a01af3357/README.md",
+          "year": null
+        }
+      ],
+      "missing": "국내 AI 기업과 공공기관이 실제 구매·사용하는 클라우드(IaaS/PaaS), AI 가속기, 기초모델/API를 국내외 공급자별로 나눈 공식 사용액·용량·호출량 통계는 확보하지 못했다. 특히 공공 부문별 CSP·모델 조달 현황 및 네이버클라우드·KT클라우드 등 국내 데이터센터의 AI 연산 용량을 같은 기준으로 비교한 원자료가 필요하다.",
+      "dropped": [],
+      "idx": 2,
+      "title": "한국 AI 가치사슬의 해외 의존",
+      "kind": "주장 검증",
+      "claim": "한국의 AI 산업은 핵심 클라우드 인프라와 최첨단 기초모델에서 해외 기업 의존도가 높다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 AI 산업은 핵심 클라우드 인프라와 최첨단 기초모델에서 해외 기업 의존도가 높다.\n[지시] 한국의 AI 기업·공공 부문이 사용하는 클라우드, AI 가속기, 기초모델/API의 국내외 공급 구성을 자료로 확인한다. 네이버·LG AI연구원·업스테이지 등 국내 모델과 데이터센터 역량도 함께 조사해, 해외 의존도가 높다는 주장이 사실인지 또는 과장인지 판정한다. ‘디지털 하청’은 비유이므로 의존도라는 검증 가능한 내용으로 한정한다.\n[다루지 않을 범위] 반도체 공급망에서 한국의 시장 지위나 그것이 외교 협상력으로 이어지는지 여부는 다루지 않는다.\n[다른 워커가 맡은 과제] 한국의 AI 반도체 공급망 지위, 반도체가 만든 국가 협상력\n[관련 영상 번호] 1, 5, 22",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 10564,
+      "start": 1798609074.0866408,
+      "end": 1798609092.4788322,
+      "problems": [],
+      "loose_numbers": []
+    }
+  ],
+  "review_note": "세 기획 질문 모두 해당 주장이 직접 판정했으며, 확인되지 않은 협상 성과와 해외 의존도의 정량 수준은 각 주장 안에서 판단 보류·한계로 이미 다뤄졌다.",
+  "result": {
+    "answer": "한국은 HBM 공급에서 중요한 지위를 갖고 있어 AI 시대 공급망 협의의 기반은 있지만, 이를 곧바로 대외 협상력의 우위로 단정하기는 어렵습니다.[1][2] 미국의 수출통제와 해외 장비 의존은 한국의 선택지를 제약하며, 생산 역량이 실제 협상 양보로 이어졌다는 확인 자료도 없습니다.[2] 반대로 한국이 핵심 인프라와 기초모델 전반에서 해외에 ‘높게’ 의존해 디지털 하청이 된다고 일반화할 근거도 부족하며, 국내 기초모델 공급이 확인됩니다.[3]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "2025년 2분기 출하량 기준 카운터포인트리서치 집계에서 SK하이닉스와 삼성전자의 합산 점유율은 79%였다. 또한 SK하이닉스는 2025년 생산분이 최대 고객인 엔비디아를 포함해 판매 완료됐다고 밝혀, 한국 기업들이 AI 가속기용 HBM 공급에서 중요한 위치라는 표현은 뒷받침된다. 다만 마이크론이 21%를 차지했고 삼성의 비중도 17%여서, 이 지위는 한국 기업의 독점이나 대체 불가능성을 뜻하지는 않는다.",
+        "support": [
+          {
+            "text": "카운터포인트리서치 집계상 2025년 2분기 HBM 시장에서 SK하이닉스와 삼성전자의 합산 점유율은 79%였다.",
+            "quote": "24일 시장조사업체 카운터포인트리서치에 따르면, 올해 2분기 HBM 시장 점유율은 SK하이닉스 62%, 마이크론 21%, 삼성전자 17% 순으로 집계됐다.\n\nSK하이닉스와 삼성전자의 합산 점유율은 79%에 달해, 전 세계에서 공급되는 HBM 제품 10개 중 8개가 한국 기업 제품인 것으로 나타났다.",
+            "url": "https://www.hdnews.co.kr/news/articleView.html?idxno=329181",
+            "year": 2025
+          },
+          {
+            "text": "SK하이닉스는 2025년 HBM 생산 계획분이 판매 완료됐고 엔비디아가 최대 고객이라고 발표했다.",
+            "quote": "The Korean chip giant earlier announced that its planned 2025 production of HBM has been sold out, with Nvidia as the biggest customer.",
+            "url": "https://en.yna.co.kr/view/AEN20250109001200320",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "같은 2025년 2분기 집계에서 미국 기업 마이크론은 HBM 시장의 21%를 차지했다.",
+            "quote": "24일 시장조사업체 카운터포인트리서치에 따르면, 올해 2분기 HBM 시장 점유율은 SK하이닉스 62%, 마이크론 21%, 삼성전자 17% 순으로 집계됐다.",
+            "url": "https://www.hdnews.co.kr/news/articleView.html?idxno=329181",
+            "year": 2025
+          },
+          {
+            "text": "카운터포인트리서치는 삼성전자의 HBM 점유율이 2026년에 30%를 넘을 것으로 전망했다.",
+            "quote": "카운터포인트리서치는 “올해 말 출시 예정인 HBM4(6세대) 역시 기존 시장 지배력을 유지할 것”이라며, 삼성전자가 HBM3E의 엔비디아 퀄 테스트 통과와 연내 HBM4 양산을 발판으로 2026년에는 점유율 30%를 넘어설 것으로 전망했다.",
+            "url": "https://www.hdnews.co.kr/news/articleView.html?idxno=329181",
+            "year": 2025
+          }
+        ],
+        "missing": "시장점유율의 직접 원자료인 카운터포인트리서치 원문 공개본은 확보하지 못해 이를 인용한 한국 언론 본문을 사용했다. 주요 AI 가속기 고객별(엔비디아·AMD·구글 등) 실제 조달 물량·계약 비중과 중국 업체 등의 장기적 대체 가능성을 보여 주는 최신 공개 공시·공식 공급망 자료는 이번 자료에서 확인하지 못했다.",
+        "dropped": [],
+        "idx": 0,
+        "title": "한국의 AI 반도체 공급망 지위",
+        "kind": "주장 검증",
+        "claim": "한국 기업은 AI 가속기에 쓰이는 고대역폭메모리(HBM) 공급에서 세계적으로 중요한 지위를 차지한다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 기업은 AI 가속기에 쓰이는 고대역폭메모리(HBM) 공급에서 세계적으로 중요한 지위를 차지한다.\n[지시] 삼성전자·SK하이닉스 등 한국 기업의 HBM 및 AI 메모리 시장 점유·공급 구조, 주요 고객의 조달 의존, 경쟁국의 대체 가능성을 최신 기업 공시·시장조사·공급망 자료로 확인한다. 중요한 지위라는 표현이 과장인지도 반대 근거와 함께 판정한다.\n[다루지 않을 범위] 이 공급 지위가 국가의 외교·통상 협상력으로 실제 전환되는지, 한국의 모델·클라우드 해외 의존도는 다루지 않는다.\n[다른 워커가 맡은 과제] 반도체가 만든 국가 협상력, 한국 AI 가치사슬의 해외 의존\n[관련 영상 번호] 없음",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 9590,
+        "start": 1798609074.0856252,
+        "end": 1798609089.710325,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "한국은 주요 반도체 생산국으로서 미국·일본·EU와 함께 반도체 정부·업계 협의체(GAMS)에 참여하며 공급망 협의의 통로를 갖고 있다. 또 한국 정부는 미국에 한국 기업의 중국 사업장 운영이 글로벌 공급망 안정에 중요하다고 제시해 왔다. 그러나 이는 ‘더 유리한 조건을 얻었다’는 결과를 입증하지 않으며, 미국의 수출통제에 계속 협의로 대응해야 하고 장비 공급의 해외 의존도도 높아 협상력이 자동으로 커진다고 보기는 어렵다.",
+        "support": [
+          {
+            "text": "미국·일본·한국·유럽연합 집행위원회는 반도체 산업 과제에 공동 대응하기 위한 반도체 정부·당국 회의(GAMS)를 설립했다.",
+            "quote": "The United States, Japan, Korea, and the European Commission established the Government/Authorities Meeting on Semiconductors (GAMS) which aims to promote the growth of the global semiconductor market through improved mutual understanding between industries and governments and cooperative efforts to respond to challenges facing the semiconductor industry.",
+            "url": "https://www.ustr.gov/issue-areas/industry-manufacturing/industry-initiatives/semiconductors",
+            "year": null
+          },
+          {
+            "text": "한국 정부는 한국 반도체 기업의 중국 사업장 운영이 글로벌 반도체 공급망 안정에 중요하다고 미국 정부에 강조해 왔다.",
+            "quote": "정부는 그간 미국 상무부와 VEU 제도의 조정 가능성에 관하여 긴밀히 소통하여 왔으며, 우리 반도체 기업의 원활한 중국 사업장 운영이 글로벌 반도체 공급망 안정에 있어 중요함을 미국 정부에 대해 강조하여 왔다.",
+            "url": "https://www.motie.go.kr/kor/search?kwd=vEU",
+            "year": 2025
+          },
+          {
+            "text": "반도체 생산은 소수 경제권에 집중돼 있고, 2018년 중국·한국·대만은 세계 반도체 부가가치의 약 60%를 차지했다.",
+            "quote": "In 2018, China, Korea and Chinese Taipei accounted for around 60% of global semiconductor value added.",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/vulnerabilities-in-the-semiconductor-supply-chain_f4de7491/6bed616f-en.pdf",
+            "year": 2023
+          }
+        ],
+        "against": [
+          {
+            "text": "미국의 AI 수출통제는 미국이 국가안보 관점에서 독자적으로 시행한 조치이며, 한국 정부는 그 영향을 최소화하기 위해 미국과 계속 협의하겠다고 밝혔다.",
+            "quote": "이번 조치는 미국이 국가안보적 관점에서 독자적으로 시행하는 조치로, 기본적으로 한국이 면제국가에 포함된 만큼 우리 기업, 기관 또는 개인이 미국으로부터 첨단 AI 칩·모델을 수입하는 데에는 영향이 없을 예정이다. 다만, 한국에 소재한 기업·기관·개인이더라도 미국이 지정한 무기금수국에 본사를 두고 있을 경우에는 허가가 면제되지 않으므로 주의가 필요하다. 정부는 이번 미국 조치를 면밀히 분석하고 우리 업계에 미칠 수 있는 영향을 최소화하기 위한 노력을 지속하는 한편, 앞으로도 미측과도 반도체 공급망 안정 및 수출통제 관련 협력을 긴밀히 진행해 나갈 계획이다.",
+            "url": "https://www.motie.go.kr/kor/search?kwd=vEU",
+            "year": 2025
+          },
+          {
+            "text": "한국의 반도체 장비 수입은 미국·일본·네덜란드에 77.5% 의존했다.",
+            "quote": "As of last year, Korea's dependence on equipment imported from the U.S, Japan and the Netherlands reached 77.5 percent, which is higher than Taiwan (70.6 percent) and China (56.2 percent).",
+            "url": "https://www.koreatimes.co.kr/business/companies/20221103/korea-highly-dependent-on-foreign-chip-equipment-kita",
+            "year": 2022
+          },
+          {
+            "text": "OECD는 반도체 제조장비 수출이 반도체 자체 수출보다도 지리적으로 더 집중돼 있다고 지적한다.",
+            "quote": "Exports of semiconductor machinery are even more geographically concentrated than exports of semiconductors",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/vulnerabilities-in-the-semiconductor-supply-chain_f4de7491/6bed616f-en.pdf",
+            "year": 2023
+          }
+        ],
+        "missing": "한국의 생산 역량 때문에 한국 정부가 실제로 통상협상·수출통제·투자유치·기술협력에서 상대국으로부터 특정 양보를 받아냈다는, 교차 검증 가능한 공식 합의문·평가 자료는 검색 결과에서 확인하지 못했다. 장비 의존 수치는 한국무역협회 분석을 인용한 보도이며, 해당 분석 원문은 확보하지 못했다.",
+        "dropped": [],
+        "idx": 1,
+        "title": "반도체가 만든 국가 협상력",
+        "kind": "주장 검증",
+        "claim": "한국의 반도체 생산 역량은 AI 시대에 한국 정부의 대외 협상력을 높인다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 반도체 생산 역량은 AI 시대에 한국 정부의 대외 협상력을 높인다.\n[지시] ‘협상력’을 통상협상, 수출통제·공급망 협의, 투자 유치 또는 기술 협력에서 한국이 더 유리한 조건을 얻는 능력으로 구체화한다. 한국 반도체 역량이 그러한 결과에 기여한 사례와, 장비·설계·고객·핵심 기술의 해외 의존 때문에 협상력이 제한된 사례를 찾아 주장 자체를 판정한다.\n[다루지 않을 범위] HBM 시장 점유율 자체의 상세 판정과 국내 AI 서비스의 해외 모델·클라우드 의존도 평가는 다루지 않는다.\n[다른 워커가 맡은 과제] 한국의 AI 반도체 공급망 지위, 한국 AI 가치사슬의 해외 의존\n[관련 영상 번호] 5",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 18661,
+        "start": 1798609074.0862038,
+        "end": 1798609100.3057668,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "AI 가속기에서는 정부가 엔비디아 GPU 의존을 줄이기 위해 국산 NPU 활용을 추진한다고 밝힌 보도가 있어 해외 의존이라는 진단에 근거가 있다. 그러나 확보된 자료만으로 한국의 AI 기업·공공 부문 클라우드와 기초모델/API 사용량이 해외 공급자에게 ‘높게’ 집중됐다고 수치로 확인되지는 않았고, 네이버·LG AI연구원·업스테이지 등 국내 기초모델 공급도 확인된다. 따라서 세 층위 모두에서 해외 의존도가 높다고 일반화한 주장은 범위가 넓다.",
+        "support": [
+          {
+            "text": "정부는 GPU 중심 AI 컴퓨팅 구조에서 벗어나 국산 NPU를 적극 활용해 엔비디아 GPU 의존도를 낮추려 한다.",
+            "quote": "The government is moving to build an \"open AI computing\" ecosystem that uses a range of computing resources, moving away from a graphics processing unit (GPU)-centered AI computing structure. It aims to actively use domestically made neural processing units (NPUs) to reduce dependence on Nvidia GPUs and to build a full-stack system that combines power efficiency and software.",
+            "url": "https://www.digitaltoday.co.kr/en/view/94884/south-korea-launches-open-ai-computing-ecosystem-to-cut-gpu-reliance",
+            "year": null
+          },
+          {
+            "text": "국정원은 공공 분야에서 AI·클라우드 기술 도입 확대와 관련한 클라우드 구축 방안·보안 기준을 논의했다고 밝혔다.",
+            "quote": "이 날 회의에서 국정원은 공공분야 AIㆍ클라우드 기술 도입 확대 등과 관련하여 현재 진행중인 망보안정책 개선 방안인 다층보안체계 추진 방향에 대해 설명하고, 이에 따른 클라우드 구축 방안 및 보안기준을 논의했다.",
+            "url": "https://www.nis.go.kr/CM/1_4/view.do?seq=302",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "네이버·LG AI연구원·업스테이지는 한국어에 최적화된 기초모델을 개발했다.",
+            "quote": "The large conglomerates, Naver with HyperCLOVA X and LG AI Research with EXAONE, have developed Korean-optimised foundation models that serve domestic enterprise and consumer applications. However, among Korean startups, only one company has produced a large language model that ranks in the global top 10 on international benchmarks: Upstage, with its Solar Pro 2 model.",
+            "url": "https://kmoonshot.com/ecosystem/startups/upstage",
+            "year": null
+          },
+          {
+            "text": "자료는 자체 개발 기초모델을 공개한 한국 조직 9곳과 각 조직의 모델 계열을 열거한다.",
+            "quote": "The tool covers foundation models from 9 Korean organizations that released self-developed foundation models on Hugging Face: LG AI Research (EXAONE), SKT (A.X), Upstage (SOLAR), NCSOFT (VARCO), NAVER (HyperCLOVA X), Kakao (Kanana), KT (Mi:dm), Motif Technologies (Motif), and VIDRAFT (AETHER) — spanning large enterprises, telcos, mid-size firms, and startups.",
+            "url": "https://user_name:token@huggingface.co/spaces/mayafree/Model-Genome-Korea/blob/d82cb26bffe76d565eb35269c012f49a01af3357/README.md",
+            "year": null
+          }
+        ],
+        "missing": "국내 AI 기업과 공공기관이 실제 구매·사용하는 클라우드(IaaS/PaaS), AI 가속기, 기초모델/API를 국내외 공급자별로 나눈 공식 사용액·용량·호출량 통계는 확보하지 못했다. 특히 공공 부문별 CSP·모델 조달 현황 및 네이버클라우드·KT클라우드 등 국내 데이터센터의 AI 연산 용량을 같은 기준으로 비교한 원자료가 필요하다.",
+        "dropped": [],
+        "idx": 2,
+        "title": "한국 AI 가치사슬의 해외 의존",
+        "kind": "주장 검증",
+        "claim": "한국의 AI 산업은 핵심 클라우드 인프라와 최첨단 기초모델에서 해외 기업 의존도가 높다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 AI 산업은 핵심 클라우드 인프라와 최첨단 기초모델에서 해외 기업 의존도가 높다.\n[지시] 한국의 AI 기업·공공 부문이 사용하는 클라우드, AI 가속기, 기초모델/API의 국내외 공급 구성을 자료로 확인한다. 네이버·LG AI연구원·업스테이지 등 국내 모델과 데이터센터 역량도 함께 조사해, 해외 의존도가 높다는 주장이 사실인지 또는 과장인지 판정한다. ‘디지털 하청’은 비유이므로 의존도라는 검증 가능한 내용으로 한정한다.\n[다루지 않을 범위] 반도체 공급망에서 한국의 시장 지위나 그것이 외교 협상력으로 이어지는지 여부는 다루지 않는다.\n[다른 워커가 맡은 과제] 한국의 AI 반도체 공급망 지위, 반도체가 만든 국가 협상력\n[관련 영상 번호] 1, 5, 22",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 10564,
+        "start": 1798609074.0866408,
+        "end": 1798609092.4788322,
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 3개",
+    "     1. 한국의 AI 반도체 공급망 지위",
+    "     2. 반도체가 만든 국가 협상력",
+    "     3. 한국 AI 가치사슬의 해외 의존",
+    "   ② 워커 1 [사실] 검색 4, 자막 0, 찬성 2, 반대 2, 버린 근거 0, 16초",
+    "   ② 워커 2 [과장] 검색 4, 자막 0, 찬성 3, 반대 3, 버린 근거 0, 26초",
+    "   ② 워커 3 [과장] 검색 4, 자막 0, 찬성 2, 반대 2, 버린 근거 0, 18초",
+    "③ 점검  다시 맡김 0개, 새 과제 0개 | 세 기획 질문 모두 해당 주장이 직접 판정했으며, 확인되지 않은 협상 성과와 해외 의존도의 정량 수준은 각 주장 안에서 판단 보류·한계로 이미 다뤄졌다.",
+    "④ 종합  주장 3개, 전략 0개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798609060.274281,
+      "end": 1798609074.084498
+    },
+    {
+      "name": "review",
+      "start": 1798609100.306348,
+      "end": 1798609105.579038
+    },
+    {
+      "name": "synthesize",
+      "start": 1798609105.579936,
+      "end": 1798609110.606255
+    }
+  ],
+  "stats": {
+    "tokens": 52584,
+    "seconds": 50.3,
+    "calls": {
+      "search_web": 12,
+      "read_video": 0
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-terra"
+    }
+  }
+}

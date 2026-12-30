@@ -1,0 +1,141 @@
+{
+  "question": "한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?",
+  "result": {
+    "answer": "결론은 **둘 다의 가능성이 있으나, 현재 한국은 ‘AI 핵심 부품 공급자로서의 협상력’은 실제로 갖고 있고, 그것만으로 AI의 주도권까지 확보한 것은 아니다**입니다. HBM은 대규모 AI 연산에 필요한 병목 부품이고 한국 기업이 포함된 세 회사만 공급한다는 점은 협상 자산입니다.[1] 반면 AI 가속기·클라우드·모델의 주도권은 별개이며, 이 층위의 해외 의존이 지속되면 고부가 서비스와 표준의 이익은 해외에, 한국은 부품·제조에 머무를 수 있습니다.[2] 따라서 ‘이미 디지털 하청’이라는 단정은 과장이지만, HBM 우위를 컴퓨팅·클라우드·산업 AI 활용으로 연결하지 못하면 그 방향의 위험은 구체적입니다.[2]",
+    "strategies": [
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "HBM 공급 계약을 장기 물량 확보에만 쓰지 말고, 국내 데이터센터·AI 반도체·첨단 패키징 공동개발 및 국내 실증 수요와 묶는다.",
+        "reason": "HBM은 AI 가속기와 함께 쓰이는 핵심 메모리라 공급망상 협상 자산이 된다. 다만 AI 가속기·클라우드의 경쟁구조는 별도이므로 부품 판매만으로 그 층위의 주도권이 따라오지는 않는다.",
+        "refs": [
+          1,
+          2
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "공공·핵심산업 AI 조달에 데이터 이동성, 클라우드 이전 가능성, 모델 형식 호환성 조건을 넣는다.",
+        "reason": "KISDI는 특정 사업자·기술 의존을 낮추려면 데이터 이동성·클라우드 마이그레이션·모델 형식 호환성을 조달 절차에 포함해야 한다고 제시한다. 이는 해외 또는 국내 어느 한 사업자에 대한 고착을 줄이는 수단이다.",
+        "refs": [
+          2
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "국산화 여부 하나로 성과를 판단하지 말고, 제조·의료·공공 등에서 국내 데이터와 현장 운영 역량을 결합한 AI 서비스를 우선 축적한다.",
+        "reason": "KISDI는 모든 AI 기술 스택의 자립만이 기술주권을 얻는 유일한 방법은 아니라고 평가한다. 한국의 반도체 강점을 실제 산업의 응용·운영 가치로 연결해야 부품 공급 이상의 지위를 만들 수 있다.",
+        "refs": [
+          2
+        ],
+        "uncertain": false
+      }
+    ],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "AI 학습용 클라우드의 가속기는 HBM에 의존하며, OECD 문서는 HBM 공급사가 세계적으로 SK하이닉스·삼성전자·마이크론 세 곳이라고 설명한다. IMF도 AI 붐 속 한국 반도체 수출이 세계 칩 수출의 약 23%를 차지했다고 보고했다. 다만 이는 AI 공급망의 특정 단계에서의 협상력이지, AI 전체 가치사슬의 지배를 뜻하지는 않는다.",
+        "support": [
+          {
+            "text": "AI 학습용 클라우드의 AI 가속기는 HBM에 의존하고, HBM은 SK하이닉스·삼성전자·마이크론 세 회사가 공급한다.",
+            "quote": "all AI accelerators for training in the cloud depend on high‑bandwidth memory (HBM), which is supplied by only three companies globally—SK Hynix, Samsung, and Micron.",
+            "url": "https://one.oecd.org/document/DAF/COMP/M(2025)3/ANN1/FINAL/en/pdf",
+            "year": 2025
+          },
+          {
+            "text": "IMF는 2024년 상반기 한국의 반도체 수출이 세계 칩 수출의 약 23%를 차지했다고 보고했다.",
+            "quote": "In 2024H1, Korean semiconductor exports have significantly expanded, benefiting from the global AI boom, accounting for about 23 percent of global chips exports (Figure 2).",
+            "url": "https://www.elibrary.imf.org/view/journals/002/2025/042/article-A001-en.xml",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "IMF는 한국 칩 산업이 치열한 국제 경쟁, 기술 복잡성, 지정학적 긴장과 무역 분쟁, 지속적 혁신 필요성이라는 과제도 안고 있다고 평가했다.",
+            "quote": "challenges also exist for the Korean chip industry, including from intense global competition, technological complexities, geopolitical tensions and trade disputes, and the need for continuous innovation.",
+            "url": "https://www.elibrary.imf.org/view/journals/002/2025/042/article-A001-en.xml",
+            "year": 2025
+          },
+          {
+            "text": "OECD 문서는 AI 반도체 시장에서 엔비디아가 강한 기술력·생산능력·수요 선호를 바탕으로 계속 선도적 위치를 가진다고 설명한다.",
+            "quote": "given NVIDIA’s strong technological capabilities, production capacity, and the high demand for and preference toward its products, the market can be characterized as one led by NVIDIA, which continues to hold a leading position",
+            "url": "https://one.oecd.org/document/DAF/COMP/WD(2025)54/en/pdf",
+            "year": 2025
+          }
+        ],
+        "missing": "HBM 공급 집중도는 협상력의 중요한 근거지만, 국가 간 협상에서 실제로 어떤 양보나 정책 영향력으로 전환됐는지를 직접 측정한 자료는 찾지 못했다.",
+        "title": "한국 반도체는 AI 공급망에서 협상 자산이다",
+        "kind": "주장 검증",
+        "claim": "한국은 반도체, 특히 HBM 공급 능력 덕분에 AI 시대에 협상력을 갖는다.",
+        "dropped": [],
+        "idx": 0,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "한국의 AI 가속기 시장은 엔비디아가 이끌고, 국내 클라우드 시장에서는 글로벌 사업자가 큰 점유율과 인프라·AI 역량상의 비교우위를 가진다는 근거가 있다. 그러나 국내 AI 모델·클라우드·응용 소프트웨어에도 경쟁 가능성과 정책·산업 기반이 있어, 한국이 이미 또는 필연적으로 ‘디지털 하청’이 된다고 단정할 근거는 부족하다.",
+        "support": [
+          {
+            "text": "OECD 문서는 한국 AI 반도체 시장이 엔비디아 중심이고, 국내 클라우드 시장에서 글로벌 사업자가 큰 점유율과 인프라·AI 역량 우위를 가진다고 설명한다.",
+            "quote": "given NVIDIA’s strong technological capabilities, production capacity, and the high demand for and preference toward its products, the market can be characterized as one led by NVIDIA, which continues to hold a leading position, while other global and domestic firms are striving to strengthen their competitiveness. Considering that some cloud service providers (CSPs)—including AWS and [...] Given that global CSPs currently hold a large market share in Korea’s cloud computing market and enjoy a comparative advantage over domestic CSPs in building infrastructure (including AI semiconductors) and expanding AI capabilities necessary for competition,",
+            "url": "https://one.oecd.org/document/DAF/COMP/WD(2025)54/en/pdf",
+            "year": 2025
+          },
+          {
+            "text": "KISDI는 AI 모델·클라우드를 공급망 위험도와 향후 경쟁가능성이 모두 높은 영역으로 분류했다.",
+            "quote": "둘째, 공급망 위험도, 향후 경쟁가능성 둘 다 높은 영역은 기술주권뿐 아니라 산업경쟁력 확보 차원에서 정부 주도의 집중 투자가 필요한 영역으로 AI 모델, 클라우드가 이에 속한다.",
+            "url": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=3934560&arrMasterId=3934560&artId=1936576",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "KISDI는 모든 AI 기술 스택에서의 기술 자립만이 AI 기술주권을 얻는 유일한 방법은 아니라고 평가했다.",
+            "quote": "주요국 사례에서 볼 수 있듯이 AI 모든 기술 스택에서의 기술 자립만이 AI 기술주권을 확보하는 유일한 방법은 아니다.",
+            "url": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=3934560&arrMasterId=3934560&artId=1936576",
+            "year": null
+          },
+          {
+            "text": "과기정통부 조사에서 2024년 국내 클라우드 시장 매출은 9.26조 원이었고, 기업 수와 인력 수도 전년보다 늘었다.",
+            "quote": "2024년 인터넷 기반 자원 공유(클라우드) 분야 ▲시장 매출 9.26조 원(‘23년 7.4조 원, 전년 대비 25.2%↑), ▲기업 수 2,712개(’23년 2,389개, 전년 대비 13.5%↑). ▲인력 수 3.3만 명(’23년 3.1만 명, 전년 대비 8.4%↑)이라는 괄목할 만한 성장을 이루어냈다.",
+            "url": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=53130&fileOrd=3",
+            "year": 2026
+          }
+        ],
+        "missing": "‘디지털 하청’은 통계상 표준화된 지표가 아니며, 한국 기업이 AI 가치사슬의 각 단계에서 얻는 부가가치·가격결정권을 장기간 비교한 직접 자료는 찾지 못했다.",
+        "title": "한국이 필연적으로 디지털 하청이 된다",
+        "kind": "주장 검증",
+        "claim": "한국은 AI 시대에 디지털 하청이 된다.",
+        "dropped": [],
+        "idx": 1,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "stats": {
+    "tokens": 75646,
+    "seconds": 40.7,
+    "calls": {
+      "search_web": 16,
+      "read_video": 0
+    },
+    "budget": {
+      "search_web": 16,
+      "read_video": 2
+    },
+    "models": {
+      "single": "gpt-5.6-terra"
+    }
+  }
+}

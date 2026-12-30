@@ -1,0 +1,145 @@
+{
+  "question": "한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?",
+  "result": {
+    "answer": "결론부터 말하면, 한국은 HBM을 비롯한 메모리 공급망에서 **실제 협상 카드**를 갖고 있지만, 그것만으로 AI 가치사슬의 주도권을 확보한 것은 아닙니다. [1] GPU·클라우드·기초모델·서비스를 묶는 층에서는 해외 사업자의 우위가 확인되므로, 지금 한국을 이미 ‘디지털 하청’이라고 단정할 수는 없지만 그 방향으로 고착될 위험을 막을 조건도 아직 충족됐다고 보기 어렵습니다. [2] 더구나 HBM 수출 자체도 미국의 수출통제 틀에 영향을 받으므로, 반도체는 독자적 지배력이라기보다 동맹·공급망 협상에서 쓰는 강한 카드에 가깝습니다. [3]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "OECD 자료는 클라우드용 AI 학습 가속기가 HBM에 의존하고, 전 세계 HBM 공급사가 SK하이닉스·삼성·마이크론 세 곳뿐이라고 설명한다. 한국 정부도 한국을 HBM을 포함한 핵심 공급망의 주요 세계 사업자로 규정한다. 다만 미국 마이크론도 같은 시장의 공급자이므로 한국만의 독점적 지위라는 뜻은 아니다.",
+        "support": [
+          {
+            "text": "클라우드 AI 학습용 가속기는 HBM에 의존하며, 세계 HBM 공급사는 SK하이닉스·삼성·마이크론 세 곳이라고 설명한다.",
+            "quote": "all AI accelerators for training in the cloud depend on high‑bandwidth memory (HBM), which is supplied by only three companies globally—SK Hynix, Samsung, and Micron.",
+            "url": "https://one.oecd.org/document/DAF/COMP/M(2025)3/ANN1/FINAL/en/pdf",
+            "year": 2025
+          },
+          {
+            "text": "한국 정부는 한국이 HBM을 포함해 피지컬 AI 구현에 필수적인 공급망 분야의 핵심 글로벌 사업자라고 밝혔다.",
+            "quote": "Korea is a key global player with world-class manufacturing capabilities in supply chain sectors essential to the realization of physical AI, including memory semiconductors, high-bandwidth memory (HBM), secondary batteries, and power semiconductors and sensors.",
+            "url": "https://english.moef.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6409",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "과기정통부가 인용한 평가에서는 HBM의 세계 선도 제조사로 SK하이닉스·삼성과 함께 미국 마이크론도 언급된다.",
+            "quote": "The report also spotlighted SK Hynix and Samsung Electronics as world-leading manufacturers of high-bandwidth memory (HBM), alongside US-based Micron.",
+            "url": "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&mPid=2&nttSeqNo=1243&sCode=eng",
+            "year": null
+          }
+        ],
+        "missing": "‘협상력’의 크기나 실제 협상 결과를 국가 간 비교로 측정한 원자료는 찾지 못했다.",
+        "title": "HBM은 한국의 AI 공급망 협상 카드인가",
+        "kind": "주장 검증",
+        "claim": "한국은 HBM 공급 역량 때문에 AI 공급망에서 협상력을 갖는다.",
+        "dropped": [],
+        "idx": 0,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "국내 AI 시장에서 엔비디아와 글로벌 클라우드 사업자가 우위이고 민간 분야의 외산 클라우드 의존도가 높다는 근거는 있다. 그러나 국내 CSP와 AI 반도체·클라우드 생태계도 존재하며, ‘디지털 하청’은 측정 기준이 정해진 개념이 아니어서 현재 상태나 미래를 단정할 수 없다.",
+        "support": [
+          {
+            "text": "OECD 문서는 한국 AI 반도체 시장이 엔비디아 주도로 특징지어진다고 설명한다.",
+            "quote": "the market can be characterized as one led by NVIDIA, which continues to hold a leading position, while other global and domestic firms are striving to strengthen their competitiveness.",
+            "url": "https://one.oecd.org/document/DAF/COMP/WD(2025)54/en/pdf",
+            "year": 2025
+          },
+          {
+            "text": "KDB미래전략연구소 보고서 요약은 국내 민간 분야의 외산 클라우드 서비스 의존도가 높고, 국내가 데이터센터·R&D·인력에서 상대 열세라고 말한다.",
+            "quote": "국내 시장은 공공 클라우드 인증제에 기반해 네이버, KT, NHN 등 클라우드 3사가 공공분야를 선점하고 있으나, 민간 분야에서는 외산 서비스 의존도가 높음. - 글로벌 빅테크 기업들은 생성형 AI와 클라우드를 결합한 차세대 클라우드 전략을 추진하고 있으며, 이를 위한 초대형 데이터센터 및 전용 AI 인프라에 공격적으로 투자 중임. 이에 반해 국내는 데이터센터 규모, R&D 투자, 인력 수급 측면에서 상대적 열세를 보이고 있음.",
+            "url": "https://eiec.kdi.re.kr/policy/domesticView.do?ac=0000199041",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "NIA는 국내 대표 CSP 3사의 CTO가 참여한 행사와 상호운용 가능한 AI·클라우드 생태계 조성 계획을 소개했다.",
+            "quote": "국내 대표 클라우드 서비스 제공자(CSP) 3사(네이버클라우드, 카카오엔터프라이즈, NHN클라우드)의 최고 기술책임자(CTO 등)들이 참여하여 인공지능(AI)혁신 인프라로서의 클라우드의 미래 발전을 위해 각 사가 현재 주력하고 있는 첨단 클라우드 기술 소개와 미래 전략에 대해 논의를 하였다.",
+            "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=90549&bcIdx=28872&parentSeq=28872",
+            "year": 2025
+          }
+        ],
+        "missing": "‘디지털 하청’의 정의와 이를 판정할 서비스 매출, 모델·클라우드 점유율, 데이터 통제력의 통일된 기준을 찾지 못했다.",
+        "title": "한국은 이미 또는 필연적으로 디지털 하청이 되는가",
+        "kind": "주장 검증",
+        "claim": "한국은 AI 시대에 디지털 하청이 된다.",
+        "dropped": [
+          {
+            "text": "OECD 문서는 한국 AI 바우처의 AI 반도체 트랙이 국내 AI 반도체와 클라우드 사업자의 참여를 요구한다고 설명한다.",
+            "quote": "The AI Semiconductor track is distinct in requiring consortia to include not only demand firms and solution providers but also domestic AI semiconductor producers and cloud service operators.",
+            "url": "https://www.oecd.org/en/publications/sme-technology-adoption-in-the-united-kingdom_cecfb794-en/korea-s-ai-voucher-programme_02177759-en.html",
+            "year": 2026,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 1,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "미 상무부 BIS는 HBM이 대규모 AI 학습·추론에 중요하다고 밝히면서 HBM에 대한 새 수출통제를 도입했다고 명시한다. 이는 한국 기업의 모든 거래가 금지된다는 뜻은 아니며, 별도 규칙은 삼성·SK하이닉스의 중국 내 시설 운영 지속도 허용한다고 설명한다.",
+        "support": [
+          {
+            "text": "미 BIS는 HBM이 대규모 AI 학습·추론에 중요하며 HBM에 새 수출통제를 적용한다고 밝혔다.",
+            "quote": "New controls on high-bandwidth memory (HBM). HBM is critical to both AI training and inference at scale and is a key component of advanced computing integrated circuits (ICs). The new controls apply to U.S.-origin HBM as well as foreign-produced HBM subject to the EAR under the advanced computing Foreign Direct Product (FDP) rule.",
+            "url": "https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military#fba-button",
+            "year": null
+          },
+          {
+            "text": "미 BIS의 반도체 통제 업데이트 문서는 HBM 통제를 규칙 변경 항목으로 열거한다.",
+            "quote": "• High Bandwidth Memory (HBM) controls",
+            "url": "https://www.bis.gov/media/documents/updates-semiconductor-controls.pdf",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "미 BIS는 새 규칙이 삼성과 SK하이닉스의 중국 내 반도체 시설 운영을 계속할 수 있게 한다고 밝혔다.",
+            "quote": "The rule issued today allows these companies to continue their operations in the PRC.",
+            "url": "https://www.bis.gov/press-release/commerce-issues-rule-strengthen-national-security-partnership-secure-semiconductor-supply-chains-republic",
+            "year": null
+          }
+        ],
+        "missing": "개별 한국 HBM 기업·제품·거래에 적용된 허가와 제한의 전체 내역은 이 자료만으로 확인할 수 없다.",
+        "title": "HBM 협상력은 수출통제에서 자유로운가",
+        "kind": "주장 검증",
+        "claim": "한국의 HBM 공급은 미국 수출통제의 영향을 받는다.",
+        "dropped": [],
+        "idx": 2,
+        "round": 1,
+        "error": "",
+        "problems": [
+          "확인된 출처가 2곳보다 적다 (지금: bis.gov). 다른 기관의 자료를 더한다"
+        ],
+        "loose_numbers": [],
+        "changed_from": "사실"
+      }
+    ],
+    "warnings": []
+  },
+  "stats": {
+    "tokens": 41913,
+    "seconds": 46.4,
+    "calls": {
+      "search_web": 8,
+      "read_video": 0
+    },
+    "budget": {
+      "search_web": 8,
+      "read_video": 2
+    },
+    "models": {
+      "single": "gpt-5.6-terra"
+    }
+  }
+}

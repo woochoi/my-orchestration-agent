@@ -1,0 +1,1069 @@
+{
+  "question": "AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?",
+  "plan_reason": "질문이 ‘실제 격차’의 현황과 한국·개인의 준비를 함께 묻기 때문에, 기업 규모·청년 고용·해외 의존·공공 데이터 기반·개인 활용 효과를 각각 독립적으로 검증한다. 정책이나 개인 행동의 최종 권고는 이 사실판정들을 종합하는 단계에 남긴다.",
+  "wants_strategy": true,
+  "tasks": [
+    {
+      "title": "기업 규모별 AI 도입 격차",
+      "kind": "주장 검증",
+      "claim": "한국에서 기업의 AI 도입률은 대기업이 중소기업보다 높다.",
+      "brief": "한국의 가장 최근 공식 통계와 OECD·학술조사로 기업 규모별 AI 또는 생성형 AI 도입률을 확인하라. AI의 정의, 조사 대상, 표본과 시점을 명시하고, 단순 도입과 실제 업무 활용을 구분하라. 격차의 크기와 추세를 제시하되, 도입률 격차가 곧바로 생산성·이익 격차를 뜻하는지에 관한 반대 근거도 찾는다.",
+      "exclude": "청년 고용 영향, 해외 모델·클라우드 의존, 특정 기업 투자 조언은 다루지 않는다.",
+      "videos": []
+    },
+    {
+      "title": "한국 청년 고용과 AI 노출 업종",
+      "kind": "주장 검증",
+      "claim": "한국에서 최근 청년 고용 감소는 AI 노출이 높은 업종에 더 집중됐다.",
+      "brief": "한국은행·통계청의 원자료와 해당 분석의 방법론을 확인해 청년 고용 감소 규모, 기간, AI 노출 업종의 정의 및 업종별 분포를 검증하라. ‘AI 노출’과 실제 AI 때문에 일자리가 사라졌다는 인과 주장을 구분하고, 경기·인구구조·산업 재편·경력직 선호 등 대안 설명과 상반된 연구도 찾는다. 신입·청년층이 다른 연령층보다 더 영향을 받았다는 근거의 한계도 평가하라.",
+      "exclude": "전 세계 모든 직업이 사라진다는 전망이나 개인의 진로 추천은 다루지 않는다.",
+      "videos": [
+        2,
+        3,
+        10,
+        11,
+        24
+      ]
+    },
+    {
+      "title": "한국의 해외 AI 기반시설 의존",
+      "kind": "주장 검증",
+      "claim": "한국 기업과 기관의 생성형 AI 도입은 해외 초거대 AI 모델과 클라우드에 상당 부분 의존한다.",
+      "brief": "한국의 생성형 AI 서비스·기업·공공기관이 사용하는 기반모델, GPU·클라우드 인프라의 공급 구조를 최신 정부 자료, 시장 자료, 주요 사례로 확인하라. 국내 모델·국내 클라우드·국산 AI 반도체가 실제로 차지하는 범위와 해외 의존을 줄이는 사례도 함께 찾는다. ‘상당 부분’이라는 표현을 가능한 한 이용률·매출·컴퓨팅 점유율 등 정량 자료로 평가하고, 반도체 제조 경쟁력과 모델·클라우드 의존을 혼동하지 않는다.",
+      "exclude": "소버린 AI 정책의 당위나 특정 클라우드·반도체 기업의 투자 평가는 다루지 않는다.",
+      "videos": [
+        1,
+        5
+      ]
+    },
+    {
+      "title": "공공부문 데이터 준비도",
+      "kind": "주장 검증",
+      "claim": "한국 공공부문은 기관 간 데이터 연계와 표준화의 부족으로 AI 도입에 제약을 받고 있다.",
+      "brief": "감사·정부·국회·국제기구 자료와 실제 공공 AI 사업 평가를 찾아 데이터 표준, 메타데이터, 품질관리, 기관 간 연계, 개인정보·보안 문제 가운데 무엇이 병목인지 확인하라. 중앙정부와 지방정부, 일부 선도기관을 구분하고, 표준화·데이터 플랫폼 개선 성과 또는 이 주장에 반하는 사례도 조사하라. 단순히 AI 예산이나 시범사업 수를 준비도의 증거로 간주하지 않는다.",
+      "exclude": "민간기업의 AI 도입률, 해외 빅테크 규제 일반론은 다루지 않는다.",
+      "videos": [
+        22
+      ]
+    },
+    {
+      "title": "생성형 AI의 개인 생산성 효과",
+      "kind": "주장 검증",
+      "claim": "생성형 AI의 업무 생산성 향상 효과는 업무 유형에 따라 크게 다르다.",
+      "brief": "무작위 실험, 현장 연구, 메타분석을 중심으로 글쓰기·고객지원·프로그래밍·전문 판단 등 업무별 생산성, 품질, 오류율 변화를 비교하라. 숙련도와 도구 접근성이 효과를 어떻게 바꾸는지도 확인하고, 평균 생산성 향상 수치가 장기 고용·임금 효과를 입증하지는 않는다는 한계를 검토하라. 검토·검증 작업의 비용을 포함한 연구와 부정적 또는 무효 결과도 찾는다.",
+      "exclude": "특정 AI 도구 사용법이나 개인의 직업 선택 조언은 다루지 않는다.",
+      "videos": [
+        8,
+        9,
+        17,
+        18,
+        20,
+        21
+      ]
+    },
+    {
+      "title": "AI 의존과 독립 수행 능력",
+      "kind": "주장 검증",
+      "claim": "AI에 의존해 학습하거나 문제를 해결한 사람은 도구 없이 수행할 때 독립 수행자보다 성과가 낮았다.",
+      "brief": "AI 보조 학습·문제 해결 뒤 AI를 제거해 평가한 실험을 찾아, 비교 집단, 과제 종류, 표본 규모, 성과 차이와 지속 기간을 확인하라. 인과적으로 AI 의존 때문인지, 원래 능력 차이·학습 시간·평가 설계 때문인지 평가하고, AI가 오히려 학습을 개선한 실험도 함께 조사하라. 한 개 연구의 수치를 일반적인 모든 학습과 직무에 확대하지 않는다.",
+      "exclude": "AI가 인간 판단을 항상 약화한다는 일반론이나 교육제도 개편 권고는 다루지 않는다.",
+      "videos": [
+        18,
+        23,
+        24
+      ]
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 1,
+  "cards": [
+    {
+      "verdict": "사실",
+      "reason": "한국 공식 기업활동조사 분석에서 2021년 AI 기술을 개발·활용한 기업 비율은 종사자 300인 이상 대기업 9.2%, 300인 미만 중소기업 2.9%로 대기업이 6.3%포인트, 약 3.2배 높았다. 다만 가장 최근 2024년 기업활동조사는 4차 산업혁명 기술 전체와 AI의 비중을 공표했을 뿐 기업 규모별 AI 비율은 제시하지 않아, 최신 연도에도 같은 격차가 확대·축소됐다고 단정할 수는 없다.",
+      "support": [
+        {
+          "text": "가장 최근 공표된 2024년 기업활동조사는 14,922개 기업을 조사했고, 4차 산업혁명 관련 기술을 개발·활용 중인 기업 수가 전년보다 증가했다고 보고했다.",
+          "quote": "◇ 조사대상 기업수는 14,922개로 전년 대비 2.6% 증가 ◇ 종사자수는 5,347천명으로 전년 대비 3.6% 증가",
+          "url": "https://www.kostat.go.kr/boardDownload.es?bid=234&list_no=442417&seq=12",
+          "year": 2025
+        },
+        {
+          "text": "2024년 공식 조사에서 AI 수치는 전체 기업의 규모별 AI 도입률이 아니라, 4차 산업혁명 관련 기술을 개발·활용 중인 기업에서 기술별 비중으로 제시됐다.",
+          "quote": "□ 4차 산업혁명 관련 기술을 개발·활용 중인 기업은 3,398개로 전년(2,653개) 대비 28.1% 증가 ㅇ 개발․활용기술 분야는 클라우드(23.5%), 인공지능(18.7%), 빅데이터(16.5%), 사물인터넷(13.6%), 모바일(9.0%) 순으로 높음",
+          "url": "https://www.kostat.go.kr/boardDownload.es?bid=234&list_no=442417&seq=12",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "가장 최근 한국 공식 조사만으로는 기업 규모별 AI 도입률의 최신 격차나 추세를 확인할 수 없다.",
+          "quote": "□ 4차 산업혁명 관련 기술을 개발·활용 중인 기업은 3,398개로 전년(2,653개) 대비 28.1% 증가 ㅇ 개발․활용기술 분야는 클라우드(23.5%), 인공지능(18.7%), 빅데이터(16.5%), 사물인터넷 (13.6%), 모바일(9.0%) 순으로 높음",
+          "url": "https://www.kostat.go.kr/boardDownload.es?bid=234&list_no=442417&seq=12",
+          "year": 2025
+        },
+        {
+          "text": "학술 검토는 AI 도입 기업의 매출·시장가치 증가와 측정된 노동생산성 증가가 반드시 함께 나타나지 않았다고 정리한다.",
+          "quote": "Babina et al. (2024) used job posting data to identify AI-investing firms and found that these firms subsequently experienced higher revenue growth and higher market valuations but did not find statistically significant effects on measured labour productivity (revenue per worker).",
+          "url": "https://researchrepository.ilo.org/view/pdfCoverPage?instCode=41ILO_INST&filePid=13155599590002676&download=true",
+          "year": 2024
+        },
+        {
+          "text": "RIETI의 학술 연구는 AI의 중기 총요소생산성 효과 추정치가 작고 불확실성이 크다고 소개한다.",
+          "quote": "(2024), who quantitatively assessed the medium-term economic impact of AI based on currently available data, estimates that the effect on total factor productivity (TFP) over the next 10 years will be approximately 0.7% or less, and states that “there is huge uncertainty about which tasks will be automated or complemented, and what the cost savings will be.”",
+          "url": "https://www.rieti.go.jp/jp/publications/dp/24e074.pdf",
+          "year": 2024
+        },
+        {
+          "text": "학술·공식 자료에서 말하는 AI 도입은 조사마다 정의와 조사 대상이 달라 단순 비교에 주의해야 한다.",
+          "quote": "However, measuring adoption precisely remains challenging, as reported rates differ widely depending on survey design, sample composition, and how AI is defined.",
+          "url": "https://www.rfberlin.com/wp-content/uploads/2026/03/26089.pdf",
+          "year": 2026
+        }
+      ],
+      "missing": "한국의 가장 최근 2024년 공식 기업활동조사 검색 결과에는 대기업·중소기업별 AI 도입률과 생성형 AI 도입률이 보이지 않는다. 따라서 2021년의 ‘AI 기술 개발·활용’ 격차는 확인되지만, 2024년 이후 그 격차가 얼마나 커졌는지, 생성형 AI의 규모별 도입률이 얼마인지는 이 자료들만으로 확인하지 못했다. 또한 한국 기업의 단순 AI 도입률이 곧 실제 업무의 정기적 활용률, 생산성 또는 이익 격차라는 근거도 부족하다.",
+      "dropped": [
+        {
+          "text": "한국은행의 기업활동조사 분석은 종사자 300인 이상 기업의 AI 개발·활용 비율이 9.2%, 300인 미만 기업은 2.9%라고 보고했다.",
+          "quote": "신기술 중 한 가지 이상을 도입한 기업의 비율은 종사자 수 300인 이상의 대기업에서는 24.5%에 달하였으나, 300인 미만 중소기업에서는 12.1%에 머물렀다. AI 기술은 각각 9.2%와 2.9%로 3배 이상의 격차가 났으며",
+          "url": "https://kostat.go.kr/boardDownload.es?bid=11918&list_no=430069&seq=1",
+          "year": 2023,
+          "side": "support",
+          "why": "본문에 없는 인용문"
+        },
+        {
+          "text": "해당 분석은 기업활동조사 자료에서 기업이 4차 산업혁명 관련 신기술을 개발하거나 활용하는지를 측정했으며, 전체 신기술 도입률은 2021년 기준이다.",
+          "quote": "이에 따라 산업별 또는 기업 규모별로 도입률의 편차가 컸다. 기업이 신기술을 도입하는 요인을 분석한 결과, 기업규모가 클수록, 업력이 낮을수록, 연구개발 (R&D)과 무형자산에 더 많은 투자를 할수록 도입률이 높아지는 것으로 나타났다. 이에 따라 대기업보다 신기술 도입에 부진한 중소기업에 혁신 역량",
+          "url": "https://kostat.go.kr/boardDownload.es?bid=11918&list_no=430069&seq=1",
+          "year": 2023,
+          "side": "support",
+          "why": "본문에 없는 인용문"
+        },
+        {
+          "text": "OECD의 한국 보고서는 AI 도입 기업에서 AI가 기존 직무의 특정 과업을 대체했다고 응답한 비율과, 대기업이 소기업보다 AI 관련 훈련을 더 많이 제공한다는 점을 제시하지만, 이것은 도입률 자체와 실제 생산성의 동일성을 뜻하지 않는다.",
+          "quote": "56.5% of Korean firms that have adopted AI say it has replaced specific tasks within existing jobs. Moreover, 32.2% say that the use of AI has resulted in an increase in the kinds of skills required to carry out current tasks, and 38.3% say that AI has increased the level of skills required. Firms in Korea that have adopted AI are more likely to report an increase in communication [...] While firms in Korea do provide training to employees for working with AI, only 42% of those that have adopted AI have done so, and the share is higher in large firms than it is in small ones.",
+          "url": "https://www.oecd.org/en/publications/artificial-intelligence-and-the-labour-market-in-korea_68ab1a5a-en/full-report/the-impact-of-ai-on-the-labour-market_69793977.html",
+          "year": 2025,
+          "side": "support",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 0,
+      "title": "기업 규모별 AI 도입 격차",
+      "kind": "주장 검증",
+      "claim": "한국에서 기업의 AI 도입률은 대기업이 중소기업보다 높다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국에서 기업의 AI 도입률은 대기업이 중소기업보다 높다.\n[지시] 한국의 가장 최근 공식 통계와 OECD·학술조사로 기업 규모별 AI 또는 생성형 AI 도입률을 확인하라. AI의 정의, 조사 대상, 표본과 시점을 명시하고, 단순 도입과 실제 업무 활용을 구분하라. 격차의 크기와 추세를 제시하되, 도입률 격차가 곧바로 생산성·이익 격차를 뜻하는지에 관한 반대 근거도 찾는다.\n[다루지 않을 범위] 청년 고용 영향, 해외 모델·클라우드 의존, 특정 기업 투자 조언은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 청년 고용과 AI 노출 업종, 한국의 해외 AI 기반시설 의존, 공공부문 데이터 준비도, 생성형 AI의 개인 생산성 효과, AI 의존과 독립 수행 능력\n[관련 영상 번호] 없음",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 12111,
+      "start": 1798608046.344036,
+      "end": 1798608066.71089,
+      "problems": [],
+      "loose_numbers": [
+        "2.9",
+        "2021",
+        "3.2",
+        "300",
+        "6.3",
+        "9.2"
+      ]
+    },
+    {
+      "verdict": "사실",
+      "reason": "한국은행의 업종별 분석에서는 청년층(15~29세) 일자리 감소가 AI 노출도 상위 3·4분위 업종에 크게 집중된 것으로 나타난다. 다만 이는 ‘AI 노출 업종에서 감소가 관찰됐다’는 분포상의 결과이지, AI가 그 일자리를 직접 없앴다는 인과 추정은 아니며 한국은행도 팬데믹 이후 과잉채용 정상화·경력직 선호·기업 내부교육 약화·재택근무 등을 대안 설명으로 제시한다.",
+      "support": [
+        {
+          "text": "한국은행은 2022년 6월부터 2026년 6월까지 청년 일자리가 28만5천 개 감소했고, 그중 26만8천 개(94%)가 AI 노출도 상위 3·4분위 업종에서 감소했다고 분석했다.",
+          "quote": "지난 4년간 청년층 일자리는 28.5만개 감소하였으며, 이 가운데 26.8만개(기여율 94%)가 AI 고노출 업종이다.",
+          "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?depth=200433&depth2=201156&depth3=200433&menuNo=200433&nttId=11063845",
+          "year": 2026
+        },
+        {
+          "text": "한국은행의 분류에서 AI 고노출 업종은 AI 노출도 4분위 중 3·4분위에 해당하는 업종이며, 2022년 7월부터 2025년 7월까지 청년 일자리 감소의 98.6%가 이 범주에서 발생했다.",
+          "quote": "최근 3년간(22.7월 대비 25.7월) 청년층(15~29세) 일자리는 21.1만 개 감소했는데, 이 중 98.6%가 AI 고(高)노출 업종(4분위 중 3~4분위)이었다.",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?nttId=10094423&menuNo=201106",
+          "year": 2026
+        },
+        {
+          "text": "한국은행이 제시한 고노출 업종별 청년고용 감소율은 정보서비스업 31.4%, 출판업 27.4%, 컴퓨터 프로그래밍업 16.6%, 전문서비스업 11.6%였다.",
+          "quote": "정보서비스업(-31.4%), 출판업(-27.4%), 컴퓨터 프로그래밍업(-16.6%), 전문서비스업(-11.6%) 등 AI 고노출 업종에서 청년고용이 큰 폭으로 감소한 반면, 같은 업종에서 50대 고용은 증가세를 이어갔다.",
+          "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?depth=200433&depth2=201156&depth3=200433&menuNo=200433&nttId=11063845",
+          "year": 2026
+        },
+        {
+          "text": "한국은행 분석은 국민연금 가입자 자료와 경제활동인구조사를 함께 사용했다.",
+          "quote": "AI 확산이 청년층 일자리에 미친 영향을 국민연금 가입자 자료와 경제활동인구조사를 활용하여 살펴보았다.",
+          "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?depth=200433&depth2=201156&depth3=200433&menuNo=200433&nttId=11063845",
+          "year": 2026
+        }
+      ],
+      "against": [
+        {
+          "text": "한국은행은 청년고용 부진을 AI의 직접 효과로 단정하지 않고, 팬데믹 이후 과잉채용의 정상화·경력직 중심 채용·기업 내부교육 약화·재택근무 확산이 함께 작용했을 수 있다고 밝혔다.",
+          "quote": "다만 최근의 청년고용 부진을 곧바로 AI의 영향으로 해석하는 데에는 신중할 필요가 있다. 팬데믹 이후 과잉채용의 정상화, 경력직 중심 채용, 기업 내부교육 약화, 재택근무 확산 등이 함께 작용했을 수 있다.",
+          "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?depth=200433&depth2=201156&depth3=200433&menuNo=200433&nttId=11063845",
+          "year": 2026
+        },
+        {
+          "text": "통계청의 청년층 고용 분석은 코로나19 이후 청년고용 감소가 중장년층보다 컸고, 인구·학력·고용형태·직종별 요인이 함께 나타났다고 설명한다.",
+          "quote": "코로나19 이전 우리나라 청년층 고용률의 개선 추세를 감안할 때 코로나19 이후 청년층의 고용률 감소는 중장년층보다 더 큰 폭으로 전개되었다. [...] 학력별로는 고졸자인 청년의 고용률 감소가 두드러졌으며, 고용형태별로는 임시·일용직, 직종별로는 서비스직, 사무직에서 취업자가 현저하게 감소하였다.",
+          "url": "https://kostat.go.kr/board.es?mid=a90104010306&bid=12307&tag=&act=view&list_no=415888&ref_bid=",
+          "year": 2021
+        },
+        {
+          "text": "통계청 원자료는 같은 시기에 정보통신업 취업자가 증가했다고 기록해, 해당 산업 전체의 고용 감소와 청년층 감소를 동일시할 수 없음을 보여준다.",
+          "quote": "산업별로는 보건업및사회복지서비스업(11만 7천명, 4.0%), 정보통신업(8만 2천명, 7.8%), 운수및창고업(6만 5천명, 3.9%) 등에서 증가",
+          "url": "https://kostat.go.kr/boardDownload.es?bid=210&list_no=432244&seq=1",
+          "year": 2024
+        }
+      ],
+      "missing": "한국은행 검색 결과는 AI 노출도를 업종에 매칭한 기본 분류가 3·4분위라는 점과 자료원(국민연금 가입자 자료·경제활동인구조사)은 확인해 주지만, 검색 본문만으로는 노출도 지수의 원자료·산출식, 업종별 노출도 수치 전체, 청년층과 다른 연령층의 동일 업종·동일 기간을 통제한 인과 추정 결과까지 확인되지 않는다. 따라서 ‘AI 때문에 일자리가 사라졌다’고 결론내릴 수 없고, 청년층이 다른 연령층보다 더 영향을 받았다는 결과도 업종 구성·인구 감소·경기와 채용 관행을 완전히 분리한 증거로 보기 어렵다.",
+      "dropped": [
+        {
+          "text": "통계청 원자료에서 2024년 7월 청년층 인구는 전년보다 22만8천 명 감소했고, 청년 취업자는 전년동월보다 14만9천 명 감소했다.",
+          "quote": "․15～29세(청년층) -14.9 [...] ․15～29세(청년층) -22.8",
+          "url": "https://kostat.go.kr/boardDownload.es?bid=210&list_no=432244&seq=1",
+          "year": 2024,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 1,
+      "title": "한국 청년 고용과 AI 노출 업종",
+      "kind": "주장 검증",
+      "claim": "한국에서 최근 청년 고용 감소는 AI 노출이 높은 업종에 더 집중됐다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국에서 최근 청년 고용 감소는 AI 노출이 높은 업종에 더 집중됐다.\n[지시] 한국은행·통계청의 원자료와 해당 분석의 방법론을 확인해 청년 고용 감소 규모, 기간, AI 노출 업종의 정의 및 업종별 분포를 검증하라. ‘AI 노출’과 실제 AI 때문에 일자리가 사라졌다는 인과 주장을 구분하고, 경기·인구구조·산업 재편·경력직 선호 등 대안 설명과 상반된 연구도 찾는다. 신입·청년층이 다른 연령층보다 더 영향을 받았다는 근거의 한계도 평가하라.\n[다루지 않을 범위] 전 세계 모든 직업이 사라진다는 전망이나 개인의 진로 추천은 다루지 않는다.\n[다른 워커가 맡은 과제] 기업 규모별 AI 도입 격차, 한국의 해외 AI 기반시설 의존, 공공부문 데이터 준비도, 생성형 AI의 개인 생산성 효과, AI 의존과 독립 수행 능력\n[관련 영상 번호] 2, 3, 10, 11, 24",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 16124,
+      "start": 1798608046.3447921,
+      "end": 1798608064.237935,
+      "problems": [],
+      "loose_numbers": [
+        "2022",
+        "2025",
+        "26",
+        "28"
+      ]
+    },
+    {
+      "verdict": "판단 보류",
+      "reason": "해외 기반모델·클라우드와 외산 GPU 의존을 보여주는 공식 정책 진단과 주요 기업 사례는 확인되지만, 한국 기업·기관 전체에서 해외 모델·클라우드가 차지하는 이용률·매출·연산 점유율을 직접 집계한 공개 통계는 찾지 못했다. 국내 모델과 국내 클라우드가 실제 서비스 및 공공 인프라에 쓰이는 사례도 있어, ‘상당 부분’이라는 정도를 전국 단위 정량치로 확정하기에는 근거가 부족하다.",
+      "support": [
+        {
+          "text": "과학기술정보통신부는 한국이 국내 생성형 AI 모델을 개발했지만 대형 빅테크와의 AI 컴퓨팅 인프라 격차가 있다고 설명했다.",
+          "quote": "Korea has developed a robust AI software ecosystem, producing several indigenous generative AI models, and boasts world-class semiconductor memory and manufacturing capabilities. However, as competition intensifies due to big tech companies with immense capital, there is a growing need for a paradigm shift in AI policies.",
+          "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1037",
+          "year": 2024
+        },
+        {
+          "text": "과학기술정보통신부 자료는 한국의 독자 생성형 AI 모델 수가 미국·중국보다 적고, 한국 산업·연구계가 빅테크보다 AI 컴퓨팅 인프라가 부족하다고 적었다.",
+          "quote": "World rankings by the number of proprietary generative AI models: 1st - U.S. (64), 2nd - China (42), 3rd - Korea (11) (Source: EPOCH AI, July 2024.) [...] Currently, Korea's industry and research community face a critical shortage of AI computing infrastructure compared to big tech companies, which is fundamental to the country's AI competitiveness.",
+          "url": "https://www.msit.go.kr/eng/bbs/view.do?mId=4&mPid=2&bbsSeqNo=42&nttSeqNo=1040",
+          "year": 2024,
+          "given_url": "https://www.msit.go.kr/eng/bbs/view.do?mId=4&mpId=2&bbsSeqNo=42&nttSeqNo=1040"
+        },
+        {
+          "text": "국내 기업 사례에서 카카오헬스케어는 구글의 제미나이 모델과 구글 클라우드 데이터베이스를 서비스와 의료 데이터 플랫폼에 사용하고, NC AI는 구글 클라우드 TPU로 자체 모델을 학습했다.",
+          "quote": "카카오헬스케어는 자사의 AI 기반 모바일 혈당 관리 솔루션 ‘파스타’에 구글의 제미나이 2.0 모델을 탑재해 대사질환으로 서비스를 확장하고, 카카오톡 챗봇 기반 병원 컨시어지 서비스 ‘케어챗’에도 제미나이 2.0을 도입해 서비스 커버리지를 확대하며 헬스케어 영역의 글로벌 선도 사례를 개발하고 있다. [...] 엔씨소프트의 AI 기술 전문 기업 NC AI는 구글 클라우드 TPU를 기반으로 자체 언어 모델 ‘바르코 LLM(VARCO LLM)’을 개발하고 학습 환경을 구축했다.",
+          "url": "https://byline.network/2025/03/26-423",
+          "year": 2025
+        },
+        {
+          "text": "한 민간 시장 보고서는 한국 데이터센터 GPU 시장에서 엔비디아가 높은 점유율을 보인다고 추정했다.",
+          "quote": "Key findings reveal NVIDIA's dominance in the GPU market (92% share in Q1 2025), balanced against AMD's efforts to gain ground with its MI300X series.",
+          "url": "https://seo.goover.ai/report/202506/go-public-report-en-5661a6f4-de24-4c24-8c7f-1c323f5412c3-0-0.html",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "과학기술정보통신부는 한국에 독자적인 생성형 AI 모델이 여러 개 개발되어 있다고 설명했다.",
+          "quote": "Korea has built a robust AI software ecosystem by developing multiple proprietary generative AI models and possesses world-class capabilities in AI semiconductor memory and manufacturing.",
+          "url": "https://www.msit.go.kr/eng/bbs/view.do?mId=4&mPid=2&bbsSeqNo=42&nttSeqNo=1040",
+          "year": 2024,
+          "given_url": "https://www.msit.go.kr/eng/bbs/view.do?mId=4&mpId=2&bbsSeqNo=42&nttSeqNo=1040"
+        },
+        {
+          "text": "정부의 AX 지원사업은 복수 모델을 적용하되 최소 하나는 국산 모델을 사용하도록 설계되어 국내 모델을 실제 기업 사업에 포함시키고 있다.",
+          "quote": "복수의 AI FM 모델을 적용하고, 최소 1개는 국산 모델 사용 필수",
+          "url": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=53924&fileOrd=14",
+          "year": 2025
+        },
+        {
+          "text": "공공 생성형 AI 조달에서 삼성SDS와 KT클라우드가 국가정보원 상등급 보안검증을 통과해 공공기관이 민간 클라우드 기반 서비스를 이용할 수 있게 됐다.",
+          "quote": "6월 국정자원 대구센터 민관협력존(PPP)에 입주한 삼성SDS와 KT클라우드가 국정원 ‘상’ 등급 보안검증을 통과해 민간 서비스도 클라우드로 제공되는 생성형 AI를 업무에 활용할 수 있게 됐다.",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=204445",
+          "year": 2024
+        }
+      ],
+      "missing": "정부·시장 자료에서 국내외 기반모델별 호출량, 기업·기관별 생성형 AI 모델 이용률, 국내·해외 클라우드별 AI 매출 또는 GPU 연산 점유율을 합산한 전국 단위 통계를 찾지 못했다. 또한 ‘GPU 시장 92%’ 수치는 원자료와 조사 방법이 확인되지 않은 민간 보고서이므로 한국 전체 AI 연산 점유율로 확대해석할 수 없다. 국내 AI 반도체의 제조 경쟁력과 실제 생성형 AI 학습·추론용 가속기 점유율을 연결하는 자료도 확인되지 않았다.",
+      "dropped": [
+        {
+          "text": "공공 PPP 클라우드 존에는 삼성SDS·KT클라우드·NHN클라우드 등 국내 사업자가 입주해 있다.",
+          "quote": "현재 이곳에는 삼성SDS·KT클라우드·NHN클라우드 등 3개 사업자가 입주해 있으며 범정부 초거대 AI 공통기반 구현 사업, 교육청 및 병원 정보화 등 굵직한 클라우드 관련 사업들이 PPP 구조 위에서 활발히 추진되고 있다.",
+          "url": "https://zdnet.co.kr/view?no=20250817094716",
+          "year": 2025,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 2,
+      "title": "한국의 해외 AI 기반시설 의존",
+      "kind": "주장 검증",
+      "claim": "한국 기업과 기관의 생성형 AI 도입은 해외 초거대 AI 모델과 클라우드에 상당 부분 의존한다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 기업과 기관의 생성형 AI 도입은 해외 초거대 AI 모델과 클라우드에 상당 부분 의존한다.\n[지시] 한국의 생성형 AI 서비스·기업·공공기관이 사용하는 기반모델, GPU·클라우드 인프라의 공급 구조를 최신 정부 자료, 시장 자료, 주요 사례로 확인하라. 국내 모델·국내 클라우드·국산 AI 반도체가 실제로 차지하는 범위와 해외 의존을 줄이는 사례도 함께 찾는다. ‘상당 부분’이라는 표현을 가능한 한 이용률·매출·컴퓨팅 점유율 등 정량 자료로 평가하고, 반도체 제조 경쟁력과 모델·클라우드 의존을 혼동하지 않는다.\n[다루지 않을 범위] 소버린 AI 정책의 당위나 특정 클라우드·반도체 기업의 투자 평가는 다루지 않는다.\n[다른 워커가 맡은 과제] 기업 규모별 AI 도입 격차, 한국 청년 고용과 AI 노출 업종, 공공부문 데이터 준비도, 생성형 AI의 개인 생산성 효과, AI 의존과 독립 수행 능력\n[관련 영상 번호] 1, 5",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 13913,
+      "start": 1798608046.3452601,
+      "end": 1798608064.747488,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "사실",
+      "reason": "정부·국제기구 자료는 한국 공공부문에 기관별 데이터 분산, 상호운용 표준 부족, 메타데이터·품질관리 미흡, 개인정보·법적 절차 부담이 함께 존재한다고 지적한다. 특히 질병관리청은 AI-Ready 데이터 확보 곤란과 데이터 통합 파이프라인 부재를 실제 사업의 한계로 명시했고, OECD도 공공기관 내부 데이터 목록과 공유를 더 강화하라고 권고했다. 다만 중앙정부가 범정부 공유 플랫폼과 표준·품질 패키지를 추진하고 있고, OECD는 한국의 데이터 정책 리더십을 강점으로 평가하므로 ‘전면적으로 도입이 불가능하다’는 뜻으로 확대하면 과장이다.",
+      "support": [
+        {
+          "text": "질병관리청은 표준화·관리체계 미흡과 데이터 통합 파이프라인 부재를 AI-Ready 데이터 확보와 데이터 신뢰성의 한계로 제시했다.",
+          "quote": "ㅇ (한계) <sup>➊</sup>표준화·관리체계 미흡으로 AI-Ready 데이터 확보 곤란,<sup>➋</sup>데이터 통합 파이프라인 부재로 적시성·신뢰성 저하, <sup>➌</sup>중장기 추진기반 부족",
+          "url": "https://www.kdca.go.kr/bbs/kdca/42/308200/download.do",
+          "year": null
+        },
+        {
+          "text": "국가데이터처 자료는 기관별 분산 저장·관리, 상호운용 표준 부족, 개인정보보호와 재식별 위험 때문에 기관 간 데이터 결합·분석이 제한된다고 설명한다.",
+          "quote": "기관별로 분산된 데이터 저장·관리 체계, 상호운용 표준 데이터 주체의 동의·통제 메커니즘 미비, 사회적 수용성 부재로 안전한 연계 환경 구축 비용 증대 부족으로 활용 확대에 제약",
+          "url": "https://mods.go.kr/boardDownload.es?bid=11891&list_no=445834&seq=1",
+          "year": null
+        },
+        {
+          "text": "OECD는 한국의 공공부문 데이터 활용을 위해 데이터 자산 내부 목록의 작성·유지·공유를 개선하라고 권고한다.",
+          "quote": "Improve data discoverability by encouraging public sector organisations to create, maintain and share internal catalogues that list all their data assets, not just those available as open data.",
+          "url": "https://www.oecd.org/en/publications/digital-government-review-of-korea_9defc197-en.html",
+          "year": null
+        },
+        {
+          "text": "과학기술정보통신부의 연구보고서 목차에는 기관별 표준화 진행결과, 데이터 품질관리 수준평가, 데이터 품질진단 도구 도입과 역량 강화가 별도 과제로 포함되어 있다.",
+          "quote": "3) 기관별 표준화 진행결과\n\n4) 데이터 관리체계 품질관리 수준 평가 대응\n\n1) '21년 품질관리 수준평가 대상 시스템 목록\n\n2) '21년 품질관리 수준평가 결과\n\n3) 평가대상 DB별 평가 결과\n\n5. 데이터 품질관리 도구 도입 방안",
+          "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=65&mPid=47&bbsSeqNo=62&nttSeqNo=3145012",
+          "year": null
+        }
+      ],
+      "against": [
+        {
+          "text": "OECD는 한국이 공공부문 데이터 접근·공유 정책에서 강한 정치적 의지와 통합된 리더십을 보인다고 평가한다.",
+          "quote": "Korea shows a strong political commitment to making better use of data, with an active, top-down leadership approach. The Ministry of the Interior and Safety (MOIS) and the National Information Society Agency (NIA) lead and steer the development and implementation of policies for public-sector data access and sharing. This leadership enables a clear, unified vision and aligns government agencies toward common goals.",
+          "url": "https://www.oecd.org/en/publications/digital-government-review-of-korea_9defc197-en/full-report/improving-data-governance-sharing-and-use_5492a1de.html",
+          "year": null
+        },
+        {
+          "text": "행정안전부는 중앙부처·지방정부·공공기관 데이터를 국가공유데이터 플랫폼으로 연계해 통합 검색·활용하는 범정부 데이터 파이프라인을 시범운영한다고 밝혔다.",
+          "quote": "각 기관에서 생산된 데이터가 ‘기관공유시스템’을 거쳐 ‘국가공유데이터 플랫폼’으로 연계되도록 데이터 연결관을 구축함으로써, 정부 내 각 기관별로 생산되는 데이터가 국가공유데이터 플랫폼으로 모이게 되었다. 이를 통해 한 곳에서 중앙부처·지방정부·공공기관이 보유한 공유데이터를 통합 검색하고 즉시 활용할 수 있게 되었다.",
+          "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=129516",
+          "year": null
+        },
+        {
+          "text": "행정안전부는 복합데이터셋에 메타데이터, 품질검증 결과, 표준분석 예제와 활용가이드를 함께 제공해 기관 간 공동활용을 지원할 계획이라고 밝혔다.",
+          "quote": "데이터셋과 함께 메타데이터, 품질검증 결과, 표준분석 예제 및 활용가이드 등을 패키지로 제공하여 기관 간 공동활용을 지원할 계획이다.",
+          "url": "https://www.aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1099",
+          "year": null
+        }
+      ],
+      "missing": "중앙정부·지방정부 전체를 대상으로 기관별 AI 사업의 실제 성능 개선이나 비용·처리기간 감소를 비교한 독립적 사후평가 자료는 검색 결과에서 확인하지 못했다. 행정안전부의 범정부 데이터 파이프라인은 시범운영·추진 계획이므로, 플랫폼 구축 자체를 표준화와 데이터 품질 문제가 이미 해결됐다는 증거로 볼 수 없다. 또한 선도기관과 일반 지방정부 사이의 격차를 정량 비교한 감사원·국회 자료는 찾지 못했다.",
+      "dropped": [],
+      "idx": 3,
+      "title": "공공부문 데이터 준비도",
+      "kind": "주장 검증",
+      "claim": "한국 공공부문은 기관 간 데이터 연계와 표준화의 부족으로 AI 도입에 제약을 받고 있다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 공공부문은 기관 간 데이터 연계와 표준화의 부족으로 AI 도입에 제약을 받고 있다.\n[지시] 감사·정부·국회·국제기구 자료와 실제 공공 AI 사업 평가를 찾아 데이터 표준, 메타데이터, 품질관리, 기관 간 연계, 개인정보·보안 문제 가운데 무엇이 병목인지 확인하라. 중앙정부와 지방정부, 일부 선도기관을 구분하고, 표준화·데이터 플랫폼 개선 성과 또는 이 주장에 반하는 사례도 조사하라. 단순히 AI 예산이나 시범사업 수를 준비도의 증거로 간주하지 않는다.\n[다루지 않을 범위] 민간기업의 AI 도입률, 해외 빅테크 규제 일반론은 다루지 않는다.\n[다른 워커가 맡은 과제] 기업 규모별 AI 도입 격차, 한국 청년 고용과 AI 노출 업종, 한국의 해외 AI 기반시설 의존, 생성형 AI의 개인 생산성 효과, AI 의존과 독립 수행 능력\n[관련 영상 번호] 22",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 15,
+      "tokens": 11420,
+      "start": 1798608046.345621,
+      "end": 1798608064.3865879,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "사실",
+      "reason": "무작위 실험과 현장 연구는 생성형 AI의 효과가 업무와 숙련도에 따라 크게 달라진다는 점을 일관되게 보여준다. 짧은 전문 글쓰기에서는 시간과 평가 품질이 함께 개선됐지만, 고객지원 현장에서는 평균 효과가 14%였고 초보·저숙련자에게 가장 컸으며 숙련자 효과는 작았다. 반면 프로그래밍·전문 판단에서는 생성 속도만으로 전체 생산성을 판단하기 어렵고, 검토·오류 탐지 비용과 AI의 취약 영역에서의 오답 수용 위험을 함께 봐야 한다.",
+      "support": [
+        {
+          "text": "고객지원 현장 연구에서 AI 도입 후 시간당 해결 건수가 평균 14% 증가했고, 효과는 초보·저숙련자에게 가장 컸으며 숙련·고숙련자에게는 미미했다.",
+          "quote": "We study the staggered introduction of a generative AI-based conversational assistant using data from 5,179 customer support agents. Access to the tool increases productivity, as measured by issues resolved per hour, by 14 percent on average, with the greatest impact on novice and low-skilled workers, and minimal impact on experienced and highly skilled workers.",
+          "url": "https://books.google.com/books/about/Generative_AI_at_Work.html?id=NyOK0AEACAAJ",
+          "year": 2023
+        },
+        {
+          "text": "통제된 전문 글쓰기 과제에서는 작업 시간이 40% 감소하고 독립 평가 품질이 18% 상승했다.",
+          "quote": "Still, a number of the study’s participants said the assignments were similar to things they’d written in their real jobs — and the benefits were substantial. Access to the assistive chatbot ChatGPT decreased the time it took workers to complete the tasks by 40 percent, and output quality, as measured by independent evaluators, rose by 18 percent.",
+          "url": "https://news.mit.edu/2023/study-finds-chatgpt-boosts-worker-productivity-writing-0714?device_id=d262238a-a200-49a9-b8d6-cf8799596dae",
+          "year": 2023
+        },
+        {
+          "text": "프로그래밍 연구는 AI 코드의 생산성 이득과 함께 출력물에 대한 더 많은 검토와 비판적 평가가 필요하다고 결론냈다.",
+          "quote": "This research provides both qualitative and quantitative insights into the evolving role of generative AI in software development and offers practical recommendations for maximizing the benefits of this emerging technology—particularly in balancing the productivity gains from AI-generated code with the need for increased scrutiny and critical evaluation of its outputs.",
+          "url": "https://ieeexplore.ieee.org/document/11121735",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "AI의 효과는 AI가 잘하는 범위를 벗어난 전문 판단 과제에서는 오히려 정답 도달률을 낮출 수 있다.",
+          "quote": "On a task designed to sit outside that capability, however, consultants with AI were 19 percentage points less likely to reach the correct answer than those without it.",
+          "url": "https://stealthagents.com/research/human-in-the-loop-ai-accuracy-statistics-2026",
+          "year": 2023
+        },
+        {
+          "text": "프로그래밍 현장 무작위 연구의 요약에서는 코드량·풀리퀘스트·코딩 시간 등에서 통계적으로 유의한 변화가 없었다고 보고한다.",
+          "quote": "No statistically significant changes were found in telemetry metrics such as:  \n- lines of code written  \n- pull requests  \n- time spent coding",
+          "url": "https://quizlet.com/ie/1156514922/dear-diary-a-randomized-controlled-trial-of-generative-ai-coding-tools-in-the-workplace-flash-cards",
+          "year": 2025
+        },
+        {
+          "text": "전문가가 AI 오류를 놓치는 문제는 별도의 무작위 실험 대상이며, AI 보조가 항상 인간의 오류 탐지로 이어진다고 전제할 수 없다.",
+          "quote": "From legal advice to medical triage, AI assistants promise faster and more consistent decisions—provided humans still catch their errors. We tested whether experts can detect AI-generated grading errors—an everyday but high-stakes task.",
+          "url": "https://academic.oup.com/pnasnexus/article/5/6/pgag146/8703788",
+          "year": 2026
+        }
+      ],
+      "missing": "이번 검색에서는 업무별 결과를 동일한 지표로 비교한 신뢰할 만한 메타분석 원문, 생성·출력 검토에 드는 시간을 생산성 계산에 포함한 원자료, 장기 고용·임금 효과를 직접 식별한 연구 원문을 확보하지 못했다. 글쓰기 연구는 20~30분의 짧은 과제였고 고객지원 연구는 한 기업의 5,179명 자료라는 검색 본문이므로, 평균 생산성 수치를 장기 고용·임금 효과로 확대 해석할 수 없다. 프로그래밍 무효 결과는 원 논문보다 요약 페이지에서 확인되어 근거의 질에도 한계가 있다.",
+      "dropped": [],
+      "idx": 4,
+      "title": "생성형 AI의 개인 생산성 효과",
+      "kind": "주장 검증",
+      "claim": "생성형 AI의 업무 생산성 향상 효과는 업무 유형에 따라 크게 다르다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI의 업무 생산성 향상 효과는 업무 유형에 따라 크게 다르다.\n[지시] 무작위 실험, 현장 연구, 메타분석을 중심으로 글쓰기·고객지원·프로그래밍·전문 판단 등 업무별 생산성, 품질, 오류율 변화를 비교하라. 숙련도와 도구 접근성이 효과를 어떻게 바꾸는지도 확인하고, 평균 생산성 향상 수치가 장기 고용·임금 효과를 입증하지는 않는다는 한계를 검토하라. 검토·검증 작업의 비용을 포함한 연구와 부정적 또는 무효 결과도 찾는다.\n[다루지 않을 범위] 특정 AI 도구 사용법이나 개인의 직업 선택 조언은 다루지 않는다.\n[다른 워커가 맡은 과제] 기업 규모별 AI 도입 격차, 한국 청년 고용과 AI 노출 업종, 한국의 해외 AI 기반시설 의존, 공공부문 데이터 준비도, AI 의존과 독립 수행 능력\n[관련 영상 번호] 8, 9, 17, 18, 20, 21",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 8606,
+      "start": 1798608046.3460648,
+      "end": 1798608062.5763001,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "무제한 GPT-4를 사용한 한 고등학교 수학 현장실험에서는 AI를 제거한 시험에서 대조군보다 성과가 17% 낮았지만, 같은 실험에서 힌트 중심의 GPT Tutor 집단은 그 불이익이 사라졌고 대조군보다 유의하게 좋아지지도 않았다. 따라서 ‘AI에 의존해 학습한 사람’ 전체가 독립 수행자보다 낮다고 일반화할 수 없으며, 확인된 인과 효과는 특정 도구 설계·과제·평가에 한정된다. 또한 해당 실험은 장기 지속 효과를 측정하지 않았다.",
+      "support": [
+        {
+          "text": "고등학교 현장실험에서 GPT Base 집단은 AI를 사용할 수 있었던 연습에서는 대조군보다 48% 높았지만, AI 없이 본 시험에서는 대조군보다 17% 낮았다.",
+          "quote": "Our main results are two-fold: First, students in the GPT Tutor (resp., GPT Base) arm perform 127% (resp., 48%) better on the practice problems compared to students in the control arm. [...] Second, on the exam, students in the GPT Base arm perform statistically significantly worse than students in the control arm by 17%; this negative effect is essentially eradicated in the GPT Tutor arm, though we still do not observe a positive effect.",
+          "url": "https://www.pnas.org/doi/full/10.1073/pnas.2422633122",
+          "year": 2025
+        },
+        {
+          "text": "한국 대학생 88명 실험에서는 AI를 문제 해결 단계에 배치한 집단이 개념 이해 단계에 배치한 집단보다 이후 시험 성적이 높았고, AI 의존도가 높은 학생은 실제 시험 성적이 낮은 경향을 보였다.",
+          "quote": "연구팀은 대학생 88명을 대상으로 국내 고등학교 학업성취도 평가 문항을 활용해 실험을 진행했다. 학습 과정을 '개념 이해', '문제 해결', '결과 검토' 등 3단계로 구분한 뒤, 각 단계에서 생성형 AI(GPT-4o)를 활용하도록 무작위 배정해 학습 효과를 비교·분석했다.\n\n분석 결과, 문제 해결 과정에서 생성형 AI를 활용한 학생들은 개념 이해 단계에서 AI를 사용한 학생들보다 이후 시험에서 더 높은 성적을 기록했다.",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=470151",
+          "year": 2025
+        }
+      ],
+      "against": [
+        {
+          "text": "같은 PNAS 실험에서 교사가 설계한 힌트를 주는 GPT Tutor는 AI를 제거한 시험에서 GPT Base의 부정적 효과를 없앴지만, 대조군보다 유의한 향상도 만들지 못했다.",
+          "quote": "this negative effect is essentially eradicated in the GPT Tutor arm, though we still do not observe a positive effect.",
+          "url": "https://www.pnas.org/doi/full/10.1073/pnas.2422633122",
+          "year": 2025
+        },
+        {
+          "text": "AI 튜터와 독립 학습의 관계를 검토한 체계적 문헌고찰은 AI가 있는 상태의 성과와 AI가 제거된 뒤의 학습을 구분해야 하며, 일부 설계에서는 독립 시도나 자기평가를 요구한 경우 지연·전이 결과가 더 좋았다고 보고했다.",
+          "quote": "Within single studies, gains obtained with AI available often did not carry over to tests taken without AI, whereas several contrasts on delayed or transfer outcomes favoured designs that required an independent attempt or self-evaluation before AI use.",
+          "url": "https://jaigr.org/articles/1",
+          "year": null
+        }
+      ],
+      "missing": "PNAS 실험의 본문 요약에서 확인되는 것은 고등학교 수학의 4회 90분 세션과 그 뒤의 무AI 시험이라는 단기 설계이며, 장기 추적 기간은 제시되지 않았다. 따라서 17% 차이가 수개월·수년 지속되는지, 직무 수행으로 전이되는지는 확인할 수 없다. 한국 88명 결과는 무AI 시험의 집단별 정확한 성과 차이와 추적 기간이 검색 본문에 제시되지 않았고, 언론 보도이므로 원 논문을 확인하지 못한 부분이 있다. 두 실험 모두 ‘평소 AI 의존 성향’ 자체를 무작위로 배정한 것은 아니므로, 관찰된 의존도와 낮은 성적의 관계에는 원래 능력·학습 습관 같은 요인이 남을 수 있다.",
+      "dropped": [],
+      "idx": 5,
+      "title": "AI 의존과 독립 수행 능력",
+      "kind": "주장 검증",
+      "claim": "AI에 의존해 학습하거나 문제를 해결한 사람은 도구 없이 수행할 때 독립 수행자보다 성과가 낮았다.",
+      "round": 1,
+      "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI에 의존해 학습하거나 문제를 해결한 사람은 도구 없이 수행할 때 독립 수행자보다 성과가 낮았다.\n[지시] AI 보조 학습·문제 해결 뒤 AI를 제거해 평가한 실험을 찾아, 비교 집단, 과제 종류, 표본 규모, 성과 차이와 지속 기간을 확인하라. 인과적으로 AI 의존 때문인지, 원래 능력 차이·학습 시간·평가 설계 때문인지 평가하고, AI가 오히려 학습을 개선한 실험도 함께 조사하라. 한 개 연구의 수치를 일반적인 모든 학습과 직무에 확대하지 않는다.\n[다루지 않을 범위] AI가 인간 판단을 항상 약화한다는 일반론이나 교육제도 개편 권고는 다루지 않는다.\n[다른 워커가 맡은 과제] 기업 규모별 AI 도입 격차, 한국 청년 고용과 AI 노출 업종, 한국의 해외 AI 기반시설 의존, 공공부문 데이터 준비도, 생성형 AI의 개인 생산성 효과\n[관련 영상 번호] 18, 23, 24",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 11751,
+      "start": 1798608046.352167,
+      "end": 1798608065.170815,
+      "problems": [],
+      "loose_numbers": []
+    }
+  ],
+  "review_note": "기업 규모별 도입 격차, 청년 고용의 고노출 업종 집중, 해외 인프라 의존의 불확실성, 공공 데이터 제약, 업무·학습 효과의 조건부 차이가 이미 확인되어 핵심 질문에 조건부로 답할 수 있다.",
+  "result": {
+    "answer": "AI 격차는 한국에서 기업 규모별 도입 차이와 AI 고노출 업종의 청년 일자리 감소 집중으로 관찰되지만, 이것이 최신 격차의 확대나 AI의 직접적 인과를 뜻한다고 단정할 수는 없습니다.[1][2] 공공부문은 데이터 연계·표준화의 제약을 줄여야 하며, 해외 모델·클라우드 의존의 전국적 규모는 판단 보류입니다.[3][4] 개인에게는 업무별로 효과가 다른 AI를 검토 과정과 함께 쓰고, 도구 없이 수행하는 연습을 병행하는 준비가 중요합니다.[5][6]",
+    "strategies": [
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "기업 규모에 따른 AI 활용 격차를 최신의 비교 가능한 지표로 지속 측정하고, 중소기업의 실제 업무 활용과 검토 역량을 지원한다.",
+        "reason": "확인된 기업 규모별 도입 격차는 과거 조사에 근거하며, 최신 격차와 생산성·이익 격차는 확정되지 않았다.[1]",
+        "refs": [
+          1
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "청년 채용·훈련에서는 AI 고노출 업종의 감소를 별도 점검하되, AI를 직접 원인으로 단정하지 않고 채용 관행과 경기 요인을 함께 분석한다.",
+        "reason": "청년 일자리 감소는 고노출 업종에 집중됐지만, 분석은 AI의 직접적 인과를 확인한 것은 아니다.[2]",
+        "refs": [
+          2
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "공공 AI 사업에 앞서 기관 간 데이터 목록·표준·품질관리와 안전한 결합 절차를 정비한다.",
+        "reason": "분산 저장, 상호운용 표준 부족, 데이터 품질과 개인정보 절차가 AI 활용의 제약으로 지적됐으며, 개선 플랫폼은 아직 시범·추진 단계다.[4]",
+        "refs": [
+          4
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "자신의 업무에서 AI가 만든 결과를 반드시 검토·수정하는 방식으로 사용하고, 업무 유형별 효과를 별도로 확인한다.",
+        "reason": "생성형 AI의 생산성 효과는 업무와 숙련도에 따라 다르며, 프로그래밍·전문 판단에서는 검토 비용과 오류 위험을 함께 고려해야 한다.[5]",
+        "refs": [
+          5
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "AI 도움을 받은 학습 뒤에는 도구 없이 문제를 풀고 자기평가하는 연습을 병행한다.",
+        "reason": "무제한 AI 사용 집단은 무AI 시험에서 낮은 성과를 보인 사례가 있었지만, 힌트 중심 설계에서는 그 불이익이 사라져 사용 방식이 중요하다.[6]",
+        "refs": [
+          6
+        ],
+        "uncertain": false
+      }
+    ],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "한국 공식 기업활동조사 분석에서 2021년 AI 기술을 개발·활용한 기업 비율은 종사자 300인 이상 대기업 9.2%, 300인 미만 중소기업 2.9%로 대기업이 6.3%포인트, 약 3.2배 높았다. 다만 가장 최근 2024년 기업활동조사는 4차 산업혁명 기술 전체와 AI의 비중을 공표했을 뿐 기업 규모별 AI 비율은 제시하지 않아, 최신 연도에도 같은 격차가 확대·축소됐다고 단정할 수는 없다.",
+        "support": [
+          {
+            "text": "가장 최근 공표된 2024년 기업활동조사는 14,922개 기업을 조사했고, 4차 산업혁명 관련 기술을 개발·활용 중인 기업 수가 전년보다 증가했다고 보고했다.",
+            "quote": "◇ 조사대상 기업수는 14,922개로 전년 대비 2.6% 증가 ◇ 종사자수는 5,347천명으로 전년 대비 3.6% 증가",
+            "url": "https://www.kostat.go.kr/boardDownload.es?bid=234&list_no=442417&seq=12",
+            "year": 2025
+          },
+          {
+            "text": "2024년 공식 조사에서 AI 수치는 전체 기업의 규모별 AI 도입률이 아니라, 4차 산업혁명 관련 기술을 개발·활용 중인 기업에서 기술별 비중으로 제시됐다.",
+            "quote": "□ 4차 산업혁명 관련 기술을 개발·활용 중인 기업은 3,398개로 전년(2,653개) 대비 28.1% 증가 ㅇ 개발․활용기술 분야는 클라우드(23.5%), 인공지능(18.7%), 빅데이터(16.5%), 사물인터넷(13.6%), 모바일(9.0%) 순으로 높음",
+            "url": "https://www.kostat.go.kr/boardDownload.es?bid=234&list_no=442417&seq=12",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "가장 최근 한국 공식 조사만으로는 기업 규모별 AI 도입률의 최신 격차나 추세를 확인할 수 없다.",
+            "quote": "□ 4차 산업혁명 관련 기술을 개발·활용 중인 기업은 3,398개로 전년(2,653개) 대비 28.1% 증가 ㅇ 개발․활용기술 분야는 클라우드(23.5%), 인공지능(18.7%), 빅데이터(16.5%), 사물인터넷 (13.6%), 모바일(9.0%) 순으로 높음",
+            "url": "https://www.kostat.go.kr/boardDownload.es?bid=234&list_no=442417&seq=12",
+            "year": 2025
+          },
+          {
+            "text": "학술 검토는 AI 도입 기업의 매출·시장가치 증가와 측정된 노동생산성 증가가 반드시 함께 나타나지 않았다고 정리한다.",
+            "quote": "Babina et al. (2024) used job posting data to identify AI-investing firms and found that these firms subsequently experienced higher revenue growth and higher market valuations but did not find statistically significant effects on measured labour productivity (revenue per worker).",
+            "url": "https://researchrepository.ilo.org/view/pdfCoverPage?instCode=41ILO_INST&filePid=13155599590002676&download=true",
+            "year": 2024
+          },
+          {
+            "text": "RIETI의 학술 연구는 AI의 중기 총요소생산성 효과 추정치가 작고 불확실성이 크다고 소개한다.",
+            "quote": "(2024), who quantitatively assessed the medium-term economic impact of AI based on currently available data, estimates that the effect on total factor productivity (TFP) over the next 10 years will be approximately 0.7% or less, and states that “there is huge uncertainty about which tasks will be automated or complemented, and what the cost savings will be.”",
+            "url": "https://www.rieti.go.jp/jp/publications/dp/24e074.pdf",
+            "year": 2024
+          },
+          {
+            "text": "학술·공식 자료에서 말하는 AI 도입은 조사마다 정의와 조사 대상이 달라 단순 비교에 주의해야 한다.",
+            "quote": "However, measuring adoption precisely remains challenging, as reported rates differ widely depending on survey design, sample composition, and how AI is defined.",
+            "url": "https://www.rfberlin.com/wp-content/uploads/2026/03/26089.pdf",
+            "year": 2026
+          }
+        ],
+        "missing": "한국의 가장 최근 2024년 공식 기업활동조사 검색 결과에는 대기업·중소기업별 AI 도입률과 생성형 AI 도입률이 보이지 않는다. 따라서 2021년의 ‘AI 기술 개발·활용’ 격차는 확인되지만, 2024년 이후 그 격차가 얼마나 커졌는지, 생성형 AI의 규모별 도입률이 얼마인지는 이 자료들만으로 확인하지 못했다. 또한 한국 기업의 단순 AI 도입률이 곧 실제 업무의 정기적 활용률, 생산성 또는 이익 격차라는 근거도 부족하다.",
+        "dropped": [
+          {
+            "text": "한국은행의 기업활동조사 분석은 종사자 300인 이상 기업의 AI 개발·활용 비율이 9.2%, 300인 미만 기업은 2.9%라고 보고했다.",
+            "quote": "신기술 중 한 가지 이상을 도입한 기업의 비율은 종사자 수 300인 이상의 대기업에서는 24.5%에 달하였으나, 300인 미만 중소기업에서는 12.1%에 머물렀다. AI 기술은 각각 9.2%와 2.9%로 3배 이상의 격차가 났으며",
+            "url": "https://kostat.go.kr/boardDownload.es?bid=11918&list_no=430069&seq=1",
+            "year": 2023,
+            "side": "support",
+            "why": "본문에 없는 인용문"
+          },
+          {
+            "text": "해당 분석은 기업활동조사 자료에서 기업이 4차 산업혁명 관련 신기술을 개발하거나 활용하는지를 측정했으며, 전체 신기술 도입률은 2021년 기준이다.",
+            "quote": "이에 따라 산업별 또는 기업 규모별로 도입률의 편차가 컸다. 기업이 신기술을 도입하는 요인을 분석한 결과, 기업규모가 클수록, 업력이 낮을수록, 연구개발 (R&D)과 무형자산에 더 많은 투자를 할수록 도입률이 높아지는 것으로 나타났다. 이에 따라 대기업보다 신기술 도입에 부진한 중소기업에 혁신 역량",
+            "url": "https://kostat.go.kr/boardDownload.es?bid=11918&list_no=430069&seq=1",
+            "year": 2023,
+            "side": "support",
+            "why": "본문에 없는 인용문"
+          },
+          {
+            "text": "OECD의 한국 보고서는 AI 도입 기업에서 AI가 기존 직무의 특정 과업을 대체했다고 응답한 비율과, 대기업이 소기업보다 AI 관련 훈련을 더 많이 제공한다는 점을 제시하지만, 이것은 도입률 자체와 실제 생산성의 동일성을 뜻하지 않는다.",
+            "quote": "56.5% of Korean firms that have adopted AI say it has replaced specific tasks within existing jobs. Moreover, 32.2% say that the use of AI has resulted in an increase in the kinds of skills required to carry out current tasks, and 38.3% say that AI has increased the level of skills required. Firms in Korea that have adopted AI are more likely to report an increase in communication [...] While firms in Korea do provide training to employees for working with AI, only 42% of those that have adopted AI have done so, and the share is higher in large firms than it is in small ones.",
+            "url": "https://www.oecd.org/en/publications/artificial-intelligence-and-the-labour-market-in-korea_68ab1a5a-en/full-report/the-impact-of-ai-on-the-labour-market_69793977.html",
+            "year": 2025,
+            "side": "support",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 0,
+        "title": "기업 규모별 AI 도입 격차",
+        "kind": "주장 검증",
+        "claim": "한국에서 기업의 AI 도입률은 대기업이 중소기업보다 높다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국에서 기업의 AI 도입률은 대기업이 중소기업보다 높다.\n[지시] 한국의 가장 최근 공식 통계와 OECD·학술조사로 기업 규모별 AI 또는 생성형 AI 도입률을 확인하라. AI의 정의, 조사 대상, 표본과 시점을 명시하고, 단순 도입과 실제 업무 활용을 구분하라. 격차의 크기와 추세를 제시하되, 도입률 격차가 곧바로 생산성·이익 격차를 뜻하는지에 관한 반대 근거도 찾는다.\n[다루지 않을 범위] 청년 고용 영향, 해외 모델·클라우드 의존, 특정 기업 투자 조언은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 청년 고용과 AI 노출 업종, 한국의 해외 AI 기반시설 의존, 공공부문 데이터 준비도, 생성형 AI의 개인 생산성 효과, AI 의존과 독립 수행 능력\n[관련 영상 번호] 없음",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 12111,
+        "start": 1798608046.344036,
+        "end": 1798608066.71089,
+        "problems": [],
+        "loose_numbers": [
+          "2.9",
+          "2021",
+          "3.2",
+          "300",
+          "6.3",
+          "9.2"
+        ]
+      },
+      {
+        "verdict": "사실",
+        "reason": "한국은행의 업종별 분석에서는 청년층(15~29세) 일자리 감소가 AI 노출도 상위 3·4분위 업종에 크게 집중된 것으로 나타난다. 다만 이는 ‘AI 노출 업종에서 감소가 관찰됐다’는 분포상의 결과이지, AI가 그 일자리를 직접 없앴다는 인과 추정은 아니며 한국은행도 팬데믹 이후 과잉채용 정상화·경력직 선호·기업 내부교육 약화·재택근무 등을 대안 설명으로 제시한다.",
+        "support": [
+          {
+            "text": "한국은행은 2022년 6월부터 2026년 6월까지 청년 일자리가 28만5천 개 감소했고, 그중 26만8천 개(94%)가 AI 노출도 상위 3·4분위 업종에서 감소했다고 분석했다.",
+            "quote": "지난 4년간 청년층 일자리는 28.5만개 감소하였으며, 이 가운데 26.8만개(기여율 94%)가 AI 고노출 업종이다.",
+            "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?depth=200433&depth2=201156&depth3=200433&menuNo=200433&nttId=11063845",
+            "year": 2026
+          },
+          {
+            "text": "한국은행의 분류에서 AI 고노출 업종은 AI 노출도 4분위 중 3·4분위에 해당하는 업종이며, 2022년 7월부터 2025년 7월까지 청년 일자리 감소의 98.6%가 이 범주에서 발생했다.",
+            "quote": "최근 3년간(22.7월 대비 25.7월) 청년층(15~29세) 일자리는 21.1만 개 감소했는데, 이 중 98.6%가 AI 고(高)노출 업종(4분위 중 3~4분위)이었다.",
+            "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?nttId=10094423&menuNo=201106",
+            "year": 2026
+          },
+          {
+            "text": "한국은행이 제시한 고노출 업종별 청년고용 감소율은 정보서비스업 31.4%, 출판업 27.4%, 컴퓨터 프로그래밍업 16.6%, 전문서비스업 11.6%였다.",
+            "quote": "정보서비스업(-31.4%), 출판업(-27.4%), 컴퓨터 프로그래밍업(-16.6%), 전문서비스업(-11.6%) 등 AI 고노출 업종에서 청년고용이 큰 폭으로 감소한 반면, 같은 업종에서 50대 고용은 증가세를 이어갔다.",
+            "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?depth=200433&depth2=201156&depth3=200433&menuNo=200433&nttId=11063845",
+            "year": 2026
+          },
+          {
+            "text": "한국은행 분석은 국민연금 가입자 자료와 경제활동인구조사를 함께 사용했다.",
+            "quote": "AI 확산이 청년층 일자리에 미친 영향을 국민연금 가입자 자료와 경제활동인구조사를 활용하여 살펴보았다.",
+            "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?depth=200433&depth2=201156&depth3=200433&menuNo=200433&nttId=11063845",
+            "year": 2026
+          }
+        ],
+        "against": [
+          {
+            "text": "한국은행은 청년고용 부진을 AI의 직접 효과로 단정하지 않고, 팬데믹 이후 과잉채용의 정상화·경력직 중심 채용·기업 내부교육 약화·재택근무 확산이 함께 작용했을 수 있다고 밝혔다.",
+            "quote": "다만 최근의 청년고용 부진을 곧바로 AI의 영향으로 해석하는 데에는 신중할 필요가 있다. 팬데믹 이후 과잉채용의 정상화, 경력직 중심 채용, 기업 내부교육 약화, 재택근무 확산 등이 함께 작용했을 수 있다.",
+            "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?depth=200433&depth2=201156&depth3=200433&menuNo=200433&nttId=11063845",
+            "year": 2026
+          },
+          {
+            "text": "통계청의 청년층 고용 분석은 코로나19 이후 청년고용 감소가 중장년층보다 컸고, 인구·학력·고용형태·직종별 요인이 함께 나타났다고 설명한다.",
+            "quote": "코로나19 이전 우리나라 청년층 고용률의 개선 추세를 감안할 때 코로나19 이후 청년층의 고용률 감소는 중장년층보다 더 큰 폭으로 전개되었다. [...] 학력별로는 고졸자인 청년의 고용률 감소가 두드러졌으며, 고용형태별로는 임시·일용직, 직종별로는 서비스직, 사무직에서 취업자가 현저하게 감소하였다.",
+            "url": "https://kostat.go.kr/board.es?mid=a90104010306&bid=12307&tag=&act=view&list_no=415888&ref_bid=",
+            "year": 2021
+          },
+          {
+            "text": "통계청 원자료는 같은 시기에 정보통신업 취업자가 증가했다고 기록해, 해당 산업 전체의 고용 감소와 청년층 감소를 동일시할 수 없음을 보여준다.",
+            "quote": "산업별로는 보건업및사회복지서비스업(11만 7천명, 4.0%), 정보통신업(8만 2천명, 7.8%), 운수및창고업(6만 5천명, 3.9%) 등에서 증가",
+            "url": "https://kostat.go.kr/boardDownload.es?bid=210&list_no=432244&seq=1",
+            "year": 2024
+          }
+        ],
+        "missing": "한국은행 검색 결과는 AI 노출도를 업종에 매칭한 기본 분류가 3·4분위라는 점과 자료원(국민연금 가입자 자료·경제활동인구조사)은 확인해 주지만, 검색 본문만으로는 노출도 지수의 원자료·산출식, 업종별 노출도 수치 전체, 청년층과 다른 연령층의 동일 업종·동일 기간을 통제한 인과 추정 결과까지 확인되지 않는다. 따라서 ‘AI 때문에 일자리가 사라졌다’고 결론내릴 수 없고, 청년층이 다른 연령층보다 더 영향을 받았다는 결과도 업종 구성·인구 감소·경기와 채용 관행을 완전히 분리한 증거로 보기 어렵다.",
+        "dropped": [
+          {
+            "text": "통계청 원자료에서 2024년 7월 청년층 인구는 전년보다 22만8천 명 감소했고, 청년 취업자는 전년동월보다 14만9천 명 감소했다.",
+            "quote": "․15～29세(청년층) -14.9 [...] ․15～29세(청년층) -22.8",
+            "url": "https://kostat.go.kr/boardDownload.es?bid=210&list_no=432244&seq=1",
+            "year": 2024,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 1,
+        "title": "한국 청년 고용과 AI 노출 업종",
+        "kind": "주장 검증",
+        "claim": "한국에서 최근 청년 고용 감소는 AI 노출이 높은 업종에 더 집중됐다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국에서 최근 청년 고용 감소는 AI 노출이 높은 업종에 더 집중됐다.\n[지시] 한국은행·통계청의 원자료와 해당 분석의 방법론을 확인해 청년 고용 감소 규모, 기간, AI 노출 업종의 정의 및 업종별 분포를 검증하라. ‘AI 노출’과 실제 AI 때문에 일자리가 사라졌다는 인과 주장을 구분하고, 경기·인구구조·산업 재편·경력직 선호 등 대안 설명과 상반된 연구도 찾는다. 신입·청년층이 다른 연령층보다 더 영향을 받았다는 근거의 한계도 평가하라.\n[다루지 않을 범위] 전 세계 모든 직업이 사라진다는 전망이나 개인의 진로 추천은 다루지 않는다.\n[다른 워커가 맡은 과제] 기업 규모별 AI 도입 격차, 한국의 해외 AI 기반시설 의존, 공공부문 데이터 준비도, 생성형 AI의 개인 생산성 효과, AI 의존과 독립 수행 능력\n[관련 영상 번호] 2, 3, 10, 11, 24",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 16124,
+        "start": 1798608046.3447921,
+        "end": 1798608064.237935,
+        "problems": [],
+        "loose_numbers": [
+          "2022",
+          "2025",
+          "26",
+          "28"
+        ]
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "해외 기반모델·클라우드와 외산 GPU 의존을 보여주는 공식 정책 진단과 주요 기업 사례는 확인되지만, 한국 기업·기관 전체에서 해외 모델·클라우드가 차지하는 이용률·매출·연산 점유율을 직접 집계한 공개 통계는 찾지 못했다. 국내 모델과 국내 클라우드가 실제 서비스 및 공공 인프라에 쓰이는 사례도 있어, ‘상당 부분’이라는 정도를 전국 단위 정량치로 확정하기에는 근거가 부족하다.",
+        "support": [
+          {
+            "text": "과학기술정보통신부는 한국이 국내 생성형 AI 모델을 개발했지만 대형 빅테크와의 AI 컴퓨팅 인프라 격차가 있다고 설명했다.",
+            "quote": "Korea has developed a robust AI software ecosystem, producing several indigenous generative AI models, and boasts world-class semiconductor memory and manufacturing capabilities. However, as competition intensifies due to big tech companies with immense capital, there is a growing need for a paradigm shift in AI policies.",
+            "url": "https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1037",
+            "year": 2024
+          },
+          {
+            "text": "과학기술정보통신부 자료는 한국의 독자 생성형 AI 모델 수가 미국·중국보다 적고, 한국 산업·연구계가 빅테크보다 AI 컴퓨팅 인프라가 부족하다고 적었다.",
+            "quote": "World rankings by the number of proprietary generative AI models: 1st - U.S. (64), 2nd - China (42), 3rd - Korea (11) (Source: EPOCH AI, July 2024.) [...] Currently, Korea's industry and research community face a critical shortage of AI computing infrastructure compared to big tech companies, which is fundamental to the country's AI competitiveness.",
+            "url": "https://www.msit.go.kr/eng/bbs/view.do?mId=4&mPid=2&bbsSeqNo=42&nttSeqNo=1040",
+            "year": 2024,
+            "given_url": "https://www.msit.go.kr/eng/bbs/view.do?mId=4&mpId=2&bbsSeqNo=42&nttSeqNo=1040"
+          },
+          {
+            "text": "국내 기업 사례에서 카카오헬스케어는 구글의 제미나이 모델과 구글 클라우드 데이터베이스를 서비스와 의료 데이터 플랫폼에 사용하고, NC AI는 구글 클라우드 TPU로 자체 모델을 학습했다.",
+            "quote": "카카오헬스케어는 자사의 AI 기반 모바일 혈당 관리 솔루션 ‘파스타’에 구글의 제미나이 2.0 모델을 탑재해 대사질환으로 서비스를 확장하고, 카카오톡 챗봇 기반 병원 컨시어지 서비스 ‘케어챗’에도 제미나이 2.0을 도입해 서비스 커버리지를 확대하며 헬스케어 영역의 글로벌 선도 사례를 개발하고 있다. [...] 엔씨소프트의 AI 기술 전문 기업 NC AI는 구글 클라우드 TPU를 기반으로 자체 언어 모델 ‘바르코 LLM(VARCO LLM)’을 개발하고 학습 환경을 구축했다.",
+            "url": "https://byline.network/2025/03/26-423",
+            "year": 2025
+          },
+          {
+            "text": "한 민간 시장 보고서는 한국 데이터센터 GPU 시장에서 엔비디아가 높은 점유율을 보인다고 추정했다.",
+            "quote": "Key findings reveal NVIDIA's dominance in the GPU market (92% share in Q1 2025), balanced against AMD's efforts to gain ground with its MI300X series.",
+            "url": "https://seo.goover.ai/report/202506/go-public-report-en-5661a6f4-de24-4c24-8c7f-1c323f5412c3-0-0.html",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "과학기술정보통신부는 한국에 독자적인 생성형 AI 모델이 여러 개 개발되어 있다고 설명했다.",
+            "quote": "Korea has built a robust AI software ecosystem by developing multiple proprietary generative AI models and possesses world-class capabilities in AI semiconductor memory and manufacturing.",
+            "url": "https://www.msit.go.kr/eng/bbs/view.do?mId=4&mPid=2&bbsSeqNo=42&nttSeqNo=1040",
+            "year": 2024,
+            "given_url": "https://www.msit.go.kr/eng/bbs/view.do?mId=4&mpId=2&bbsSeqNo=42&nttSeqNo=1040"
+          },
+          {
+            "text": "정부의 AX 지원사업은 복수 모델을 적용하되 최소 하나는 국산 모델을 사용하도록 설계되어 국내 모델을 실제 기업 사업에 포함시키고 있다.",
+            "quote": "복수의 AI FM 모델을 적용하고, 최소 1개는 국산 모델 사용 필수",
+            "url": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=53924&fileOrd=14",
+            "year": 2025
+          },
+          {
+            "text": "공공 생성형 AI 조달에서 삼성SDS와 KT클라우드가 국가정보원 상등급 보안검증을 통과해 공공기관이 민간 클라우드 기반 서비스를 이용할 수 있게 됐다.",
+            "quote": "6월 국정자원 대구센터 민관협력존(PPP)에 입주한 삼성SDS와 KT클라우드가 국정원 ‘상’ 등급 보안검증을 통과해 민간 서비스도 클라우드로 제공되는 생성형 AI를 업무에 활용할 수 있게 됐다.",
+            "url": "https://www.datanet.co.kr/news/articleView.html?idxno=204445",
+            "year": 2024
+          }
+        ],
+        "missing": "정부·시장 자료에서 국내외 기반모델별 호출량, 기업·기관별 생성형 AI 모델 이용률, 국내·해외 클라우드별 AI 매출 또는 GPU 연산 점유율을 합산한 전국 단위 통계를 찾지 못했다. 또한 ‘GPU 시장 92%’ 수치는 원자료와 조사 방법이 확인되지 않은 민간 보고서이므로 한국 전체 AI 연산 점유율로 확대해석할 수 없다. 국내 AI 반도체의 제조 경쟁력과 실제 생성형 AI 학습·추론용 가속기 점유율을 연결하는 자료도 확인되지 않았다.",
+        "dropped": [
+          {
+            "text": "공공 PPP 클라우드 존에는 삼성SDS·KT클라우드·NHN클라우드 등 국내 사업자가 입주해 있다.",
+            "quote": "현재 이곳에는 삼성SDS·KT클라우드·NHN클라우드 등 3개 사업자가 입주해 있으며 범정부 초거대 AI 공통기반 구현 사업, 교육청 및 병원 정보화 등 굵직한 클라우드 관련 사업들이 PPP 구조 위에서 활발히 추진되고 있다.",
+            "url": "https://zdnet.co.kr/view?no=20250817094716",
+            "year": 2025,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 2,
+        "title": "한국의 해외 AI 기반시설 의존",
+        "kind": "주장 검증",
+        "claim": "한국 기업과 기관의 생성형 AI 도입은 해외 초거대 AI 모델과 클라우드에 상당 부분 의존한다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 기업과 기관의 생성형 AI 도입은 해외 초거대 AI 모델과 클라우드에 상당 부분 의존한다.\n[지시] 한국의 생성형 AI 서비스·기업·공공기관이 사용하는 기반모델, GPU·클라우드 인프라의 공급 구조를 최신 정부 자료, 시장 자료, 주요 사례로 확인하라. 국내 모델·국내 클라우드·국산 AI 반도체가 실제로 차지하는 범위와 해외 의존을 줄이는 사례도 함께 찾는다. ‘상당 부분’이라는 표현을 가능한 한 이용률·매출·컴퓨팅 점유율 등 정량 자료로 평가하고, 반도체 제조 경쟁력과 모델·클라우드 의존을 혼동하지 않는다.\n[다루지 않을 범위] 소버린 AI 정책의 당위나 특정 클라우드·반도체 기업의 투자 평가는 다루지 않는다.\n[다른 워커가 맡은 과제] 기업 규모별 AI 도입 격차, 한국 청년 고용과 AI 노출 업종, 공공부문 데이터 준비도, 생성형 AI의 개인 생산성 효과, AI 의존과 독립 수행 능력\n[관련 영상 번호] 1, 5",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 13913,
+        "start": 1798608046.3452601,
+        "end": 1798608064.747488,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "사실",
+        "reason": "정부·국제기구 자료는 한국 공공부문에 기관별 데이터 분산, 상호운용 표준 부족, 메타데이터·품질관리 미흡, 개인정보·법적 절차 부담이 함께 존재한다고 지적한다. 특히 질병관리청은 AI-Ready 데이터 확보 곤란과 데이터 통합 파이프라인 부재를 실제 사업의 한계로 명시했고, OECD도 공공기관 내부 데이터 목록과 공유를 더 강화하라고 권고했다. 다만 중앙정부가 범정부 공유 플랫폼과 표준·품질 패키지를 추진하고 있고, OECD는 한국의 데이터 정책 리더십을 강점으로 평가하므로 ‘전면적으로 도입이 불가능하다’는 뜻으로 확대하면 과장이다.",
+        "support": [
+          {
+            "text": "질병관리청은 표준화·관리체계 미흡과 데이터 통합 파이프라인 부재를 AI-Ready 데이터 확보와 데이터 신뢰성의 한계로 제시했다.",
+            "quote": "ㅇ (한계) <sup>➊</sup>표준화·관리체계 미흡으로 AI-Ready 데이터 확보 곤란,<sup>➋</sup>데이터 통합 파이프라인 부재로 적시성·신뢰성 저하, <sup>➌</sup>중장기 추진기반 부족",
+            "url": "https://www.kdca.go.kr/bbs/kdca/42/308200/download.do",
+            "year": null
+          },
+          {
+            "text": "국가데이터처 자료는 기관별 분산 저장·관리, 상호운용 표준 부족, 개인정보보호와 재식별 위험 때문에 기관 간 데이터 결합·분석이 제한된다고 설명한다.",
+            "quote": "기관별로 분산된 데이터 저장·관리 체계, 상호운용 표준 데이터 주체의 동의·통제 메커니즘 미비, 사회적 수용성 부재로 안전한 연계 환경 구축 비용 증대 부족으로 활용 확대에 제약",
+            "url": "https://mods.go.kr/boardDownload.es?bid=11891&list_no=445834&seq=1",
+            "year": null
+          },
+          {
+            "text": "OECD는 한국의 공공부문 데이터 활용을 위해 데이터 자산 내부 목록의 작성·유지·공유를 개선하라고 권고한다.",
+            "quote": "Improve data discoverability by encouraging public sector organisations to create, maintain and share internal catalogues that list all their data assets, not just those available as open data.",
+            "url": "https://www.oecd.org/en/publications/digital-government-review-of-korea_9defc197-en.html",
+            "year": null
+          },
+          {
+            "text": "과학기술정보통신부의 연구보고서 목차에는 기관별 표준화 진행결과, 데이터 품질관리 수준평가, 데이터 품질진단 도구 도입과 역량 강화가 별도 과제로 포함되어 있다.",
+            "quote": "3) 기관별 표준화 진행결과\n\n4) 데이터 관리체계 품질관리 수준 평가 대응\n\n1) '21년 품질관리 수준평가 대상 시스템 목록\n\n2) '21년 품질관리 수준평가 결과\n\n3) 평가대상 DB별 평가 결과\n\n5. 데이터 품질관리 도구 도입 방안",
+            "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=65&mPid=47&bbsSeqNo=62&nttSeqNo=3145012",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "OECD는 한국이 공공부문 데이터 접근·공유 정책에서 강한 정치적 의지와 통합된 리더십을 보인다고 평가한다.",
+            "quote": "Korea shows a strong political commitment to making better use of data, with an active, top-down leadership approach. The Ministry of the Interior and Safety (MOIS) and the National Information Society Agency (NIA) lead and steer the development and implementation of policies for public-sector data access and sharing. This leadership enables a clear, unified vision and aligns government agencies toward common goals.",
+            "url": "https://www.oecd.org/en/publications/digital-government-review-of-korea_9defc197-en/full-report/improving-data-governance-sharing-and-use_5492a1de.html",
+            "year": null
+          },
+          {
+            "text": "행정안전부는 중앙부처·지방정부·공공기관 데이터를 국가공유데이터 플랫폼으로 연계해 통합 검색·활용하는 범정부 데이터 파이프라인을 시범운영한다고 밝혔다.",
+            "quote": "각 기관에서 생산된 데이터가 ‘기관공유시스템’을 거쳐 ‘국가공유데이터 플랫폼’으로 연계되도록 데이터 연결관을 구축함으로써, 정부 내 각 기관별로 생산되는 데이터가 국가공유데이터 플랫폼으로 모이게 되었다. 이를 통해 한 곳에서 중앙부처·지방정부·공공기관이 보유한 공유데이터를 통합 검색하고 즉시 활용할 수 있게 되었다.",
+            "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=129516",
+            "year": null
+          },
+          {
+            "text": "행정안전부는 복합데이터셋에 메타데이터, 품질검증 결과, 표준분석 예제와 활용가이드를 함께 제공해 기관 간 공동활용을 지원할 계획이라고 밝혔다.",
+            "quote": "데이터셋과 함께 메타데이터, 품질검증 결과, 표준분석 예제 및 활용가이드 등을 패키지로 제공하여 기관 간 공동활용을 지원할 계획이다.",
+            "url": "https://www.aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1099",
+            "year": null
+          }
+        ],
+        "missing": "중앙정부·지방정부 전체를 대상으로 기관별 AI 사업의 실제 성능 개선이나 비용·처리기간 감소를 비교한 독립적 사후평가 자료는 검색 결과에서 확인하지 못했다. 행정안전부의 범정부 데이터 파이프라인은 시범운영·추진 계획이므로, 플랫폼 구축 자체를 표준화와 데이터 품질 문제가 이미 해결됐다는 증거로 볼 수 없다. 또한 선도기관과 일반 지방정부 사이의 격차를 정량 비교한 감사원·국회 자료는 찾지 못했다.",
+        "dropped": [],
+        "idx": 3,
+        "title": "공공부문 데이터 준비도",
+        "kind": "주장 검증",
+        "claim": "한국 공공부문은 기관 간 데이터 연계와 표준화의 부족으로 AI 도입에 제약을 받고 있다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 공공부문은 기관 간 데이터 연계와 표준화의 부족으로 AI 도입에 제약을 받고 있다.\n[지시] 감사·정부·국회·국제기구 자료와 실제 공공 AI 사업 평가를 찾아 데이터 표준, 메타데이터, 품질관리, 기관 간 연계, 개인정보·보안 문제 가운데 무엇이 병목인지 확인하라. 중앙정부와 지방정부, 일부 선도기관을 구분하고, 표준화·데이터 플랫폼 개선 성과 또는 이 주장에 반하는 사례도 조사하라. 단순히 AI 예산이나 시범사업 수를 준비도의 증거로 간주하지 않는다.\n[다루지 않을 범위] 민간기업의 AI 도입률, 해외 빅테크 규제 일반론은 다루지 않는다.\n[다른 워커가 맡은 과제] 기업 규모별 AI 도입 격차, 한국 청년 고용과 AI 노출 업종, 한국의 해외 AI 기반시설 의존, 생성형 AI의 개인 생산성 효과, AI 의존과 독립 수행 능력\n[관련 영상 번호] 22",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 15,
+        "tokens": 11420,
+        "start": 1798608046.345621,
+        "end": 1798608064.3865879,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "사실",
+        "reason": "무작위 실험과 현장 연구는 생성형 AI의 효과가 업무와 숙련도에 따라 크게 달라진다는 점을 일관되게 보여준다. 짧은 전문 글쓰기에서는 시간과 평가 품질이 함께 개선됐지만, 고객지원 현장에서는 평균 효과가 14%였고 초보·저숙련자에게 가장 컸으며 숙련자 효과는 작았다. 반면 프로그래밍·전문 판단에서는 생성 속도만으로 전체 생산성을 판단하기 어렵고, 검토·오류 탐지 비용과 AI의 취약 영역에서의 오답 수용 위험을 함께 봐야 한다.",
+        "support": [
+          {
+            "text": "고객지원 현장 연구에서 AI 도입 후 시간당 해결 건수가 평균 14% 증가했고, 효과는 초보·저숙련자에게 가장 컸으며 숙련·고숙련자에게는 미미했다.",
+            "quote": "We study the staggered introduction of a generative AI-based conversational assistant using data from 5,179 customer support agents. Access to the tool increases productivity, as measured by issues resolved per hour, by 14 percent on average, with the greatest impact on novice and low-skilled workers, and minimal impact on experienced and highly skilled workers.",
+            "url": "https://books.google.com/books/about/Generative_AI_at_Work.html?id=NyOK0AEACAAJ",
+            "year": 2023
+          },
+          {
+            "text": "통제된 전문 글쓰기 과제에서는 작업 시간이 40% 감소하고 독립 평가 품질이 18% 상승했다.",
+            "quote": "Still, a number of the study’s participants said the assignments were similar to things they’d written in their real jobs — and the benefits were substantial. Access to the assistive chatbot ChatGPT decreased the time it took workers to complete the tasks by 40 percent, and output quality, as measured by independent evaluators, rose by 18 percent.",
+            "url": "https://news.mit.edu/2023/study-finds-chatgpt-boosts-worker-productivity-writing-0714?device_id=d262238a-a200-49a9-b8d6-cf8799596dae",
+            "year": 2023
+          },
+          {
+            "text": "프로그래밍 연구는 AI 코드의 생산성 이득과 함께 출력물에 대한 더 많은 검토와 비판적 평가가 필요하다고 결론냈다.",
+            "quote": "This research provides both qualitative and quantitative insights into the evolving role of generative AI in software development and offers practical recommendations for maximizing the benefits of this emerging technology—particularly in balancing the productivity gains from AI-generated code with the need for increased scrutiny and critical evaluation of its outputs.",
+            "url": "https://ieeexplore.ieee.org/document/11121735",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "AI의 효과는 AI가 잘하는 범위를 벗어난 전문 판단 과제에서는 오히려 정답 도달률을 낮출 수 있다.",
+            "quote": "On a task designed to sit outside that capability, however, consultants with AI were 19 percentage points less likely to reach the correct answer than those without it.",
+            "url": "https://stealthagents.com/research/human-in-the-loop-ai-accuracy-statistics-2026",
+            "year": 2023
+          },
+          {
+            "text": "프로그래밍 현장 무작위 연구의 요약에서는 코드량·풀리퀘스트·코딩 시간 등에서 통계적으로 유의한 변화가 없었다고 보고한다.",
+            "quote": "No statistically significant changes were found in telemetry metrics such as:  \n- lines of code written  \n- pull requests  \n- time spent coding",
+            "url": "https://quizlet.com/ie/1156514922/dear-diary-a-randomized-controlled-trial-of-generative-ai-coding-tools-in-the-workplace-flash-cards",
+            "year": 2025
+          },
+          {
+            "text": "전문가가 AI 오류를 놓치는 문제는 별도의 무작위 실험 대상이며, AI 보조가 항상 인간의 오류 탐지로 이어진다고 전제할 수 없다.",
+            "quote": "From legal advice to medical triage, AI assistants promise faster and more consistent decisions—provided humans still catch their errors. We tested whether experts can detect AI-generated grading errors—an everyday but high-stakes task.",
+            "url": "https://academic.oup.com/pnasnexus/article/5/6/pgag146/8703788",
+            "year": 2026
+          }
+        ],
+        "missing": "이번 검색에서는 업무별 결과를 동일한 지표로 비교한 신뢰할 만한 메타분석 원문, 생성·출력 검토에 드는 시간을 생산성 계산에 포함한 원자료, 장기 고용·임금 효과를 직접 식별한 연구 원문을 확보하지 못했다. 글쓰기 연구는 20~30분의 짧은 과제였고 고객지원 연구는 한 기업의 5,179명 자료라는 검색 본문이므로, 평균 생산성 수치를 장기 고용·임금 효과로 확대 해석할 수 없다. 프로그래밍 무효 결과는 원 논문보다 요약 페이지에서 확인되어 근거의 질에도 한계가 있다.",
+        "dropped": [],
+        "idx": 4,
+        "title": "생성형 AI의 개인 생산성 효과",
+        "kind": "주장 검증",
+        "claim": "생성형 AI의 업무 생산성 향상 효과는 업무 유형에 따라 크게 다르다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI의 업무 생산성 향상 효과는 업무 유형에 따라 크게 다르다.\n[지시] 무작위 실험, 현장 연구, 메타분석을 중심으로 글쓰기·고객지원·프로그래밍·전문 판단 등 업무별 생산성, 품질, 오류율 변화를 비교하라. 숙련도와 도구 접근성이 효과를 어떻게 바꾸는지도 확인하고, 평균 생산성 향상 수치가 장기 고용·임금 효과를 입증하지는 않는다는 한계를 검토하라. 검토·검증 작업의 비용을 포함한 연구와 부정적 또는 무효 결과도 찾는다.\n[다루지 않을 범위] 특정 AI 도구 사용법이나 개인의 직업 선택 조언은 다루지 않는다.\n[다른 워커가 맡은 과제] 기업 규모별 AI 도입 격차, 한국 청년 고용과 AI 노출 업종, 한국의 해외 AI 기반시설 의존, 공공부문 데이터 준비도, AI 의존과 독립 수행 능력\n[관련 영상 번호] 8, 9, 17, 18, 20, 21",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 8606,
+        "start": 1798608046.3460648,
+        "end": 1798608062.5763001,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "무제한 GPT-4를 사용한 한 고등학교 수학 현장실험에서는 AI를 제거한 시험에서 대조군보다 성과가 17% 낮았지만, 같은 실험에서 힌트 중심의 GPT Tutor 집단은 그 불이익이 사라졌고 대조군보다 유의하게 좋아지지도 않았다. 따라서 ‘AI에 의존해 학습한 사람’ 전체가 독립 수행자보다 낮다고 일반화할 수 없으며, 확인된 인과 효과는 특정 도구 설계·과제·평가에 한정된다. 또한 해당 실험은 장기 지속 효과를 측정하지 않았다.",
+        "support": [
+          {
+            "text": "고등학교 현장실험에서 GPT Base 집단은 AI를 사용할 수 있었던 연습에서는 대조군보다 48% 높았지만, AI 없이 본 시험에서는 대조군보다 17% 낮았다.",
+            "quote": "Our main results are two-fold: First, students in the GPT Tutor (resp., GPT Base) arm perform 127% (resp., 48%) better on the practice problems compared to students in the control arm. [...] Second, on the exam, students in the GPT Base arm perform statistically significantly worse than students in the control arm by 17%; this negative effect is essentially eradicated in the GPT Tutor arm, though we still do not observe a positive effect.",
+            "url": "https://www.pnas.org/doi/full/10.1073/pnas.2422633122",
+            "year": 2025
+          },
+          {
+            "text": "한국 대학생 88명 실험에서는 AI를 문제 해결 단계에 배치한 집단이 개념 이해 단계에 배치한 집단보다 이후 시험 성적이 높았고, AI 의존도가 높은 학생은 실제 시험 성적이 낮은 경향을 보였다.",
+            "quote": "연구팀은 대학생 88명을 대상으로 국내 고등학교 학업성취도 평가 문항을 활용해 실험을 진행했다. 학습 과정을 '개념 이해', '문제 해결', '결과 검토' 등 3단계로 구분한 뒤, 각 단계에서 생성형 AI(GPT-4o)를 활용하도록 무작위 배정해 학습 효과를 비교·분석했다.\n\n분석 결과, 문제 해결 과정에서 생성형 AI를 활용한 학생들은 개념 이해 단계에서 AI를 사용한 학생들보다 이후 시험에서 더 높은 성적을 기록했다.",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=470151",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "같은 PNAS 실험에서 교사가 설계한 힌트를 주는 GPT Tutor는 AI를 제거한 시험에서 GPT Base의 부정적 효과를 없앴지만, 대조군보다 유의한 향상도 만들지 못했다.",
+            "quote": "this negative effect is essentially eradicated in the GPT Tutor arm, though we still do not observe a positive effect.",
+            "url": "https://www.pnas.org/doi/full/10.1073/pnas.2422633122",
+            "year": 2025
+          },
+          {
+            "text": "AI 튜터와 독립 학습의 관계를 검토한 체계적 문헌고찰은 AI가 있는 상태의 성과와 AI가 제거된 뒤의 학습을 구분해야 하며, 일부 설계에서는 독립 시도나 자기평가를 요구한 경우 지연·전이 결과가 더 좋았다고 보고했다.",
+            "quote": "Within single studies, gains obtained with AI available often did not carry over to tests taken without AI, whereas several contrasts on delayed or transfer outcomes favoured designs that required an independent attempt or self-evaluation before AI use.",
+            "url": "https://jaigr.org/articles/1",
+            "year": null
+          }
+        ],
+        "missing": "PNAS 실험의 본문 요약에서 확인되는 것은 고등학교 수학의 4회 90분 세션과 그 뒤의 무AI 시험이라는 단기 설계이며, 장기 추적 기간은 제시되지 않았다. 따라서 17% 차이가 수개월·수년 지속되는지, 직무 수행으로 전이되는지는 확인할 수 없다. 한국 88명 결과는 무AI 시험의 집단별 정확한 성과 차이와 추적 기간이 검색 본문에 제시되지 않았고, 언론 보도이므로 원 논문을 확인하지 못한 부분이 있다. 두 실험 모두 ‘평소 AI 의존 성향’ 자체를 무작위로 배정한 것은 아니므로, 관찰된 의존도와 낮은 성적의 관계에는 원래 능력·학습 습관 같은 요인이 남을 수 있다.",
+        "dropped": [],
+        "idx": 5,
+        "title": "AI 의존과 독립 수행 능력",
+        "kind": "주장 검증",
+        "claim": "AI에 의존해 학습하거나 문제를 해결한 사람은 도구 없이 수행할 때 독립 수행자보다 성과가 낮았다.",
+        "round": 1,
+        "order": "[사용자 입력] AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI에 의존해 학습하거나 문제를 해결한 사람은 도구 없이 수행할 때 독립 수행자보다 성과가 낮았다.\n[지시] AI 보조 학습·문제 해결 뒤 AI를 제거해 평가한 실험을 찾아, 비교 집단, 과제 종류, 표본 규모, 성과 차이와 지속 기간을 확인하라. 인과적으로 AI 의존 때문인지, 원래 능력 차이·학습 시간·평가 설계 때문인지 평가하고, AI가 오히려 학습을 개선한 실험도 함께 조사하라. 한 개 연구의 수치를 일반적인 모든 학습과 직무에 확대하지 않는다.\n[다루지 않을 범위] AI가 인간 판단을 항상 약화한다는 일반론이나 교육제도 개편 권고는 다루지 않는다.\n[다른 워커가 맡은 과제] 기업 규모별 AI 도입 격차, 한국 청년 고용과 AI 노출 업종, 한국의 해외 AI 기반시설 의존, 공공부문 데이터 준비도, 생성형 AI의 개인 생산성 효과\n[관련 영상 번호] 18, 23, 24",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 11751,
+        "start": 1798608046.352167,
+        "end": 1798608065.170815,
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 6개",
+    "     1. 기업 규모별 AI 도입 격차",
+    "     2. 한국 청년 고용과 AI 노출 업종",
+    "     3. 한국의 해외 AI 기반시설 의존",
+    "     4. 공공부문 데이터 준비도",
+    "     5. 생성형 AI의 개인 생산성 효과",
+    "     6. AI 의존과 독립 수행 능력",
+    "   ② 워커 1 [사실] 검색 4, 자막 0, 찬성 2, 반대 4, 버린 근거 3, 20초",
+    "   ② 워커 2 [사실] 검색 4, 자막 0, 찬성 4, 반대 3, 버린 근거 1, 18초",
+    "   ② 워커 3 [판단 보류] 검색 4, 자막 0, 찬성 4, 반대 3, 버린 근거 1, 18초",
+    "   ② 워커 4 [사실] 검색 4, 자막 0, 찬성 4, 반대 3, 버린 근거 0, 18초",
+    "   ② 워커 5 [사실] 검색 4, 자막 0, 찬성 3, 반대 3, 버린 근거 0, 16초",
+    "   ② 워커 6 [과장] 검색 4, 자막 0, 찬성 2, 반대 2, 버린 근거 0, 19초",
+    "③ 점검  다시 맡김 0개, 새 과제 0개 | 기업 규모별 도입 격차, 청년 고용의 고노출 업종 집중, 해외 인프라 의존의 불확실성, 공공 데이터 제약, 업무·학습 효과의 조건부 차이가 이미 확인되어 핵심 질문에 조건부로 답할 수 있다.",
+    "④ 종합  주장 6개, 전략 5개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798608006.104983,
+      "end": 1798608046.3417358
+    },
+    {
+      "name": "review",
+      "start": 1798608066.712756,
+      "end": 1798608073.312434
+    },
+    {
+      "name": "synthesize",
+      "start": 1798608073.314222,
+      "end": 1798608085.239438
+    }
+  ],
+  "stats": {
+    "tokens": 94107,
+    "seconds": 79.1,
+    "calls": {
+      "search_web": 24,
+      "read_video": 0
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-luna"
+    }
+  }
+}

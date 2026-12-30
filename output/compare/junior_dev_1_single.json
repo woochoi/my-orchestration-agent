@@ -1,0 +1,175 @@
+{
+  "question": "한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?",
+  "result": {
+    "answer": "앞으로 3년은 ‘코드를 빨리 쓰는 신입’보다 **AI가 낸 코드를 이해·검증하고, 실제 문제를 배포 가능한 결과물로 끝내는 주니어**가 되는 데 투자하는 편이 낫습니다. 한국의 신입 개발 채용은 경력직보다 더 약해졌지만 이를 AI 하나의 효과로 단정할 수는 없으므로, 공포에 따라 직종을 포기하기보다 실무 증거와 기본기를 함께 쌓는 전략이 적절합니다.[1][2] AI는 생산성을 높일 수 있지만 낯선 과제를 통째로 맡기면 코드 읽기·디버깅·개념 이해가 약해질 수 있으니, AI 사용과 독립 검증을 한 작업 흐름으로 묶으세요.[3]",
+    "strategies": [
+      {
+        "who": "개인",
+        "when": "1년 차",
+        "action": "관심 도메인 하나와 기술 스택 하나를 정해, 테스트·배포·오류 기록·설계 설명까지 포함한 작동 서비스 2개를 공개 저장소에 완성한다.",
+        "reason": "신입 채용 수요가 약한 시장에서는 단순 수료 이력보다 실제로 문제를 끝까지 해결하고 결과를 설명할 수 있다는 증거가 중요하다. 이는 줄어든 신입 진입 기회에서 실무 경험의 공백을 스스로 메우는 방법이다.",
+        "refs": [
+          1,
+          2
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "1년 차부터 계속",
+        "action": "매주 한 과제는 AI 없이 구현·디버깅한 뒤, 그 다음에만 AI에게 대안·테스트·리뷰를 요청하고 답변의 근거를 직접 확인한다.",
+        "reason": "AI 보조는 개발 작업량을 높일 수 있지만, 낯선 기술을 통째로 위임한 참가자는 코드 읽기·디버깅·개념 이해 평가에서 낮은 결과를 보였다. 독립 풀이와 검증 단계를 남겨야 AI 산출물을 감독할 기반이 생긴다.",
+        "refs": [
+          3
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "2년 차",
+        "action": "팀 코드리뷰가 있는 오픈소스·인턴십·현업 협업 프로젝트 한 곳에 참여해, 이슈 재현부터 수정 제안·테스트·리뷰 반영까지의 기록을 만든다.",
+        "reason": "국내 시장은 즉시 투입 가능한 경력 인력을 더 많이 찾고 신입 공고 비중은 낮다. 협업 과정의 기록은 혼자 만든 결과물만으로는 드러나기 어려운 유지보수·소통·검증 역량을 보여 준다.",
+        "refs": [
+          1
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "3년 차",
+        "action": "지원 직무를 정해 성능·보안·데이터·도메인 규칙 중 한 가지 운영 제약을 맡는 프로젝트를 만들고, AI가 낸 변경도 테스트와 관측 지표로 승인하는 습관을 정착시킨다.",
+        "reason": "AI의 효과는 업무를 자동화하는 방식인지 사람을 보완하는 방식인지에 따라 다르며, 자동화 성격이 강한 업무에서 초기경력 고용 감소가 관찰됐다. 따라서 단순 생성보다 요구사항 판단과 품질 책임을 맡을 수 있는 방향으로 경력을 넓히는 것이 낫다.",
+        "refs": [
+          2,
+          3
+        ],
+        "uncertain": false
+      }
+    ],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "한국노동연구원의 고용·ICT실태조사 분석은 2024년에 신입(3년 미만) 개발 인력이 줄고 경력 인력이 늘었으며, 신입 채용계획도 감소했음을 보였다. 사람인·점핏의 채용공고·지원 데이터 분석도 신입 공고 비중이 매우 낮고 5~10년차 공고 비중이 가장 높다고 보고해 방향이 일치한다.",
+        "support": [
+          {
+            "text": "한국노동연구원 분석에서 2024년 소프트웨어 개발자의 3년 미만 인력은 전년보다 9천 명 감소했고, 3년 이상 경력자는 4만 2천 명 증가했다.",
+            "quote": "2024년 「ICT실태조 사」에 의하면 소프트웨어 개발자 퇴사 인원은 전년과 큰 차이가 없었으나 구인과 채용은 전년 보다 각각 9천 명, 1만 6천 명 줄었다. 또한 현재 인력 현황을 보면, 3년 미만 신입은 2024년 기준 전년 대비 9천 명 감소했지만 3년 이상 경력자는 전년 대비 4만 2천 명 증가했다.",
+            "url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%eb%85%b8%eb%8f%99%eb%a6%ac%eb%b7%b0_no.249_2025.12_6.pdf",
+            "year": 2025
+          },
+          {
+            "text": "사람인·점핏 분석에서 2025년 상반기 개발자 공고 중 신입은 0.8%이고 5~10년차는 39.7%였다.",
+            "quote": "기업이 내건 구직 공고의 연차별 비중은 ‘5~10년차’가 전체의 39.7%를 차지했다. 반면 ‘신입’은 0.8%에 그쳤고 ‘1년차’와 ‘2년차’ 역시 각각 1.4%, 2.3%에 불과했다.",
+            "url": "https://biz.heraldcorp.com/article/10562585",
+            "year": 2025
+          }
+        ],
+        "against": [],
+        "missing": "채용공고와 인력 현황은 약화를 보여 주지만, ‘주니어 개발자’의 범위와 플랫폼별 표본이 달라 모든 기업의 채용 규모를 하나의 수치로 일반화할 수는 없다.",
+        "leads": "",
+        "title": "한국 신입 개발자 채용은 경력직보다 약해졌다",
+        "kind": "주장 검증",
+        "claim": "한국의 신입·저연차 소프트웨어 개발자 채용 수요는 최근 경력 개발자 수요보다 더 약해졌다.",
+        "dropped": [],
+        "idx": 0,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "한국은행 보고서는 청년 고용 감소와 AI 고노출 업종의 연관성을 발견했지만, AI의 직접 효과로 곧바로 해석하는 데 신중해야 한다고 명시했다. 한국노동연구원 분석도 전체 개발직 채용공고의 흐름이 전체 채용공고와 유사해 생성형 AI 등장 뒤 전체 개발직 공고가 급변한 것은 아니라고 지적한다. 따라서 AI만이 원인이라는 단정은 근거보다 강하다.",
+        "support": [],
+        "against": [
+          {
+            "text": "한국은행 보고서는 최근 청년고용 부진에 과잉채용 정상화, 경력직 중심 채용 등도 작용했을 수 있어 AI의 직접 효과로 단정하기 어렵다고 밝혔다.",
+            "quote": "다만 최근의 청년고용 부진을 곧바로 AI의 영향으로 해석하는 데에는 신중할 필요가 있다. 팬데믹 이후 과잉채용의 정상화, 경력직 중 심 채용, 기업 내부교육 약화, 재택근무 확산 등이 함께 작용했을 수 있다. 따라서 현재의 변화는 AI만의 직접적인 효과라기보다 기존 의 채용·업무방식 변화를 AI가 가속화한 결과로 보는 것이 적절하다.",
+            "url": "https://t1.kakaocdn.net/brunch/service/user/4eWH/file/njyAh5WMBfdbv-6rFjKO2XULc7g.pdf?download=",
+            "year": 2026
+          }
+        ],
+        "missing": "AI 도입 여부를 기업별로 무작위 비교해 한국 신입 개발자 채용 감소의 인과효과를 추정한 자료는 찾지 못했다.",
+        "leads": "",
+        "title": "한국 주니어 개발자 고용 부진의 원인",
+        "kind": "주장 검증",
+        "claim": "현재 한국의 주니어 개발자 고용 부진은 생성형 AI만의 직접 효과다.",
+        "dropped": [
+          {
+            "text": "한국노동연구원 분석은 생성형 AI 등장 후 전체 소프트웨어 개발직 채용공고가 급격히 변한 것은 아니라고 밝혔다.",
+            "quote": "또한 전체 채용 공고 건수와 변화 양상이 비슷하여 전체 소프트웨어 개발직 채용 공고 건수가 생성형 AI 등장 이후 급격히 변화 한 것은 아니다.",
+            "url": "https://repository.kli.re.kr/bitstream/2021.oak/11907/2/%eb%85%b8%eb%8f%99%eb%a6%ac%eb%b7%b0_no.249_2025.12_6.pdf",
+            "year": 2025,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 1,
+        "round": 1,
+        "error": "",
+        "problems": [
+          "확인된 출처가 2곳보다 적다 (지금: t1.kakaocdn.net). 다른 기관의 자료를 더한다"
+        ],
+        "loose_numbers": [],
+        "changed_from": "사실 아님"
+      },
+      {
+        "verdict": "사실",
+        "reason": "세 기업의 무작위 현장실험을 합친 연구는 AI 코딩 보조 도구가 완료 작업 수를 높였고 저경력 개발자의 채택률과 생산성 향상이 더 컸다고 보고했다. 반면 주로 주니어인 개발자 52명을 대상으로 한 다른 무작위 실험에서는 AI 사용 집단의 퀴즈 점수가 더 낮고 특히 디버깅 문항 차이가 컸다. 다만 후자는 낯선 Python 라이브러리를 이용한 제한된 학습 과제이며 연구 주체가 AI 기업이어서, 모든 실무 학습에 같은 크기로 적용된다고 볼 수는 없다.",
+        "support": [
+          {
+            "text": "세 기업의 무작위 현장실험을 합친 결과, AI 코딩 보조 도구 사용 개발자의 완료 작업 수는 26.08% 증가했고 저경력 개발자의 채택률과 생산성 향상이 더 컸다.",
+            "quote": "Although each experiment is noisy and results vary across experiments, when data are combined across three experiments and 4,867 developers, our analysis reveals a 26.08% increase (standard error: 10.3%) in completed tasks among developers using the AI tool. Notably, less experienced developers had higher adoption rates and greater productivity gains.",
+            "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535",
+            "year": 2026
+          },
+          {
+            "text": "주로 주니어인 개발자 대상 실험에서 AI 집단의 퀴즈 평균은 50%, 직접 코딩 집단은 67%였고 가장 큰 차이는 디버깅 문항에서 나타났다.",
+            "quote": "There was, however, a significant difference in test scores: the AI group averaged 50% on the quiz, compared to 67% in the hand-coding group—or the equivalent of nearly two letter grades (Cohen's d=0.738, p=0.01). The largest gap in scores between the two groups was on debugging questions, suggesting that the ability to understand when code is incorrect and why it fails may be a particular area of concern if AI impedes coding development.",
+            "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+            "year": 2026
+          }
+        ],
+        "against": [],
+        "missing": "한국의 주니어 개발자를 대상으로 장기간 AI 사용이 숙련·고용성과에 미치는 영향을 측정한 연구는 찾지 못했다.",
+        "leads": "",
+        "title": "AI 코딩 보조의 생산성과 학습 효과",
+        "kind": "주장 검증",
+        "claim": "AI 코딩 보조는 개발 생산성을 높일 수 있지만, 낯선 코딩 과제를 통째로 위임하면 주니어의 코드 읽기·디버깅·개념 이해를 약화시킬 수 있다.",
+        "dropped": [
+          {
+            "text": "AI 코딩 보조의 생산성 효과는 연구별로 달랐고, 구글 개발자 대상 무작위 실험은 약 21%의 시간 단축 추정치에 넓은 신뢰구간이 있어 통계적으로 유의하지 않았다고 보고했다.",
+            "quote": "Controlling for the developer- and task-level factors known to influence developer time on task, we found that this main effect was robust to covariates, making developers between 21 % and 26 % faster. However, our confidence intervals are large, and as a result the estimate is not statistically significant at the p<0.05 level.",
+            "url": "https://ieeexplore.ieee.org/document/11121676/",
+            "year": 2025,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 2,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": [
+          "52"
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "stats": {
+    "tokens": 27686,
+    "seconds": 45.1,
+    "calls": {
+      "search_web": 6,
+      "read_video": 0
+    },
+    "budget": {
+      "search_web": 12,
+      "read_video": 2
+    },
+    "models": {
+      "single": "gpt-5.6-terra"
+    }
+  }
+}

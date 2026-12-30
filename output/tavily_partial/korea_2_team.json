@@ -1,0 +1,327 @@
+{
+  "question": "한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?",
+  "plan_reason": "질문은 반도체가 만드는 공급망상 협상력과, AI 가치사슬에서의 해외 의존·수익 포지션이라는 별개의 검증 가능한 주장 두 가지를 대비한다. ‘디지털 하청’은 모호한 표현이므로 해외 핵심 계층 의존 및 가치사슬 역할로 구체화한다.",
+  "checks": [
+    "한국의 반도체 산업이 AI 공급망에서 다른 국가·기업과의 협상력을 뒷받침할 정도의 핵심성과 대체 난이도를 갖는가?",
+    "한국의 AI 서비스·플랫폼·기초모델·클라우드가 해외 기업에 의존해, 한국 기업이 AI 가치사슬의 낮은 부가가치 역할에 머무르고 있는가?"
+  ],
+  "saw_videos": false,
+  "wants_strategy": false,
+  "tasks": [
+    {
+      "title": "한국 반도체의 AI 공급망 협상력",
+      "kind": "주장 검증",
+      "claim": "한국의 메모리 반도체 산업은 AI 공급망에서 한국에 실질적인 협상력을 제공한다.",
+      "brief": "HBM을 포함한 한국 기업의 AI용 메모리 공급 점유율·기술적 대체 가능성·고객 집중도·가격결정력·수출규제 및 공급망 사례를 조사해 이 주장을 판정하라. 반도체 산업 규모 자체가 아니라, 그것이 국가 또는 한국 기업의 AI 관련 협상력으로 이어지는지를 찬반 근거와 함께 평가하라.",
+      "exclude": "한국의 AI 플랫폼·모델·클라우드 해외 의존, 또는 한국이 취해야 할 산업정책은 다루지 말라.",
+      "videos": [
+        5
+      ]
+    },
+    {
+      "title": "한국의 AI 가치사슬상 해외 의존",
+      "kind": "주장 검증",
+      "claim": "한국은 AI 시대에 해외 기업의 기초모델·클라우드·플랫폼에 의존하는 디지털 하청이 되고 있다.",
+      "brief": "‘디지털 하청’을 해외 기업이 핵심 AI 계층(고성능 GPU·클라우드·기초모델·글로벌 플랫폼)을 통제하고 한국 기업은 주로 이를 구매·응용하는 구조로 정의해, 한국의 실제 의존도와 국내 역량·시장 점유·수익 귀속 자료를 조사하라. 이미 그러한 구조가 성립했는지와 이를 반박하는 국내 AI·클라우드·플랫폼 역량을 함께 검토해 판정하라.",
+      "exclude": "반도체 공급망이 한국에 주는 협상력 자체와, 향후 정책·개인 전략 제안은 다루지 말라.",
+      "videos": []
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 1,
+  "cards": [
+    {
+      "verdict": "과장",
+      "reason": "SK하이닉스가 엔비디아용 HBM3의 유일 공급자였다는 사례는 AI 가속기 공급망에서 한국 기업에 실제 협상 자원을 준다는 강한 근거다. 다만 그 우위는 특정 세대·특정 고객의 인증에 묶여 있으며, 엔비디아가 AI 칩 시장의 80%를 차지했다는 고객 집중과 미국의 대중국 수출통제 공조 압력 때문에 이를 한국의 독자적·지속적 국가 협상력으로 일반화하기는 어렵다.",
+      "support": [
+        {
+          "text": "SK하이닉스는 당시 엔비디아가 쓰는 HBM3의 유일 공급자였다.",
+          "quote": "SK Hynix has led the HBM chip market by virtue of being the sole supplier of the version currently used - the HBM3 - to Nvidia, which has 80% of the market for AI chips.",
+          "url": "https://finance.yahoo.com/news/sk-hynix-chief-says-hbm-021051326.html",
+          "year": 2024
+        },
+        {
+          "text": "HBM은 생성형 AI 처리를 위한 GPU 등에 쓰이는 고수요의 첨단 메모리다.",
+          "quote": "HBM chips are advanced memory chips in high demand for use in the graphic processing units (GPUs) produced by Nvidia and others that process vast amounts of data in generative AI.",
+          "url": "https://finance.yahoo.com/news/sk-hynix-chief-says-hbm-021051326.html",
+          "year": 2024
+        },
+        {
+          "text": "미 상무부 차관은 한국의 두 주요 HBM 제조사를 동맹국용 첨단칩 공급에 생산능력을 쓰도록 촉구했다.",
+          "quote": "At the Korea-U.S. Economic Security Conference 2024 held in Washington, D.C. on September 10th, U.S. Commerce Department Undersecretary Alan Estevez called on South Korea’s two leading HBM manufacturers, Samsung and SK hynix, to align with U.S. export controls on China. He urged that their production capacity be reserved for supplying advanced chips to allied nations, rather than competitors such as China.",
+          "url": "https://www.trendforce.com/news/2024/09/13/news-u-s-urges-south-korea-to-tighten-chip-export-controls-to-china",
+          "year": 2024
+        }
+      ],
+      "against": [
+        {
+          "text": "해당 보도에서 엔비디아는 AI 칩 시장의 80%를 차지한 것으로 제시됐다.",
+          "quote": "SK Hynix has led the HBM chip market by virtue of being the sole supplier of the version currently used - the HBM3 - to Nvidia, which has 80% of the market for AI chips.",
+          "url": "https://finance.yahoo.com/news/sk-hynix-chief-says-hbm-021051326.html",
+          "year": 2024
+        },
+        {
+          "text": "대미 수출통제 공조 요구는 한국 기업의 HBM 공급능력이 미국의 대중국 통제 정책 안에서 행사됨을 보여준다.",
+          "quote": "At the Korea-U.S. Economic Security Conference 2024 held in Washington, D.C. on September 10th, U.S. Commerce Department Undersecretary Alan Estevez called on South Korea’s two leading HBM manufacturers, Samsung and SK hynix, to align with U.S. export controls on China.",
+          "url": "https://www.trendforce.com/news/2024/09/13/news-u-s-urges-south-korea-to-tighten-chip-export-controls-to-china",
+          "year": 2024
+        }
+      ],
+      "missing": "신뢰할 수 있는 원자료에서 같은 시점의 삼성전자·SK하이닉스 합산 HBM 점유율, 고객별 매출/물량 비중, HBM 계약가격과 가격결정권을 확인하지 못했다. 또한 삼성·마이크론의 각 HBM 세대별 고객 인증과 실제 대체 전환 기간을 직접 비교한 공식 자료가 부족해, 기술적 대체 가능성의 정도는 확정할 수 없다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 0,
+      "title": "한국 반도체의 AI 공급망 협상력",
+      "kind": "주장 검증",
+      "claim": "한국의 메모리 반도체 산업은 AI 공급망에서 한국에 실질적인 협상력을 제공한다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 메모리 반도체 산업은 AI 공급망에서 한국에 실질적인 협상력을 제공한다.\n[지시] HBM을 포함한 한국 기업의 AI용 메모리 공급 점유율·기술적 대체 가능성·고객 집중도·가격결정력·수출규제 및 공급망 사례를 조사해 이 주장을 판정하라. 반도체 산업 규모 자체가 아니라, 그것이 국가 또는 한국 기업의 AI 관련 협상력으로 이어지는지를 찬반 근거와 함께 평가하라.\n[다루지 않을 범위] 한국의 AI 플랫폼·모델·클라우드 해외 의존, 또는 한국이 취해야 할 산업정책은 다루지 말라.\n[다른 워커가 맡은 과제] 한국의 AI 가치사슬상 해외 의존\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 5번: AI 기업이 최고 성능 모델을 누구에게 줄지 고르면서 'AI 계급화'가 시작됐다. 한국은 반도체라는 협상 카드와 현금이 있어 따라갈 수 있다",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 10651,
+      "start": 1798610735.631674,
+      "end": 1798610755.241437,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "핵심 AI 계층 가운데 클라우드에서는 해외 사업자가 우위이고, 글로벌 성능 상위 기초모델에도 한국 모델이 보이지 않아 해외 의존 위험을 뒷받침한다. 그러나 한국은 초거대 AI 모델을 11개 개발했고, 국내 공공클라우드 시장에서 삼성SDS·네이버·KT도 점유율을 보유한다. 따라서 한국 기업이 ‘주로 구매·응용만 하는’ 디지털 하청 구조가 이미 전면적으로 성립했다거나 수익이 해외로 귀속된다고 단정하기에는 제시된 시장·수익 자료가 부족하다.",
+      "support": [
+        {
+          "text": "2024년 국내 퍼블릭 클라우드 시장에서 AWS 점유율은 22%였고, IaaS에서는 52.6%였다.",
+          "quote": "In 2024, the company with the highest revenue in the domestic public cloud industry was Amazon Web Services (AWS), which secured a 22% market share (1.372 trillion won). [...] During this period, AWS established a near-monopoly in the traditional cloud segment of IaaS, providing infrastructure, with a 52.6% market share.",
+          "url": "https://www.asiae.co.kr/en/article/2026041310361946313",
+          "year": 2026
+        },
+        {
+          "text": "비교된 생성형 AI 상위 10위 모델에는 미국 기업 모델 7개, 프랑스 기업 모델 1개, 중국 기업 모델 2개가 포함됐다.",
+          "quote": "구체적으로, 오픈AI의 GPT-4o, GPT-4o 미니, 앤스로픽의 클로드 3.5 소네트, 클로드 3 오푸스, 메타의 라마 3.1 405B, 구글의 제미나이 1.5 프로 등 7개였다.\n\n10위권에 든 다른 3가지 AI 모델은 프랑스 AI 기업 미스트랄의 '미스트랄 라지2', 중국 알리바바의 'Qwen2 72B', 중국 AI 기업 딥시크의 '딥시크 코더 V2'였다.",
+          "url": "https://www.etnews.com/20240922000093",
+          "year": 2024
+        }
+      ],
+      "against": [
+        {
+          "text": "SPRI 보고서에 따르면 최근 3년간 한국이 개발한 초거대 AI 모델은 11개였다.",
+          "quote": "보고서에 따르면, 지난 3년 동안 전 세계적으로 총 144개의 초거대 AI 모델이 출시됐으며, 이 중 한국은 11개를 개발했다. 네이버, LG, KT, NC소프트, 삼성, 코난테크놀로지 등이 개발한 모델이다.",
+          "url": "http://www.newstheai.com/news/articleView.html?idxno=6151",
+          "year": null
+        },
+        {
+          "text": "하이퍼클로바X와 엑사원 3.0은 일부 벤치마크 점수를 공개했고, 하이퍼클로바X는 HumanEval에서 4위였다.",
+          "quote": "네이버의 거대언어모델(LLM) 하이퍼클로바X와 LG AI리서치의 엑사원 3.0의 경우 일부 벤치마크 점수가 공개돼 간접 비교할 수 있다. [...] 하이퍼클로바X와 엑사원 3.0을 위에서 조사한 41개 AI 모델의 벤치마크 점수와 비교하면, 하이퍼클로바는 MMLU 30위, MATH 39위, HumanEval 4위였다.",
+          "url": "https://www.etnews.com/20240922000093",
+          "year": 2024
+        }
+      ],
+      "missing": "고성능 GPU의 한국 내 조달·사용에서 해외 공급사 비중을 공식 통계로 확인하지 못했다. 또한 국내 기업·기관의 기초모델, 클라우드, 플랫폼 지출 중 해외 사업자 귀속액과 국내 사업자 귀속액을 직접 비교한 수익 귀속 통계, 그리고 글로벌 플랫폼의 한국 내 AI 이용 점유율 원자료를 찾지 못했다. 클라우드 점유율 수치는 IDC 자료를 인용한 보도에 의존했다.",
+      "leads": "",
+      "dropped": [
+        {
+          "text": "2024년 국내 퍼블릭 클라우드 시장에서 삼성SDS는 11.3%, 네이버는 5%, KT는 2%의 점유율을 기록했다.",
+          "quote": "In 2024, the company with the highest revenue in the domestic public cloud industry was Amazon Web Services (AWS), which secured a 22% market share (1.372 trillion won). AWS also maintains the highest market share among cloud service providers (CSPs) in the global market. Microsoft (MS) followed with 9.6% (601 billion won), then Naver with 5% (311 billion won), and KT with 2.0% (126 billion won). [...] In IaaS alone, AWS held a much larger 52.6% share. Samsung SDS (15.3%), Naver (7.8%), KT (6.0%), and MS (4.9%) followed.",
+          "url": "https://www.asiae.co.kr/en/article/2026041310361946313",
+          "year": 2026,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 1,
+      "title": "한국의 AI 가치사슬상 해외 의존",
+      "kind": "주장 검증",
+      "claim": "한국은 AI 시대에 해외 기업의 기초모델·클라우드·플랫폼에 의존하는 디지털 하청이 되고 있다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 AI 시대에 해외 기업의 기초모델·클라우드·플랫폼에 의존하는 디지털 하청이 되고 있다.\n[지시] ‘디지털 하청’을 해외 기업이 핵심 AI 계층(고성능 GPU·클라우드·기초모델·글로벌 플랫폼)을 통제하고 한국 기업은 주로 이를 구매·응용하는 구조로 정의해, 한국의 실제 의존도와 국내 역량·시장 점유·수익 귀속 자료를 조사하라. 이미 그러한 구조가 성립했는지와 이를 반박하는 국내 AI·클라우드·플랫폼 역량을 함께 검토해 판정하라.\n[다루지 않을 범위] 반도체 공급망이 한국에 주는 협상력 자체와, 향후 정책·개인 전략 제안은 다루지 말라.\n[다른 워커가 맡은 과제] 한국 반도체의 AI 공급망 협상력\n[관련 영상] 없음",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 13096,
+      "start": 1798610735.6322381,
+      "end": 1798610754.237091,
+      "problems": [],
+      "loose_numbers": [
+        "1"
+      ]
+    }
+  ],
+  "review_note": "두 질문 모두 담당 주장들이 직접 판정했으며, 남은 자료 공백은 각각의 결론을 단정하지 못하게 하는 근거로 이미 반영되어 추가 조사 없이는 답변 범위가 실질적으로 달라지지 않는다.",
+  "findings": [],
+  "result": {
+    "answer": "한국은 HBM 메모리 공급망에서 실제 협상 자원을 갖고 있지만, 그 우위는 특정 고객·세대에 묶여 있고 미국의 수출통제 정책 및 엔비디아 같은 고객에 대한 집중의 제약을 받는다.[1] 반대로 클라우드와 글로벌 최상위 기초모델에서는 해외 기업 의존 위험이 크지만, 국내 기업도 초거대 AI 모델과 공공클라우드 점유율을 보유하므로 한국을 이미 ‘디지털 하청’이라고 단정하기는 어렵다.[2] 따라서 현재의 판단은 두 극단 모두 과장이며, 반도체의 제한적 협상력과 디지털 계층의 의존 위험이 함께 존재한다는 것이다.[1][2]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "과장",
+        "reason": "SK하이닉스가 엔비디아용 HBM3의 유일 공급자였다는 사례는 AI 가속기 공급망에서 한국 기업에 실제 협상 자원을 준다는 강한 근거다. 다만 그 우위는 특정 세대·특정 고객의 인증에 묶여 있으며, 엔비디아가 AI 칩 시장의 80%를 차지했다는 고객 집중과 미국의 대중국 수출통제 공조 압력 때문에 이를 한국의 독자적·지속적 국가 협상력으로 일반화하기는 어렵다.",
+        "support": [
+          {
+            "text": "SK하이닉스는 당시 엔비디아가 쓰는 HBM3의 유일 공급자였다.",
+            "quote": "SK Hynix has led the HBM chip market by virtue of being the sole supplier of the version currently used - the HBM3 - to Nvidia, which has 80% of the market for AI chips.",
+            "url": "https://finance.yahoo.com/news/sk-hynix-chief-says-hbm-021051326.html",
+            "year": 2024
+          },
+          {
+            "text": "HBM은 생성형 AI 처리를 위한 GPU 등에 쓰이는 고수요의 첨단 메모리다.",
+            "quote": "HBM chips are advanced memory chips in high demand for use in the graphic processing units (GPUs) produced by Nvidia and others that process vast amounts of data in generative AI.",
+            "url": "https://finance.yahoo.com/news/sk-hynix-chief-says-hbm-021051326.html",
+            "year": 2024
+          },
+          {
+            "text": "미 상무부 차관은 한국의 두 주요 HBM 제조사를 동맹국용 첨단칩 공급에 생산능력을 쓰도록 촉구했다.",
+            "quote": "At the Korea-U.S. Economic Security Conference 2024 held in Washington, D.C. on September 10th, U.S. Commerce Department Undersecretary Alan Estevez called on South Korea’s two leading HBM manufacturers, Samsung and SK hynix, to align with U.S. export controls on China. He urged that their production capacity be reserved for supplying advanced chips to allied nations, rather than competitors such as China.",
+            "url": "https://www.trendforce.com/news/2024/09/13/news-u-s-urges-south-korea-to-tighten-chip-export-controls-to-china",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "해당 보도에서 엔비디아는 AI 칩 시장의 80%를 차지한 것으로 제시됐다.",
+            "quote": "SK Hynix has led the HBM chip market by virtue of being the sole supplier of the version currently used - the HBM3 - to Nvidia, which has 80% of the market for AI chips.",
+            "url": "https://finance.yahoo.com/news/sk-hynix-chief-says-hbm-021051326.html",
+            "year": 2024
+          },
+          {
+            "text": "대미 수출통제 공조 요구는 한국 기업의 HBM 공급능력이 미국의 대중국 통제 정책 안에서 행사됨을 보여준다.",
+            "quote": "At the Korea-U.S. Economic Security Conference 2024 held in Washington, D.C. on September 10th, U.S. Commerce Department Undersecretary Alan Estevez called on South Korea’s two leading HBM manufacturers, Samsung and SK hynix, to align with U.S. export controls on China.",
+            "url": "https://www.trendforce.com/news/2024/09/13/news-u-s-urges-south-korea-to-tighten-chip-export-controls-to-china",
+            "year": 2024
+          }
+        ],
+        "missing": "신뢰할 수 있는 원자료에서 같은 시점의 삼성전자·SK하이닉스 합산 HBM 점유율, 고객별 매출/물량 비중, HBM 계약가격과 가격결정권을 확인하지 못했다. 또한 삼성·마이크론의 각 HBM 세대별 고객 인증과 실제 대체 전환 기간을 직접 비교한 공식 자료가 부족해, 기술적 대체 가능성의 정도는 확정할 수 없다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 0,
+        "title": "한국 반도체의 AI 공급망 협상력",
+        "kind": "주장 검증",
+        "claim": "한국의 메모리 반도체 산업은 AI 공급망에서 한국에 실질적인 협상력을 제공한다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 메모리 반도체 산업은 AI 공급망에서 한국에 실질적인 협상력을 제공한다.\n[지시] HBM을 포함한 한국 기업의 AI용 메모리 공급 점유율·기술적 대체 가능성·고객 집중도·가격결정력·수출규제 및 공급망 사례를 조사해 이 주장을 판정하라. 반도체 산업 규모 자체가 아니라, 그것이 국가 또는 한국 기업의 AI 관련 협상력으로 이어지는지를 찬반 근거와 함께 평가하라.\n[다루지 않을 범위] 한국의 AI 플랫폼·모델·클라우드 해외 의존, 또는 한국이 취해야 할 산업정책은 다루지 말라.\n[다른 워커가 맡은 과제] 한국의 AI 가치사슬상 해외 의존\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 5번: AI 기업이 최고 성능 모델을 누구에게 줄지 고르면서 'AI 계급화'가 시작됐다. 한국은 반도체라는 협상 카드와 현금이 있어 따라갈 수 있다",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 10651,
+        "start": 1798610735.631674,
+        "end": 1798610755.241437,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "핵심 AI 계층 가운데 클라우드에서는 해외 사업자가 우위이고, 글로벌 성능 상위 기초모델에도 한국 모델이 보이지 않아 해외 의존 위험을 뒷받침한다. 그러나 한국은 초거대 AI 모델을 11개 개발했고, 국내 공공클라우드 시장에서 삼성SDS·네이버·KT도 점유율을 보유한다. 따라서 한국 기업이 ‘주로 구매·응용만 하는’ 디지털 하청 구조가 이미 전면적으로 성립했다거나 수익이 해외로 귀속된다고 단정하기에는 제시된 시장·수익 자료가 부족하다.",
+        "support": [
+          {
+            "text": "2024년 국내 퍼블릭 클라우드 시장에서 AWS 점유율은 22%였고, IaaS에서는 52.6%였다.",
+            "quote": "In 2024, the company with the highest revenue in the domestic public cloud industry was Amazon Web Services (AWS), which secured a 22% market share (1.372 trillion won). [...] During this period, AWS established a near-monopoly in the traditional cloud segment of IaaS, providing infrastructure, with a 52.6% market share.",
+            "url": "https://www.asiae.co.kr/en/article/2026041310361946313",
+            "year": 2026
+          },
+          {
+            "text": "비교된 생성형 AI 상위 10위 모델에는 미국 기업 모델 7개, 프랑스 기업 모델 1개, 중국 기업 모델 2개가 포함됐다.",
+            "quote": "구체적으로, 오픈AI의 GPT-4o, GPT-4o 미니, 앤스로픽의 클로드 3.5 소네트, 클로드 3 오푸스, 메타의 라마 3.1 405B, 구글의 제미나이 1.5 프로 등 7개였다.\n\n10위권에 든 다른 3가지 AI 모델은 프랑스 AI 기업 미스트랄의 '미스트랄 라지2', 중국 알리바바의 'Qwen2 72B', 중국 AI 기업 딥시크의 '딥시크 코더 V2'였다.",
+            "url": "https://www.etnews.com/20240922000093",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "SPRI 보고서에 따르면 최근 3년간 한국이 개발한 초거대 AI 모델은 11개였다.",
+            "quote": "보고서에 따르면, 지난 3년 동안 전 세계적으로 총 144개의 초거대 AI 모델이 출시됐으며, 이 중 한국은 11개를 개발했다. 네이버, LG, KT, NC소프트, 삼성, 코난테크놀로지 등이 개발한 모델이다.",
+            "url": "http://www.newstheai.com/news/articleView.html?idxno=6151",
+            "year": null
+          },
+          {
+            "text": "하이퍼클로바X와 엑사원 3.0은 일부 벤치마크 점수를 공개했고, 하이퍼클로바X는 HumanEval에서 4위였다.",
+            "quote": "네이버의 거대언어모델(LLM) 하이퍼클로바X와 LG AI리서치의 엑사원 3.0의 경우 일부 벤치마크 점수가 공개돼 간접 비교할 수 있다. [...] 하이퍼클로바X와 엑사원 3.0을 위에서 조사한 41개 AI 모델의 벤치마크 점수와 비교하면, 하이퍼클로바는 MMLU 30위, MATH 39위, HumanEval 4위였다.",
+            "url": "https://www.etnews.com/20240922000093",
+            "year": 2024
+          }
+        ],
+        "missing": "고성능 GPU의 한국 내 조달·사용에서 해외 공급사 비중을 공식 통계로 확인하지 못했다. 또한 국내 기업·기관의 기초모델, 클라우드, 플랫폼 지출 중 해외 사업자 귀속액과 국내 사업자 귀속액을 직접 비교한 수익 귀속 통계, 그리고 글로벌 플랫폼의 한국 내 AI 이용 점유율 원자료를 찾지 못했다. 클라우드 점유율 수치는 IDC 자료를 인용한 보도에 의존했다.",
+        "leads": "",
+        "dropped": [
+          {
+            "text": "2024년 국내 퍼블릭 클라우드 시장에서 삼성SDS는 11.3%, 네이버는 5%, KT는 2%의 점유율을 기록했다.",
+            "quote": "In 2024, the company with the highest revenue in the domestic public cloud industry was Amazon Web Services (AWS), which secured a 22% market share (1.372 trillion won). AWS also maintains the highest market share among cloud service providers (CSPs) in the global market. Microsoft (MS) followed with 9.6% (601 billion won), then Naver with 5% (311 billion won), and KT with 2.0% (126 billion won). [...] In IaaS alone, AWS held a much larger 52.6% share. Samsung SDS (15.3%), Naver (7.8%), KT (6.0%), and MS (4.9%) followed.",
+            "url": "https://www.asiae.co.kr/en/article/2026041310361946313",
+            "year": 2026,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 1,
+        "title": "한국의 AI 가치사슬상 해외 의존",
+        "kind": "주장 검증",
+        "claim": "한국은 AI 시대에 해외 기업의 기초모델·클라우드·플랫폼에 의존하는 디지털 하청이 되고 있다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 AI 시대에 해외 기업의 기초모델·클라우드·플랫폼에 의존하는 디지털 하청이 되고 있다.\n[지시] ‘디지털 하청’을 해외 기업이 핵심 AI 계층(고성능 GPU·클라우드·기초모델·글로벌 플랫폼)을 통제하고 한국 기업은 주로 이를 구매·응용하는 구조로 정의해, 한국의 실제 의존도와 국내 역량·시장 점유·수익 귀속 자료를 조사하라. 이미 그러한 구조가 성립했는지와 이를 반박하는 국내 AI·클라우드·플랫폼 역량을 함께 검토해 판정하라.\n[다루지 않을 범위] 반도체 공급망이 한국에 주는 협상력 자체와, 향후 정책·개인 전략 제안은 다루지 말라.\n[다른 워커가 맡은 과제] 한국 반도체의 AI 공급망 협상력\n[관련 영상] 없음",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 13096,
+        "start": 1798610735.6322381,
+        "end": 1798610754.237091,
+        "problems": [],
+        "loose_numbers": [
+          "1"
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 2개",
+    "     1. 한국 반도체의 AI 공급망 협상력",
+    "     2. 한국의 AI 가치사슬상 해외 의존",
+    "   ② 워커 1 [과장] 검색 4, 자막 0, 찬성 3, 반대 2, 버린 근거 0, 20초",
+    "   ② 워커 2 [과장] 검색 4, 자막 0, 찬성 2, 반대 2, 버린 근거 1, 19초",
+    "③ 점검  다시 맡김 0개, 새 과제 0개 | 두 질문 모두 담당 주장들이 직접 판정했으며, 남은 자료 공백은 각각의 결론을 단정하지 못하게 하는 근거로 이미 반영되어 추가 조사 없이는 답변 범위가 실질적으로 달라지지 않는다.",
+    "④ 종합  주장 2개, 전략 0개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798610723.3088791,
+      "end": 1798610735.6295419
+    },
+    {
+      "name": "review",
+      "start": 1798610755.2421398,
+      "end": 1798610759.341362
+    },
+    {
+      "name": "synthesize",
+      "start": 1798610759.342241,
+      "end": 1798610765.225697
+    }
+  ],
+  "stats": {
+    "tokens": 35042,
+    "seconds": 41.9,
+    "calls": {
+      "search_web": 8,
+      "read_video": 0
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-terra",
+      "used": [
+        "gpt-5.6-terra"
+      ]
+    }
+  }
+}

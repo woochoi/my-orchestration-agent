@@ -1,0 +1,492 @@
+{
+  "question": "한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?",
+  "plan_reason": "질문은 한국의 AI 시대 협상력을 가르는 두 축(반도체 공급망상 지위와 해외 플랫폼·모델 의존)을 함께 검증해야 답할 수 있다. ‘디지털 하청’은 모호한 표현이므로 검증 가능한 의존도와 가치사슬 지위 주장으로 나눴다.",
+  "wants_strategy": false,
+  "tasks": [
+    {
+      "title": "한국 반도체 산업이 AI 공급망에서 갖는 협상력",
+      "kind": "주장 검증",
+      "claim": "한국은 AI용 고대역폭메모리(HBM) 공급에서 중요한 위치를 차지해 AI 공급망에서 협상력을 가진다.",
+      "brief": "한국 기업들의 HBM 및 AI 메모리 공급 점유율·기술력·고객 의존 관계를 원자료(기업 공시, 산업·정부·신뢰할 만한 시장자료)로 확인한다. 공급 우위가 실제 가격결정력·협상력으로 이어진 근거와, 경쟁국 추격·특정 고객 및 장비·설계 의존 때문에 제한된다는 반대 근거를 함께 찾아 판정한다.",
+      "exclude": "파운드리, 국산 AI 모델·클라우드, 포괄적인 국가 AI 전략은 다루지 않는다.",
+      "videos": []
+    },
+    {
+      "title": "한국 AI 핵심 계층의 해외 의존도",
+      "kind": "주장 검증",
+      "claim": "한국의 AI 서비스는 핵심 AI 모델과 클라우드 인프라를 해외 기업에 크게 의존한다.",
+      "brief": "한국에서 사용·제공되는 생성형 AI의 기반모델, AI 클라우드/GPU 인프라, 국내 기업·공공기관의 도입 사례와 국내 대안의 규모·성능·채택을 조사한다. ‘크게 의존’의 측정 기준을 명시하고, 국산 모델·통신사/클라우드·자체 데이터센터 등 반대 증거도 찾아 판정한다.",
+      "exclude": "반도체 수출 경쟁력이나 HBM 점유율, AI가 고용에 미치는 영향은 다루지 않는다.",
+      "videos": [
+        1,
+        22
+      ]
+    },
+    {
+      "title": "반도체 강국이 AI 산업의 고부가가치를 확보하는지",
+      "kind": "주장 검증",
+      "claim": "AI 반도체 생산 경쟁력만으로는 AI 산업의 고부가가치를 확보하기 어렵다.",
+      "brief": "AI 가치사슬에서 칩·메모리 제조와 클라우드·기반모델·애플리케이션의 수익/부가가치/시장지배력이 어떻게 분포하는지 검증한다. 한국 사례가 있으면 우선하고, 비교 가능한 국제 자료를 보조로 쓴다. 반도체 제조가 높은 수익성과 전략적 지위를 주어 이 주장에 반하는 근거도 함께 조사한다.",
+      "exclude": "‘디지털 하청’이라는 정치적 표현의 당위 판단이나 한국의 정책 처방은 다루지 않는다.",
+      "videos": []
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 1,
+  "cards": [
+    {
+      "verdict": "과장",
+      "reason": "한국 기업은 2024년 HBM 시장의 94.9%(SK하이닉스 52.5%, 삼성전자 42.4%)를 차지했고, SK하이닉스는 당시 엔비디아용 HBM3의 유일한 공급자였으므로 AI 메모리 공급망에서 중요한 위치라는 부분은 뒷받침된다. 그러나 자료는 공급 부족과 점유율을 보여줄 뿐 한국 기업이 가격을 결정하거나 고객과의 협상에서 우위를 행사했다는 직접 증거는 제시하지 않는다. 엔비디아라는 지배적 고객과 마이크론의 진입·공급 확대는 그 협상력을 제한할 수 있어, '공급 우위=협상력'으로 일반화하면 과장이다.",
+      "support": [
+        {
+          "text": "SK하이닉스와 삼성전자는 2024년 글로벌 HBM 시장의 94.9%를 차지했다.",
+          "quote": "According to market tracker TrendForce, SK hynix commanded 52.5 percent of the global HBM market in 2024, followed by Samsung with 42.4 percent and Micron with just 5.1 percent.",
+          "url": "https://www.koreaherald.com/article/10463949",
+          "year": 2025
+        },
+        {
+          "text": "SK하이닉스는 당시 엔비디아가 사용하는 HBM3의 유일한 공급자였고, 엔비디아는 AI 칩 시장의 80%를 차지한다고 보도됐다.",
+          "quote": "SK Hynix has led the HBM chip market by virtue of being the sole supplier of the version currently used - the HBM3 - to Nvidia, which has 80% of the market for AI chips.",
+          "url": "https://finance.yahoo.com/news/sk-hynix-chief-says-hbm-021051326.html",
+          "year": 2024
+        },
+        {
+          "text": "HBM 수요가 매우 강해져 공급자의 생산량이 미리 배정되는 상황은 메모리가 AI 가속기 공급의 병목이 될 수 있음을 보여준다.",
+          "quote": "Our HBM is sold out for calendar 2024, and the overwhelming majority of our 2025 supply has already been allocated,",
+          "url": "https://www.tomshardware.com/pc-components/gpus/micron-says-high-bandwidth-memory-is-sold-out-for-2024-and-most-of-2025-intense-demand-portends-potential-ai-gpu-production-bottleneck",
+          "year": 2024
+        }
+      ],
+      "against": [
+        {
+          "text": "엔비디아는 AI 칩 시장의 약 80%를 차지하는 지배적 고객이므로, 한국 메모리 공급자의 협상력이 고객 집중에 제약될 수 있다.",
+          "quote": "SK Hynix has led the HBM chip market by virtue of being the sole supplier of the version currently used - the HBM3 - to Nvidia, which has 80% of the market for AI chips.",
+          "url": "https://finance.yahoo.com/news/sk-hynix-chief-says-hbm-021051326.html",
+          "year": 2024
+        },
+        {
+          "text": "마이크론은 엔비디아의 기존 독점 공급망에 진입해 경쟁 공급자로 부상하고 있다.",
+          "quote": "Micron remains the smallest player in the HBM market, but by penetrating Nvidia’s previously exclusive supply chain, the company’s influence is expected to grow significantly.",
+          "url": "https://www.koreaherald.com/article/10463949",
+          "year": 2025
+        },
+        {
+          "text": "마이크론은 2024년 HBM 공급을 모두 판매했고 2025년 물량 대부분도 배정됐다고 밝혀, 공급 우위가 한국 기업에만 독점된 것은 아니다.",
+          "quote": "Our HBM is sold out for calendar 2024, and the overwhelming majority of our 2025 supply has already been allocated,",
+          "url": "https://www.tomshardware.com/pc-components/gpus/micron-says-high-bandwidth-memory-is-sold-out-for-2024-and-most-of-2025-intense-demand-portends-potential-ai-gpu-production-bottleneck",
+          "year": 2024,
+          "given_url": "https://www.tomshardware.com/pc-components/gpus/micron-says-high-bandwidth-memory-is-sold-out-for-2024-and-most-2025-intense-demand-portends-potential-ai-gpu-production-bottleneck"
+        }
+      ],
+      "missing": "검색한 자료에서는 한국 기업이 HBM 가격을 독자적으로 인상·결정했거나 엔비디아와의 계약에서 더 유리한 조건을 확보했다는 직접적인 가격·계약 자료를 찾지 못했다. 또한 기업 공시 원문이나 정부·산업기관의 1차 통계 원문 대신, 일부 수치는 TrendForce를 인용한 보도와 기업 발언을 전재한 자료로 확인했다.",
+      "dropped": [],
+      "idx": 0,
+      "title": "한국 반도체 산업이 AI 공급망에서 갖는 협상력",
+      "kind": "주장 검증",
+      "claim": "한국은 AI용 고대역폭메모리(HBM) 공급에서 중요한 위치를 차지해 AI 공급망에서 협상력을 가진다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 AI용 고대역폭메모리(HBM) 공급에서 중요한 위치를 차지해 AI 공급망에서 협상력을 가진다.\n[지시] 한국 기업들의 HBM 및 AI 메모리 공급 점유율·기술력·고객 의존 관계를 원자료(기업 공시, 산업·정부·신뢰할 만한 시장자료)로 확인한다. 공급 우위가 실제 가격결정력·협상력으로 이어진 근거와, 경쟁국 추격·특정 고객 및 장비·설계 의존 때문에 제한된다는 반대 근거를 함께 찾아 판정한다.\n[다루지 않을 범위] 파운드리, 국산 AI 모델·클라우드, 포괄적인 국가 AI 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 AI 핵심 계층의 해외 의존도, 반도체 강국이 AI 산업의 고부가가치를 확보하는지\n[관련 영상 번호] 없음",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 9779,
+      "start": 1798605698.505033,
+      "end": 1798605713.528168,
+      "problems": [],
+      "loose_numbers": [
+        "94.9"
+      ]
+    },
+    {
+      "verdict": "과장",
+      "reason": "한국의 생성형 AI 서비스가 해외 사업자의 기반모델·클라우드·가속기에 의존하는 경향은 확인되지만, 한국에서 사용되는 서비스의 ‘대부분’ 또는 ‘큰 비중’이 해외 모델·인프라에 의존한다는 점을 보여 주는 종합 점유율 통계는 찾지 못했다. 따라서 ‘크게 의존’은 핵심 구성요소 기준으로는 상당 부분 맞지만, 국내 대안의 규모·성능·실제 채택을 함께 수량화하지 않은 채 전체 AI 서비스를 일반화한 표현이다.",
+      "support": [
+        {
+          "text": "국내 기업의 실제 생성형 AI 도입 사례가 AWS의 클라우드·모델 플랫폼을 기반으로 진행되고 있다.",
+          "quote": "실제로 국내 주요 기업들은 AWS의 클라우드 인프라와 생성형 AI 기술을 바탕으로 본격적인 디지털 전환 프로젝트를 추진하고 있다. AI 기업인 트웰브랩스와 업스테이지는 한국형 생성형 AI 모델 개발을 위해 AWS와 협력하고 있다. 카카오페이손해보험은 AI 기반 손해사정과 보험금 즉시 지급 서비스를 도입했고, 삼성전자는 생성형 AI를 활용한 네트워크 관리 솔루션을 개발했다. 우아한형제들은 아마존 노바(Amazon Nova) 기반의 메뉴 메타데이터 자동 분류 시스템을 구축했다.",
+          "url": "https://www.newstheai.com/news/articleView.html?idxno=7860",
+          "year": 2025
+        },
+        {
+          "text": "AWS가 한국 공공 클라우드 시장 진입 조건인 CSAP 하등급을 획득해 공공기관 대상 서비스를 추진하고 있다.",
+          "quote": "AWS는 지난 3월 한국인터넷진흥원(KISA)으로부터 공공 클라우드 시장에 진출할 수 있는 조건인 CSAP ‘하’ 등급을 인증받았다. 그는 “공공기관에서도 AWS의 첨단 클라우드 서비스를 제공해 공공 서비스에서의 혁신이 일어날 수 있도록 하겠다”고 말했다.",
+          "url": "https://www.newstheai.com/news/articleView.html?idxno=7860",
+          "year": 2025
+        },
+        {
+          "text": "한국 AI 연구자들은 국내 모델 개발에서도 GPU 접근성 부족과 글로벌 인프라 의존을 제약으로 보고 있다.",
+          "quote": "At the same time, these efforts face constraints including limited GPU access, scarcity of Korean-language data, and reliance on global infrastructures.",
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3772318.3790666",
+          "year": 2026
+        },
+        {
+          "text": "국내 통신·클라우드 사업자의 AI 인프라 확대도 해외 기업과의 협력·장비에 의존하는 형태로 진행된다.",
+          "quote": "가장 대표적인 사례는 마이크로소프트(MS)와의 전략적 협력이다. KT는 2024년 MS와 5년간 AI·클라우드 분야에서 협력하는 전략적 파트너십을 맺었다. 관련 서비스와 인프라 도입, 공동 연구개발 등에 투입되는 재원은 약 2조4000억원으로 알려졌다.",
+          "url": "https://www.sentv.co.kr/article/view/sentv202607230082?d=pc",
+          "year": 2026
+        }
+      ],
+      "against": [
+        {
+          "text": "한국 정부는 해외 모델 의존을 낮추기 위해 국내 5개 컨소시엄의 독자 AI 파운데이션 모델 개발을 지원하고 있다.",
+          "quote": "인공지능(AI·에이아이) 독자 모델 개발과 생태계 구축을 국가적으로 지원해 ‘세계 인공지능 3강’에 들겠다는 이재명 정부가 2025년 8월4일 ‘국가대표 AI’ 개발을 주도할 주축 기업 5곳을 선정했다. 네이버클라우드, 업스테이지, 에스케이텔레콤(SKT), 엔씨에이아이(NC AI), 엘지(LG) AI연구원이다.",
+          "url": "https://h21.hani.co.kr/arti/economy/economy_general/57796.html",
+          "year": 2025
+        },
+        {
+          "text": "국내 독자 모델 사업에는 GPU·데이터·인재 예산과 국내 GPU 임대 공급자가 배정됐다.",
+          "quote": "정부는 이번에 압축된 5개 컨소시엄에 올해 1576억원 규모의 GPU, 628억원 규모의 데이터, 250억원 규모의 인재 영입 비용을 지원할 계획이다. GPU 임대 공급사는 SKT와 네이버클라우드로 정했다.",
+          "url": "https://h21.hani.co.kr/arti/economy/economy_general/57796.html",
+          "year": 2025
+        },
+        {
+          "text": "국내 기업들이 자체 데이터센터와 GPU 클라우드 서비스를 확대하고 있다.",
+          "quote": "SK텔레콤은 2024년 람다에 투자한 뒤 협력을 확대해 2025년 1월 GPU 기반 구독형 AI 클라우드 서비스 ‘SKT GPUaaS’를 출시했다. 최근에는 엔비디아와 협력해 2027년 국내에서 첫 AI 팩토리를 가동하고, 향후 이를 기가와트(GW)급 인프라로 단계적으로 확대하겠다는 계획을 발표했다.",
+          "url": "https://www.sentv.co.kr/article/view/sentv202607230082?d=pc",
+          "year": 2026
+        },
+        {
+          "text": "국내 모델·클라우드 생태계가 해외 플랫폼만으로 구성된 것은 아니며, 국내 사업자들이 독자 AI 생태계를 표방하고 있다.",
+          "quote": "네이버클라우드는 국내 유일의 독자적 생성형 AI 생태계를 지키기 위한 ‘소버린 AI’ 전략에 집중한다. 축구장 41개 크기(29만4000㎡)로 아시아 최대 규모를 자랑하는 AI 전용 데이터센터 ‘각 세종’이 그 중심이다.",
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202512291655243010588",
+          "year": 2025
+        }
+      ],
+      "missing": "한국에서 제공·사용되는 생성형 AI 서비스 중 해외 기반모델과 해외 클라우드/GPU가 차지하는 비율, 국내 모델별 벤치마크 성능과 실제 기업·공공기관 사용자 수를 한데 집계한 공신력 있는 통계는 찾지 못했다. 또한 국내 데이터센터가 운영되더라도 GPU·가속기와 일부 소프트웨어가 해외 공급망에 의존하는 정도를 국내외 서비스별로 분리한 자료가 부족하다. ‘크게 의존’은 여기서 핵심 모델 또는 학습·추론 컴퓨트가 해외 사업자에 의해 공급되는 경우로 정의했으며, 이 기준에서는 의존 사례가 다수 확인되지만 국내 전체 시장의 과반 여부까지는 입증되지 않는다.",
+      "dropped": [],
+      "idx": 1,
+      "title": "한국 AI 핵심 계층의 해외 의존도",
+      "kind": "주장 검증",
+      "claim": "한국의 AI 서비스는 핵심 AI 모델과 클라우드 인프라를 해외 기업에 크게 의존한다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 AI 서비스는 핵심 AI 모델과 클라우드 인프라를 해외 기업에 크게 의존한다.\n[지시] 한국에서 사용·제공되는 생성형 AI의 기반모델, AI 클라우드/GPU 인프라, 국내 기업·공공기관의 도입 사례와 국내 대안의 규모·성능·채택을 조사한다. ‘크게 의존’의 측정 기준을 명시하고, 국산 모델·통신사/클라우드·자체 데이터센터 등 반대 증거도 찾아 판정한다.\n[다루지 않을 범위] 반도체 수출 경쟁력이나 HBM 점유율, AI가 고용에 미치는 영향은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 반도체 산업이 AI 공급망에서 갖는 협상력, 반도체 강국이 AI 산업의 고부가가치를 확보하는지\n[관련 영상 번호] 1, 22",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 14243,
+      "start": 1798605698.505634,
+      "end": 1798605717.381453,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "사실",
+      "reason": "한국의 AI 수출 성과와 부가가치가 메모리·반도체에 크게 집중되어 있지만, 한국은행 분석은 연관 산업으로의 파급과 신규 비교우위 확대가 제한적이라고 본다. 따라서 반도체 제조 경쟁력이 높은 수익과 전략적 지위를 줄 수는 있어도, 그것만으로 클라우드·기반모델·애플리케이션 계층의 가치와 시장지배력을 확보한다고 보기는 어렵다는 주장이 현재 근거에 부합한다. 다만 AI 반도체·HBM 자체가 매우 높은 수익성을 보이는 사례가 있어 ‘반도체는 고부가가치가 아니다’라는 뜻으로 확대하면 과장이다.",
+      "support": [
+        {
+          "text": "한국은행 분석에서 반도체는 AI 관련 수출로 유발된 부가가치의 64.9%를 차지했지만, 연관 산업으로의 파급은 제한적이었다.",
+          "quote": "반도체 산업은 전체 유발 부가가치의 64.9%를 차지했지만, 취업유발인원에서 차지하는 비중은 16.6%에 불과했습니다. [...] 이어 “미국 빅테크 기업의 설비투자 조정과 메모리 가격 하락 등 하방 위험을 점검할 필요가 있다”며 “국내 기업의 공급망 참여를 확대하는 등 수출 성과의 국내 파급효과를 높여야 한다”고 강조했습니다.",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725998",
+          "year": null
+        },
+        {
+          "text": "한국은행은 한국 AI 공급망이 연산·반도체에 집중되어 있으며 응용 분야의 성장 기반 확대가 필요하다고 분석했다.",
+          "quote": "한국은행은 AI 공급망을 ▲연산(반도체·하드웨어) ▲인프라(데이터센터·클라우드) ▲데이터 도구(학습용 데이터·소프트웨어) ▲모델(범용 파운데이션 모델) ▲애플리케이션(버티컬 AI 등 응용) 등 5개 영역으로 구분했다.\n\n윤 과장은 국내 AI 공급망이 반도체 중심의 연산 영역에 집중돼 글로벌 AI 투자 사이클에 대한 노출도가 높다고 분석했다.\n\n이에 버티컬 AI 등 응용 분야의 성장 기반을 확대하고 공급망 내 사업·기술협력을 촉진하는 등 AI 산업의 성장경로를 다변화할 필요가 있다고 제언했다.",
+          "url": "https://www.econonews.co.kr/news/articleView.html?idxno=448510",
+          "year": null
+        }
+      ],
+      "against": [
+        {
+          "text": "AI 반도체 설계·공급자인 엔비디아는 2024 회계연도에 72.7%의 매출총이익률과 1,126%가 아닌 126%의 매출 증가를 기록해 칩 계층 자체도 매우 높은 수익성과 시장지배력을 가질 수 있음을 보여준다.",
+          "quote": "Revenue | $60,922 | $26,974 | Up 126%\nGross margin | 72.7% | 56.9% | Up 15.8 pts\nOperating expenses | $11,329 | $11,132 | Up 2%",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+          "year": 2024
+        },
+        {
+          "text": "국제 비교 자료는 2024년 AI 시장의 직접 매출 약 80%가 인프라·엣지 반도체에서 발생했다고 추정해, 현재 국면에서는 하드웨어가 상당한 시장가치를 포착하고 있음을 시사한다.",
+          "quote": "\"In 2024, the AI market was predominantly hardware-driven, with about 80% of direct revenues coming from semiconductors for infrastructure and edge. However, that is changing,\" states Mohit Agarwal, Research Director at Counterpoint Research.",
+          "url": "https://counterpointresearch.com/en/insights/global-semiconductor-revenues-forecast",
+          "year": 2025
+        }
+      ],
+      "missing": "클라우드·기반모델·애플리케이션별 글로벌 이익률과 시장지배력을 동일한 기준으로 비교한 공공 통계는 확인하지 못했다. 한국 자료도 가치사슬의 구분과 반도체 집중도는 제시하지만, 각 계층의 매출·영업이익을 일관된 회계 기준으로 분해하지 않는다. 따라서 ‘AI 가치사슬 전체에서 어느 계층이 최종적으로 가장 큰 이익을 차지하는가’까지는 이 자료만으로 단정하기 어렵다.",
+      "dropped": [
+        {
+          "text": "한국의 AI 관련 수출 증가는 기존 비교우위 품목에 집중됐고, 수출 100원당 국내 연관 산업에서 유발된 부가가치는 주요 수출산업 평균보다 낮았다.",
+          "quote": "기존 비교우위 품목 50개가 AI 관련 수출의 93%를 차지한 반면, 신규 비교우위 품목 3개의 비중은 0.2%에 그쳤습니다.\n\n수출 호황으로 부가가치는 큰 폭으로 확대됐지만, 연관 산업으로의 파급은 제한적인 것으로 나타났습니다.\n\n국산 중간재와 서비스 조달을 통해 연관 산업에서 유발된 부가가치는 수출 100원당 18.2원으로, 5대 주요 수출산업 평균인 34원의 절반 수준이었습니다.",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725998",
+          "year": null,
+          "side": "support",
+          "why": "본문에 없는 인용문"
+        },
+        {
+          "text": "HBM 중심의 AI 메모리 경쟁력은 SK하이닉스에 2024년 35%의 연간 영업이익률과 기록적 영업이익을 안겼다.",
+          "quote": "· Revenues for 2024 at 66.1930 trillion won, operating profit at 23.4673 trillion won, net profit at 19.7969 trillion won\n\n· Achieving best-ever quarterly and yearly performance with increased sales of AI memory products including HBM and eSSD [...] In particular, fourth quarter revenues went up by 12% to 19.7670 trillion won, operating profit up 15% to 8.0828 trillion won (with an operating margin of 41%) from the previous quarter and net profit recorded 8.0065 trillion won (with a net margin of 41%).",
+          "url": "https://news.skhynix.com/sk-hynix-announces-4q24-financial-results",
+          "year": 2024,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 2,
+      "title": "반도체 강국이 AI 산업의 고부가가치를 확보하는지",
+      "kind": "주장 검증",
+      "claim": "AI 반도체 생산 경쟁력만으로는 AI 산업의 고부가가치를 확보하기 어렵다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 반도체 생산 경쟁력만으로는 AI 산업의 고부가가치를 확보하기 어렵다.\n[지시] AI 가치사슬에서 칩·메모리 제조와 클라우드·기반모델·애플리케이션의 수익/부가가치/시장지배력이 어떻게 분포하는지 검증한다. 한국 사례가 있으면 우선하고, 비교 가능한 국제 자료를 보조로 쓴다. 반도체 제조가 높은 수익성과 전략적 지위를 주어 이 주장에 반하는 근거도 함께 조사한다.\n[다루지 않을 범위] ‘디지털 하청’이라는 정치적 표현의 당위 판단이나 한국의 정책 처방은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 반도체 산업이 AI 공급망에서 갖는 협상력, 한국 AI 핵심 계층의 해외 의존도\n[관련 영상 번호] 없음",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 11187,
+      "start": 1798605698.5059452,
+      "end": 1798605715.704061,
+      "problems": [],
+      "loose_numbers": [
+        "1126"
+      ]
+    }
+  ],
+  "review_note": "반도체·HBM의 공급망상 전략적 중요성, 해외 모델·컴퓨트 의존의 한계, 제조 경쟁력만으로 전 가치사슬 고부가가치를 확보할 수 없다는 근거가 모두 있어 조건부 결론을 낼 수 있다.",
+  "result": {
+    "answer": "한국은 HBM 등 AI 메모리 공급망에서 중요한 위치를 확보했지만, 이를 곧바로 가격·계약상의 협상력으로 단정하기는 어렵습니다. 동시에 해외 기반모델·클라우드·가속기 의존 사례가 확인되지만, 한국 AI 서비스 전반이 해외에 ‘크게 의존한다’는 규모까지 입증되지는 않아 디지털 하청이라고 단정할 수도 없습니다. 더 타당한 판단은 반도체 경쟁력은 중요한 지렛대이나, 고부가가치와 산업 주도권을 넓히려면 응용 분야와 생태계의 성장도 필요하다는 것입니다. [1][2][3]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "과장",
+        "reason": "한국 기업은 2024년 HBM 시장의 94.9%(SK하이닉스 52.5%, 삼성전자 42.4%)를 차지했고, SK하이닉스는 당시 엔비디아용 HBM3의 유일한 공급자였으므로 AI 메모리 공급망에서 중요한 위치라는 부분은 뒷받침된다. 그러나 자료는 공급 부족과 점유율을 보여줄 뿐 한국 기업이 가격을 결정하거나 고객과의 협상에서 우위를 행사했다는 직접 증거는 제시하지 않는다. 엔비디아라는 지배적 고객과 마이크론의 진입·공급 확대는 그 협상력을 제한할 수 있어, '공급 우위=협상력'으로 일반화하면 과장이다.",
+        "support": [
+          {
+            "text": "SK하이닉스와 삼성전자는 2024년 글로벌 HBM 시장의 94.9%를 차지했다.",
+            "quote": "According to market tracker TrendForce, SK hynix commanded 52.5 percent of the global HBM market in 2024, followed by Samsung with 42.4 percent and Micron with just 5.1 percent.",
+            "url": "https://www.koreaherald.com/article/10463949",
+            "year": 2025
+          },
+          {
+            "text": "SK하이닉스는 당시 엔비디아가 사용하는 HBM3의 유일한 공급자였고, 엔비디아는 AI 칩 시장의 80%를 차지한다고 보도됐다.",
+            "quote": "SK Hynix has led the HBM chip market by virtue of being the sole supplier of the version currently used - the HBM3 - to Nvidia, which has 80% of the market for AI chips.",
+            "url": "https://finance.yahoo.com/news/sk-hynix-chief-says-hbm-021051326.html",
+            "year": 2024
+          },
+          {
+            "text": "HBM 수요가 매우 강해져 공급자의 생산량이 미리 배정되는 상황은 메모리가 AI 가속기 공급의 병목이 될 수 있음을 보여준다.",
+            "quote": "Our HBM is sold out for calendar 2024, and the overwhelming majority of our 2025 supply has already been allocated,",
+            "url": "https://www.tomshardware.com/pc-components/gpus/micron-says-high-bandwidth-memory-is-sold-out-for-2024-and-most-of-2025-intense-demand-portends-potential-ai-gpu-production-bottleneck",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "엔비디아는 AI 칩 시장의 약 80%를 차지하는 지배적 고객이므로, 한국 메모리 공급자의 협상력이 고객 집중에 제약될 수 있다.",
+            "quote": "SK Hynix has led the HBM chip market by virtue of being the sole supplier of the version currently used - the HBM3 - to Nvidia, which has 80% of the market for AI chips.",
+            "url": "https://finance.yahoo.com/news/sk-hynix-chief-says-hbm-021051326.html",
+            "year": 2024
+          },
+          {
+            "text": "마이크론은 엔비디아의 기존 독점 공급망에 진입해 경쟁 공급자로 부상하고 있다.",
+            "quote": "Micron remains the smallest player in the HBM market, but by penetrating Nvidia’s previously exclusive supply chain, the company’s influence is expected to grow significantly.",
+            "url": "https://www.koreaherald.com/article/10463949",
+            "year": 2025
+          },
+          {
+            "text": "마이크론은 2024년 HBM 공급을 모두 판매했고 2025년 물량 대부분도 배정됐다고 밝혀, 공급 우위가 한국 기업에만 독점된 것은 아니다.",
+            "quote": "Our HBM is sold out for calendar 2024, and the overwhelming majority of our 2025 supply has already been allocated,",
+            "url": "https://www.tomshardware.com/pc-components/gpus/micron-says-high-bandwidth-memory-is-sold-out-for-2024-and-most-of-2025-intense-demand-portends-potential-ai-gpu-production-bottleneck",
+            "year": 2024,
+            "given_url": "https://www.tomshardware.com/pc-components/gpus/micron-says-high-bandwidth-memory-is-sold-out-for-2024-and-most-2025-intense-demand-portends-potential-ai-gpu-production-bottleneck"
+          }
+        ],
+        "missing": "검색한 자료에서는 한국 기업이 HBM 가격을 독자적으로 인상·결정했거나 엔비디아와의 계약에서 더 유리한 조건을 확보했다는 직접적인 가격·계약 자료를 찾지 못했다. 또한 기업 공시 원문이나 정부·산업기관의 1차 통계 원문 대신, 일부 수치는 TrendForce를 인용한 보도와 기업 발언을 전재한 자료로 확인했다.",
+        "dropped": [],
+        "idx": 0,
+        "title": "한국 반도체 산업이 AI 공급망에서 갖는 협상력",
+        "kind": "주장 검증",
+        "claim": "한국은 AI용 고대역폭메모리(HBM) 공급에서 중요한 위치를 차지해 AI 공급망에서 협상력을 가진다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 AI용 고대역폭메모리(HBM) 공급에서 중요한 위치를 차지해 AI 공급망에서 협상력을 가진다.\n[지시] 한국 기업들의 HBM 및 AI 메모리 공급 점유율·기술력·고객 의존 관계를 원자료(기업 공시, 산업·정부·신뢰할 만한 시장자료)로 확인한다. 공급 우위가 실제 가격결정력·협상력으로 이어진 근거와, 경쟁국 추격·특정 고객 및 장비·설계 의존 때문에 제한된다는 반대 근거를 함께 찾아 판정한다.\n[다루지 않을 범위] 파운드리, 국산 AI 모델·클라우드, 포괄적인 국가 AI 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 AI 핵심 계층의 해외 의존도, 반도체 강국이 AI 산업의 고부가가치를 확보하는지\n[관련 영상 번호] 없음",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 9779,
+        "start": 1798605698.505033,
+        "end": 1798605713.528168,
+        "problems": [],
+        "loose_numbers": [
+          "94.9"
+        ]
+      },
+      {
+        "verdict": "과장",
+        "reason": "한국의 생성형 AI 서비스가 해외 사업자의 기반모델·클라우드·가속기에 의존하는 경향은 확인되지만, 한국에서 사용되는 서비스의 ‘대부분’ 또는 ‘큰 비중’이 해외 모델·인프라에 의존한다는 점을 보여 주는 종합 점유율 통계는 찾지 못했다. 따라서 ‘크게 의존’은 핵심 구성요소 기준으로는 상당 부분 맞지만, 국내 대안의 규모·성능·실제 채택을 함께 수량화하지 않은 채 전체 AI 서비스를 일반화한 표현이다.",
+        "support": [
+          {
+            "text": "국내 기업의 실제 생성형 AI 도입 사례가 AWS의 클라우드·모델 플랫폼을 기반으로 진행되고 있다.",
+            "quote": "실제로 국내 주요 기업들은 AWS의 클라우드 인프라와 생성형 AI 기술을 바탕으로 본격적인 디지털 전환 프로젝트를 추진하고 있다. AI 기업인 트웰브랩스와 업스테이지는 한국형 생성형 AI 모델 개발을 위해 AWS와 협력하고 있다. 카카오페이손해보험은 AI 기반 손해사정과 보험금 즉시 지급 서비스를 도입했고, 삼성전자는 생성형 AI를 활용한 네트워크 관리 솔루션을 개발했다. 우아한형제들은 아마존 노바(Amazon Nova) 기반의 메뉴 메타데이터 자동 분류 시스템을 구축했다.",
+            "url": "https://www.newstheai.com/news/articleView.html?idxno=7860",
+            "year": 2025
+          },
+          {
+            "text": "AWS가 한국 공공 클라우드 시장 진입 조건인 CSAP 하등급을 획득해 공공기관 대상 서비스를 추진하고 있다.",
+            "quote": "AWS는 지난 3월 한국인터넷진흥원(KISA)으로부터 공공 클라우드 시장에 진출할 수 있는 조건인 CSAP ‘하’ 등급을 인증받았다. 그는 “공공기관에서도 AWS의 첨단 클라우드 서비스를 제공해 공공 서비스에서의 혁신이 일어날 수 있도록 하겠다”고 말했다.",
+            "url": "https://www.newstheai.com/news/articleView.html?idxno=7860",
+            "year": 2025
+          },
+          {
+            "text": "한국 AI 연구자들은 국내 모델 개발에서도 GPU 접근성 부족과 글로벌 인프라 의존을 제약으로 보고 있다.",
+            "quote": "At the same time, these efforts face constraints including limited GPU access, scarcity of Korean-language data, and reliance on global infrastructures.",
+            "url": "https://dl.acm.org/doi/pdf/10.1145/3772318.3790666",
+            "year": 2026
+          },
+          {
+            "text": "국내 통신·클라우드 사업자의 AI 인프라 확대도 해외 기업과의 협력·장비에 의존하는 형태로 진행된다.",
+            "quote": "가장 대표적인 사례는 마이크로소프트(MS)와의 전략적 협력이다. KT는 2024년 MS와 5년간 AI·클라우드 분야에서 협력하는 전략적 파트너십을 맺었다. 관련 서비스와 인프라 도입, 공동 연구개발 등에 투입되는 재원은 약 2조4000억원으로 알려졌다.",
+            "url": "https://www.sentv.co.kr/article/view/sentv202607230082?d=pc",
+            "year": 2026
+          }
+        ],
+        "against": [
+          {
+            "text": "한국 정부는 해외 모델 의존을 낮추기 위해 국내 5개 컨소시엄의 독자 AI 파운데이션 모델 개발을 지원하고 있다.",
+            "quote": "인공지능(AI·에이아이) 독자 모델 개발과 생태계 구축을 국가적으로 지원해 ‘세계 인공지능 3강’에 들겠다는 이재명 정부가 2025년 8월4일 ‘국가대표 AI’ 개발을 주도할 주축 기업 5곳을 선정했다. 네이버클라우드, 업스테이지, 에스케이텔레콤(SKT), 엔씨에이아이(NC AI), 엘지(LG) AI연구원이다.",
+            "url": "https://h21.hani.co.kr/arti/economy/economy_general/57796.html",
+            "year": 2025
+          },
+          {
+            "text": "국내 독자 모델 사업에는 GPU·데이터·인재 예산과 국내 GPU 임대 공급자가 배정됐다.",
+            "quote": "정부는 이번에 압축된 5개 컨소시엄에 올해 1576억원 규모의 GPU, 628억원 규모의 데이터, 250억원 규모의 인재 영입 비용을 지원할 계획이다. GPU 임대 공급사는 SKT와 네이버클라우드로 정했다.",
+            "url": "https://h21.hani.co.kr/arti/economy/economy_general/57796.html",
+            "year": 2025
+          },
+          {
+            "text": "국내 기업들이 자체 데이터센터와 GPU 클라우드 서비스를 확대하고 있다.",
+            "quote": "SK텔레콤은 2024년 람다에 투자한 뒤 협력을 확대해 2025년 1월 GPU 기반 구독형 AI 클라우드 서비스 ‘SKT GPUaaS’를 출시했다. 최근에는 엔비디아와 협력해 2027년 국내에서 첫 AI 팩토리를 가동하고, 향후 이를 기가와트(GW)급 인프라로 단계적으로 확대하겠다는 계획을 발표했다.",
+            "url": "https://www.sentv.co.kr/article/view/sentv202607230082?d=pc",
+            "year": 2026
+          },
+          {
+            "text": "국내 모델·클라우드 생태계가 해외 플랫폼만으로 구성된 것은 아니며, 국내 사업자들이 독자 AI 생태계를 표방하고 있다.",
+            "quote": "네이버클라우드는 국내 유일의 독자적 생성형 AI 생태계를 지키기 위한 ‘소버린 AI’ 전략에 집중한다. 축구장 41개 크기(29만4000㎡)로 아시아 최대 규모를 자랑하는 AI 전용 데이터센터 ‘각 세종’이 그 중심이다.",
+            "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202512291655243010588",
+            "year": 2025
+          }
+        ],
+        "missing": "한국에서 제공·사용되는 생성형 AI 서비스 중 해외 기반모델과 해외 클라우드/GPU가 차지하는 비율, 국내 모델별 벤치마크 성능과 실제 기업·공공기관 사용자 수를 한데 집계한 공신력 있는 통계는 찾지 못했다. 또한 국내 데이터센터가 운영되더라도 GPU·가속기와 일부 소프트웨어가 해외 공급망에 의존하는 정도를 국내외 서비스별로 분리한 자료가 부족하다. ‘크게 의존’은 여기서 핵심 모델 또는 학습·추론 컴퓨트가 해외 사업자에 의해 공급되는 경우로 정의했으며, 이 기준에서는 의존 사례가 다수 확인되지만 국내 전체 시장의 과반 여부까지는 입증되지 않는다.",
+        "dropped": [],
+        "idx": 1,
+        "title": "한국 AI 핵심 계층의 해외 의존도",
+        "kind": "주장 검증",
+        "claim": "한국의 AI 서비스는 핵심 AI 모델과 클라우드 인프라를 해외 기업에 크게 의존한다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 AI 서비스는 핵심 AI 모델과 클라우드 인프라를 해외 기업에 크게 의존한다.\n[지시] 한국에서 사용·제공되는 생성형 AI의 기반모델, AI 클라우드/GPU 인프라, 국내 기업·공공기관의 도입 사례와 국내 대안의 규모·성능·채택을 조사한다. ‘크게 의존’의 측정 기준을 명시하고, 국산 모델·통신사/클라우드·자체 데이터센터 등 반대 증거도 찾아 판정한다.\n[다루지 않을 범위] 반도체 수출 경쟁력이나 HBM 점유율, AI가 고용에 미치는 영향은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 반도체 산업이 AI 공급망에서 갖는 협상력, 반도체 강국이 AI 산업의 고부가가치를 확보하는지\n[관련 영상 번호] 1, 22",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 14243,
+        "start": 1798605698.505634,
+        "end": 1798605717.381453,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "사실",
+        "reason": "한국의 AI 수출 성과와 부가가치가 메모리·반도체에 크게 집중되어 있지만, 한국은행 분석은 연관 산업으로의 파급과 신규 비교우위 확대가 제한적이라고 본다. 따라서 반도체 제조 경쟁력이 높은 수익과 전략적 지위를 줄 수는 있어도, 그것만으로 클라우드·기반모델·애플리케이션 계층의 가치와 시장지배력을 확보한다고 보기는 어렵다는 주장이 현재 근거에 부합한다. 다만 AI 반도체·HBM 자체가 매우 높은 수익성을 보이는 사례가 있어 ‘반도체는 고부가가치가 아니다’라는 뜻으로 확대하면 과장이다.",
+        "support": [
+          {
+            "text": "한국은행 분석에서 반도체는 AI 관련 수출로 유발된 부가가치의 64.9%를 차지했지만, 연관 산업으로의 파급은 제한적이었다.",
+            "quote": "반도체 산업은 전체 유발 부가가치의 64.9%를 차지했지만, 취업유발인원에서 차지하는 비중은 16.6%에 불과했습니다. [...] 이어 “미국 빅테크 기업의 설비투자 조정과 메모리 가격 하락 등 하방 위험을 점검할 필요가 있다”며 “국내 기업의 공급망 참여를 확대하는 등 수출 성과의 국내 파급효과를 높여야 한다”고 강조했습니다.",
+            "url": "https://news.kbs.co.kr/news/view.do?ncd=8725998",
+            "year": null
+          },
+          {
+            "text": "한국은행은 한국 AI 공급망이 연산·반도체에 집중되어 있으며 응용 분야의 성장 기반 확대가 필요하다고 분석했다.",
+            "quote": "한국은행은 AI 공급망을 ▲연산(반도체·하드웨어) ▲인프라(데이터센터·클라우드) ▲데이터 도구(학습용 데이터·소프트웨어) ▲모델(범용 파운데이션 모델) ▲애플리케이션(버티컬 AI 등 응용) 등 5개 영역으로 구분했다.\n\n윤 과장은 국내 AI 공급망이 반도체 중심의 연산 영역에 집중돼 글로벌 AI 투자 사이클에 대한 노출도가 높다고 분석했다.\n\n이에 버티컬 AI 등 응용 분야의 성장 기반을 확대하고 공급망 내 사업·기술협력을 촉진하는 등 AI 산업의 성장경로를 다변화할 필요가 있다고 제언했다.",
+            "url": "https://www.econonews.co.kr/news/articleView.html?idxno=448510",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "AI 반도체 설계·공급자인 엔비디아는 2024 회계연도에 72.7%의 매출총이익률과 1,126%가 아닌 126%의 매출 증가를 기록해 칩 계층 자체도 매우 높은 수익성과 시장지배력을 가질 수 있음을 보여준다.",
+            "quote": "Revenue | $60,922 | $26,974 | Up 126%\nGross margin | 72.7% | 56.9% | Up 15.8 pts\nOperating expenses | $11,329 | $11,132 | Up 2%",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+            "year": 2024
+          },
+          {
+            "text": "국제 비교 자료는 2024년 AI 시장의 직접 매출 약 80%가 인프라·엣지 반도체에서 발생했다고 추정해, 현재 국면에서는 하드웨어가 상당한 시장가치를 포착하고 있음을 시사한다.",
+            "quote": "\"In 2024, the AI market was predominantly hardware-driven, with about 80% of direct revenues coming from semiconductors for infrastructure and edge. However, that is changing,\" states Mohit Agarwal, Research Director at Counterpoint Research.",
+            "url": "https://counterpointresearch.com/en/insights/global-semiconductor-revenues-forecast",
+            "year": 2025
+          }
+        ],
+        "missing": "클라우드·기반모델·애플리케이션별 글로벌 이익률과 시장지배력을 동일한 기준으로 비교한 공공 통계는 확인하지 못했다. 한국 자료도 가치사슬의 구분과 반도체 집중도는 제시하지만, 각 계층의 매출·영업이익을 일관된 회계 기준으로 분해하지 않는다. 따라서 ‘AI 가치사슬 전체에서 어느 계층이 최종적으로 가장 큰 이익을 차지하는가’까지는 이 자료만으로 단정하기 어렵다.",
+        "dropped": [
+          {
+            "text": "한국의 AI 관련 수출 증가는 기존 비교우위 품목에 집중됐고, 수출 100원당 국내 연관 산업에서 유발된 부가가치는 주요 수출산업 평균보다 낮았다.",
+            "quote": "기존 비교우위 품목 50개가 AI 관련 수출의 93%를 차지한 반면, 신규 비교우위 품목 3개의 비중은 0.2%에 그쳤습니다.\n\n수출 호황으로 부가가치는 큰 폭으로 확대됐지만, 연관 산업으로의 파급은 제한적인 것으로 나타났습니다.\n\n국산 중간재와 서비스 조달을 통해 연관 산업에서 유발된 부가가치는 수출 100원당 18.2원으로, 5대 주요 수출산업 평균인 34원의 절반 수준이었습니다.",
+            "url": "https://news.kbs.co.kr/news/view.do?ncd=8725998",
+            "year": null,
+            "side": "support",
+            "why": "본문에 없는 인용문"
+          },
+          {
+            "text": "HBM 중심의 AI 메모리 경쟁력은 SK하이닉스에 2024년 35%의 연간 영업이익률과 기록적 영업이익을 안겼다.",
+            "quote": "· Revenues for 2024 at 66.1930 trillion won, operating profit at 23.4673 trillion won, net profit at 19.7969 trillion won\n\n· Achieving best-ever quarterly and yearly performance with increased sales of AI memory products including HBM and eSSD [...] In particular, fourth quarter revenues went up by 12% to 19.7670 trillion won, operating profit up 15% to 8.0828 trillion won (with an operating margin of 41%) from the previous quarter and net profit recorded 8.0065 trillion won (with a net margin of 41%).",
+            "url": "https://news.skhynix.com/sk-hynix-announces-4q24-financial-results",
+            "year": 2024,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 2,
+        "title": "반도체 강국이 AI 산업의 고부가가치를 확보하는지",
+        "kind": "주장 검증",
+        "claim": "AI 반도체 생산 경쟁력만으로는 AI 산업의 고부가가치를 확보하기 어렵다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] AI 반도체 생산 경쟁력만으로는 AI 산업의 고부가가치를 확보하기 어렵다.\n[지시] AI 가치사슬에서 칩·메모리 제조와 클라우드·기반모델·애플리케이션의 수익/부가가치/시장지배력이 어떻게 분포하는지 검증한다. 한국 사례가 있으면 우선하고, 비교 가능한 국제 자료를 보조로 쓴다. 반도체 제조가 높은 수익성과 전략적 지위를 주어 이 주장에 반하는 근거도 함께 조사한다.\n[다루지 않을 범위] ‘디지털 하청’이라는 정치적 표현의 당위 판단이나 한국의 정책 처방은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 반도체 산업이 AI 공급망에서 갖는 협상력, 한국 AI 핵심 계층의 해외 의존도\n[관련 영상 번호] 없음",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 11187,
+        "start": 1798605698.5059452,
+        "end": 1798605715.704061,
+        "problems": [],
+        "loose_numbers": [
+          "1126"
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 3개",
+    "     1. 한국 반도체 산업이 AI 공급망에서 갖는 협상력",
+    "     2. 한국 AI 핵심 계층의 해외 의존도",
+    "     3. 반도체 강국이 AI 산업의 고부가가치를 확보하는지",
+    "   ② 워커 1 [과장] 검색 4, 자막 0, 찬성 3, 반대 3, 버린 근거 0, 15초",
+    "   ② 워커 2 [과장] 검색 4, 자막 0, 찬성 4, 반대 4, 버린 근거 0, 19초",
+    "   ② 워커 3 [사실] 검색 4, 자막 0, 찬성 2, 반대 2, 버린 근거 2, 17초",
+    "③ 점검  다시 맡김 0개, 새 과제 0개 | 반도체·HBM의 공급망상 전략적 중요성, 해외 모델·컴퓨트 의존의 한계, 제조 경쟁력만으로 전 가치사슬 고부가가치를 확보할 수 없다는 근거가 모두 있어 조건부 결론을 낼 수 있다.",
+    "④ 종합  주장 3개, 전략 0개, 경고 없음"
+  ],
+  "stats": {
+    "tokens": 48062,
+    "seconds": 37.2,
+    "calls": {
+      "search_web": 12,
+      "read_video": 0
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-luna"
+    }
+  }
+}

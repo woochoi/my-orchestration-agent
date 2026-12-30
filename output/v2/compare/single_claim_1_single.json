@@ -1,0 +1,95 @@
+{
+  "question": "\"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?",
+  "result": {
+    "answer": "이 말은 전 구글 X 최고사업책임자(CBO) 모 가댓(Mo Gawdat)이 한 전망이다. 그는 AI가 인간보다 모든 일을 훨씬 잘하게 되면 일자리가 사라지고 대체 일자리는 생기지 않을 것이라고 주장했다.[1] 다만 현재의 국제기구 분석은 생성형 AI에 노출된 일자리가 있어도 대부분은 소멸보다 직무 변형을 겪는다고 보며, 경제 전체의 대량 일자리 소멸을 뒷받침하지 않는다.[2] 따라서 발언의 출처는 확인되지만, “모든 일자리”라는 범위의 전망은 과장이다.[2]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "영상 자막은 해당 발언을 전 구글 X 최고사업책임자 모 가댓의 말로 소개하고, 이어 가댓이 “All of the jobs are going away”라고 직접 말한 내용을 담고 있다. 따라서 이 문구를 말한 사람은 모 가댓으로 확인된다.",
+        "support": [
+          {
+            "text": "영상은 모 가댓을 전 구글 X 최고사업책임자로 소개하고, 그가 모든 일자리가 사라진다고 말한 직접 발언을 싣고 있다.",
+            "quote": "That is what Mo Gawdat, the former Chief Business Officer at Google X, says.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null
+          },
+          {
+            "text": "모 가댓은 대체 일자리가 생기지 않으며 모든 일자리가 사라질 것이라고 말했다.",
+            "quote": "I'm saying not gonna happen. Okay? All of the jobs are going away.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null
+          }
+        ],
+        "against": [],
+        "missing": "발언자 확인은 해당 발언의 원영상 자막으로 확인했다. 이 자료는 발언의 사실 여부가 아니라 발언의 출처를 확인하는 근거다.",
+        "title": "발언자 확인",
+        "kind": "발언 확인",
+        "claim": "모 가댓은 “모든 일자리가 사라진다”고 말했다.",
+        "dropped": [],
+        "idx": 0,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "모 가댓의 발언은 미래에 대한 절대적 전망이지만, ILO의 2025년 분석은 생성형 AI 노출이 있는 직업도 인간의 입력이 계속 필요해 대부분 소멸보다 변형될 것이라고 결론낸다. 또 2024~2025년까지의 집계 노동시장 지표를 검토한 문헌은 경제 전체의 고용·임금 하락 증거가 제한적이고, 관측된 영향도 특정 고노출 직종의 신입 수준에 집중된다고 정리한다. 일자리·직종별 충격 가능성과 ‘모든 일자리’ 소멸은 구별해야 한다.",
+        "support": [],
+        "against": [
+          {
+            "text": "ILO는 생성형 AI에 어느 정도 노출된 직업 종사자가 전 세계 4명 중 1명이라고 보면서도, 인간의 입력이 계속 필요해 대부분의 일자리는 소멸이 아니라 변형될 것이라고 밝혔다.",
+            "quote": "One in four workers across the world are in an occupation with some degree of GenAI exposure, but because of the continued need for human input, most jobs will be transformed rather than made redundant.",
+            "url": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+            "year": 2025
+          },
+          {
+            "text": "노동시장 실증연구 검토는 2024~2025년 집계 지표에서 광범위한 혼란이 제한적이었고, 영향이 나타난 경우에도 고노출 직종의 신입 수준에 집중됐다고 정리한다.",
+            "quote": "At the same time, aggregate labor-market indicators through 2024–2025 show limited disruption, despite rapid adoption. Most datasets find little evidence of economywide job loss or wage decline. Where effects appear, they are concentrated in entry-level segments of highly exposed occupations, while senior employment remains largely stable.",
+            "url": "https://laweconcenter.org/resources/ai-productivity-and-labor-markets-a-review-of-the-empirical-evidence",
+            "year": null
+          }
+        ],
+        "missing": "미래 AI 능력·도입 속도와 그에 따른 장기 고용 결과는 확정할 수 없다. 현재 자료는 생성형 AI 노출과 관측된 초기 노동시장 결과를 다룬 것이므로, 개별 직종·지역에서의 해고 또는 소득 감소 가능성을 부정하는 근거는 아니다.",
+        "title": "‘모든 일자리’ 소멸 전망",
+        "kind": "주장 검증",
+        "claim": "AI 때문에 모든 일자리가 사라질 것이다.",
+        "dropped": [
+          {
+            "text": "모 가댓은 AI가 인간보다 모든 일을 훨씬 잘하게 되면 사람들이 일자리를 잃을 것이라고 말했다.",
+            "quote": "Because as the industry sells to you, when artificial intelligence starts to become so much better than us at everything that we can do, then your typical expectation is that we're all gonna run out of jobs. Right? And I probably think that's true.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null,
+            "side": "support",
+            "why": "영상은 판정 근거로 쓰지 않음"
+          }
+        ],
+        "idx": 1,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": [
+          "1",
+          "4"
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "stats": {
+    "tokens": 21634,
+    "seconds": 27.9,
+    "calls": {
+      "search_web": 5,
+      "read_video": 1
+    },
+    "budget": {
+      "search_web": 8,
+      "read_video": 2
+    },
+    "models": {
+      "single": "gpt-5.6-terra"
+    }
+  }
+}

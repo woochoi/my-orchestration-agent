@@ -1,0 +1,97 @@
+{
+  "question": "\"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?",
+  "result": {
+    "answer": "이 말은 전 구글 X 최고사업책임자(CBO)인 **모 가댓(Mo Gawdat)**이 한 발언이다. 그는 강연에서 “All of the jobs are going away”라고 말했지만, 이는 그의 전망·의견이지 입증된 예측은 아니다.[1] 현재 국제기구 자료는 AI가 직무와 일부 일자리를 크게 바꿀 수 있다고 보면서도, 전 세계 모든 일자리가 사라진다는 결론은 뒷받침하지 않는다.[2][3]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "영상 자막은 해당 발언을 모 가댓의 말로 명시하고, 이어 그가 직접 “All of the jobs are going away”라고 말한 대목을 제시한다. 따라서 이 문구의 발언자는 모 가댓으로 확인된다.",
+        "support": [
+          {
+            "text": "모 가댓이 모든 일자리가 사라진다고 말했다.",
+            "quote": "All of the jobs are going away.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": 2026
+          }
+        ],
+        "against": [],
+        "missing": "영상 설명은 그가 전 구글 X 최고사업책임자라고 소개하지만, 이 검증에서는 발언자와 발언 문구만 확인했다.",
+        "title": "발언자 확인",
+        "kind": "발언 확인",
+        "claim": "모 가댓이 “모든 일자리가 사라진다”고 말했다.",
+        "dropped": [],
+        "idx": 0,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "모든 일자리의 소멸은 미래에 관한 절대적 전망인데, 제시된 발언은 이를 뒷받침하는 검증 가능한 연구 결과가 아니라 모 가댓 개인의 견해다. ILO는 생성형 AI에 노출되는 일자리가 존재한다고 보지만, WEF의 고용주 설문 기반 전망은 2030년까지 일자리 순증을 예상한다. 다만 WEF 수치도 전망이므로 장기 미래를 확정하거나 완전히 배제하는 증거는 아니다.",
+        "support": [
+          {
+            "text": "ILO는 사무직의 생성형 AI 노출도가 계속 가장 높고, 전문·기술 직무의 노출도도 높아졌다고 밝혔다.",
+            "quote": "Clerical occupations continue to have the highest exposure levels. Additionally, some strongly digitized occupations have increased exposure, highlighting the expanding abilities of GenAI regarding specialized tasks in professional and technical roles.",
+            "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+            "year": 2025
+          },
+          {
+            "text": "한국은행은 국내 근로자의 27%를 AI 대체·소득 감소 가능성이 큰 집단으로, 24%를 생산성·임금 혜택 가능 집단으로 분류했다.",
+            "quote": "더 자세히 분해해 보면, 전체 근로자의 24%가 AI로 인해 생산성 혜택을 받을 수 있는 “높은 노출도, 높은 보완도” 그룹에 속하며, 27%가 AI에 의해 대체되거나 소득이 감소할 가능성이 큰 “높은 노출도, 낮은 보완도” 그룹이다.",
+            "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?menuNo=201106&nttId=10089906",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "WEF는 2030년까지 1억7천만 개의 일자리가 새로 생기고 9천2백만 개가 대체되어 순증 7천8백만 개가 될 것으로 전망했다.",
+            "quote": "This is expected to entail the creation of new jobs equivalent to 14% of today’s total employment, amounting to 170 million jobs. However, this growth is expected to be offset by the displacement of the equivalent of 8% (or 92 million) of current jobs, resulting in net growth of 7% of total employment, or 78 million jobs.",
+            "url": "https://jp.weforum.org/publications/the-future-of-jobs-report-2025/digest",
+            "year": 2025
+          },
+          {
+            "text": "한국은행은 AI 노출도가 높은 직업이라도 판사와 외과의사 같은 특정 직무는 인간이 수행할 가능성이 크다고 설명했다.",
+            "quote": "의사 결정의 중대성, 오류 발생의 심각성 등을 고려할 때 특정 직무는 우리 사회가 AI에 전적으로 의지하지 않고 인간의 감독하에 둘 가능성이 크다. 예를 들어 판사, 외과의사 등의 직무는 설사 AI 노출도가 높더라도 인간이 수행할 가능성이 크다.",
+            "url": "https://www.bok.or.kr/portal/bbs/B0000347/view.do?menuNo=201106&nttId=10089906",
+            "year": 2025
+          }
+        ],
+        "missing": "‘모든 일자리’가 사라지는 시점·국가·일자리의 정의가 발언에 제시되지 않았다. ILO·WEF·한국은행 자료는 노출도, 기업 전망, 한국 노동시장 분류를 다루며 장기적으로 전 세계 모든 직업의 소멸 여부를 직접 검증한 자료는 아니다.",
+        "title": "모든 일자리 소멸 전망",
+        "kind": "주장 검증",
+        "claim": "AI 때문에 모든 일자리가 사라진다.",
+        "dropped": [],
+        "idx": 1,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": [
+          "1",
+          "2",
+          "2030",
+          "9"
+        ]
+      }
+    ],
+    "warnings": [
+      "없는 주장 번호: [3]"
+    ]
+  },
+  "stats": {
+    "tokens": 36891,
+    "seconds": 25.7,
+    "calls": {
+      "search_web": 6,
+      "read_video": 1
+    },
+    "budget": {
+      "search_web": 7,
+      "read_video": 2
+    },
+    "models": {
+      "single": "gpt-5.6-terra"
+    }
+  }
+}

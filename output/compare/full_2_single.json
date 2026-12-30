@@ -1,0 +1,299 @@
+{
+  "question": "AI가 만드는 격차는 실제로 어디까지 진행됐으며, 한국과 개인은 무엇을 준비해야 하는가?",
+  "result": {
+    "answer": "격차는 이미 **청년·초급 경력의 진입 기회**에서 관측되지만, ‘모든 일자리의 급속한 소멸’이나 ‘한국 소득격차가 이미 AI 때문에 확대됐다’고 말할 단계는 아닙니다. [1][2][3] 핵심은 AI 노출 자체보다 자동화 방식인지 보완 방식인지, 그리고 연산자원·데이터·현장 역량에 접근할 수 있는지가 격차를 가른다는 점입니다. [1][4] 한국은 인프라 확충을 중소기업의 업무·데이터 전환 및 청년 경력사다리와 묶고, 개인은 개발자 되기보다 자기 직무의 문제정의·검증·협업 능력에 AI 활용을 결합하는 편이 근거에 맞습니다. [4][5]",
+    "strategies": [
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "AI 고노출 업종의 청년에게 유급 도제·멘토링·직무 재설계를 결합한 첫 경력 프로그램을 마련한다.",
+        "reason": "청년 고용 감소가 고노출 업종에 집중된 관측이 있으나 지속 여부와 원인은 확정되지 않았다. 단순 채용보조보다 실제 업무 경험과 숙련 축적을 보전하는 대응이 필요하다.",
+        "refs": [
+          1
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "공공 GPU·모델 지원을 받을 때 중소기업의 업무 데이터 정비, 현장 교육, 생산성·고용 효과 측정을 함께 지원한다.",
+        "reason": "컴퓨팅은 필요하지만 중소기업의 역량 부족이 핵심 도입 장벽이며, AI 효과도 다른 디지털 전환과 결합될 때 뚜렷했다.",
+        "refs": [
+          4
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "정부·기업",
+        "when": "",
+        "action": "AI 도입 업종별로 연령·고용형태·임금·채용을 계속 공개 측정하고, 자동화와 보완 활용을 구분해 안전망·훈련을 배분한다.",
+        "reason": "현재 임금 격차의 방향은 뚜렷하지 않고 청년 고용 변화도 AI만의 직접 효과로 단정할 수 없다. 측정 없이 일률적 지원을 하면 실제 피해와 기회를 놓칠 수 있다.",
+        "refs": [
+          1,
+          3
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "자기 직무를 반복 작성·검색·분류 작업과 맥락판단·대인협업·최종책임 작업으로 나눠, 전자는 AI로 시험하고 후자의 산출물을 포트폴리오로 남긴다.",
+        "reason": "AI 고노출 직무에서도 관리·업무과정·사회적 역량 수요가 크며, 모든 사람이 AI 개발자가 될 필요는 없다.",
+        "refs": [
+          5
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "AI 답변을 그대로 제출하지 말고, 핵심 사실·계산·출처를 직접 검증하는 절차를 업무마다 정한다.",
+        "reason": "AI 보조의 효과는 직무와 숙련도에 따라 다르며, 연구의 생산성 결과도 고객지원이라는 제한된 사례다. 검증 역량이 있어야 보완 효과를 자기 성과로 전환할 수 있다.",
+        "refs": [
+          2,
+          5
+        ],
+        "uncertain": false
+      },
+      {
+        "who": "개인",
+        "when": "",
+        "action": "초급자라면 AI를 결과 대행 도구보다 피드백·연습·초안 비교 도구로 사용해, 독자적으로 수행한 작업 기록도 함께 축적한다.",
+        "reason": "초보·저숙련 노동자가 AI 보조에서 큰 생산성 향상을 얻은 사례가 있지만, 청년층의 첫 일자리와 현장학습 기회 자체가 줄 수 있다는 신호도 있다.",
+        "refs": [
+          1,
+          5
+        ],
+        "uncertain": false
+      }
+    ],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "한국에서는 AI 고노출 업종에 청년 일자리 감소가 집중되고 50대 고용은 증가한 관측 결과가 있다. 다만 연구진도 이 초기 위축이 지속될지는 불확실하다고 밝혔고, 미국 연구도 관찰연구여서 AI만의 인과효과라고 단정할 수는 없다.",
+        "support": [
+          {
+            "text": "한국은행은 최근 3년 청년 일자리 감소의 대부분이 AI 고노출 업종에서 발생했고, 같은 업종에서 50대 일자리는 증가했다고 분석했다.",
+            "quote": "지난 3년간 청년층 일자리는 21.1만개 줄었는데 이 가운데 20.8만개가 AI 高노출 업종이다. 반면 50대 일자리는 20.9만개 늘었는데 그중 14.6만개가 AI 高노출 업종이다.",
+            "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?menuNo=200433&nttId=10094258",
+            "year": 2025
+          },
+          {
+            "text": "스탠퍼드 연구는 AI 노출 직업의 22~25세 고용이 기업 충격을 통제한 뒤에도 상대적으로 감소했다고 보고했다.",
+            "quote": "early-career workers (ages 22-25) in the most AI-exposed occupations have experienced a 13 percent relative decline in employment even after controlling for firm-level shocks.",
+            "url": "https://siepr.stanford.edu/publications/working-paper/canaries-coal-mine-six-facts-about-recent-employment-effects-artificial",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "한국은행은 이 현상이 앞으로 지속될지는 불확실하다고 명시했다.",
+            "quote": "다만 AI 확산 초기에 나타난 청년고용 위축이 앞으로도 이어질지는 불확실하다.",
+            "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?menuNo=200433&nttId=10094258",
+            "year": 2025
+          },
+          {
+            "text": "스탠퍼드 연구진은 AI 도입을 무작위로 바꾼 실험이 아니므로 관찰연구라고 한정했다.",
+            "quote": "Ultimately, our paper is observational. We do not have an experiment varying AI adoption.",
+            "url": "https://digitaleconomy.stanford.edu/news/ai-and-labor-markets-what-we-know-and-dont-know/",
+            "year": 2025
+          }
+        ],
+        "missing": "업종별 실제 AI 도입량과 기업별 채용결정을 결합한 한국의 장기 인과 연구는 이 자료만으로 확인하지 못했다.",
+        "leads": "",
+        "title": "청년·초급 경력의 고용 격차",
+        "kind": "주장 검증",
+        "claim": "한국에서 AI 확산 초기의 고용 충격은 청년·초급 경력자에게 더 크게 나타났다.",
+        "dropped": [],
+        "idx": 0,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "AI에 노출된 과업은 넓지만, 노출은 실제 직업 소멸과 다르다. ILO는 인간 투입이 계속 필요해 대부분의 영향은 직업 변형일 것으로 보며, 한국 KDI 추정도 현 시점 경제성이 있는 자동화 범위는 일자리 기준 1.4%라고 제시한다.",
+        "support": [
+          {
+            "text": "ILO는 전 세계 고용의 4분의 1이 생성형 AI에 어느 정도 노출돼 있다고 추정했다.",
+            "quote": "One in four workers across the world are in an occupation with some degree of GenAI exposure",
+            "url": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+            "year": 2025
+          },
+          {
+            "text": "KDI는 현재 기술에서 일부 과업 자동화 가능 직업을 전체의 72%로 추정했다.",
+            "quote": "현재 AI 기술 수준으로 \"일부 과업이 AI로 자동화될 가능성이 있는 직업\"은 전체의 72%인 것으로 추정",
+            "url": "https://www.kdi.re.kr/share/pressView?bd_no=53322",
+            "year": 2026
+          }
+        ],
+        "against": [
+          {
+            "text": "ILO는 인간의 투입이 계속 필요하므로 대부분의 일자리는 소멸보다 변형될 것이라고 밝혔다.",
+            "quote": "but because of the continued need for human input, most jobs will be transformed rather than made redundant.",
+            "url": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+            "year": 2025
+          }
+        ],
+        "missing": "자동화의 경제성·도입 속도는 산업, 규제, AI 성능 변화에 따라 달라져 전체 직업 소멸 규모를 확정할 수 없다.",
+        "leads": "",
+        "title": "노출과 직업 소멸의 차이",
+        "kind": "주장 검증",
+        "claim": "현재 AI 노출이 넓다는 사실이 대규모 직업 자체의 즉각적 소멸을 뜻한다.",
+        "dropped": [
+          {
+            "text": "KDI는 현재 경제성이 있어 자동화될 수 있는 규모를 일자리 기준 1.4%로 추정했다.",
+            "quote": "현재 \"경제성이 있어 AI로 자동화될 수 있는 경제 규모\"는 일자리 기준으로 1.4%, 매출액 기준으로는 1.8% 수준인 것으로 나타남.",
+            "url": "https://www.kdi.re.kr/share/pressView?bd_no=53322",
+            "year": 2026,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 1,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": [
+          "1",
+          "1.4",
+          "4"
+        ]
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "AI가 고소득 노동자와 보완적으로 결합하면 노동소득 격차와 자산 격차가 커질 수 있다는 전망은 있다. 그러나 한국은행 분석에서는 현재 AI 확산의 임금 영향이 뚜렷하지 않아, 한국의 소득격차가 이미 AI 때문에 확대됐다고 판정할 수 없다.",
+        "support": [
+          {
+            "text": "IMF는 AI와 고임금 노동자의 보완성이 강하면 노동소득 불평등이 커질 수 있고 자본수익은 자산 불평등을 높일 수 있다고 분석했다.",
+            "quote": "Model simulations suggest that, with high complementarity, higher-wage earners can expect a more-than-proportional increase in their labor income, leading to an increase in labor income inequality. This would amplify the increase in income and wealth inequality that results from enhanced capital returns that accrue to high earners.",
+            "url": "https://www.elibrary.imf.org/view/journals/006/2024/001/article-A001-en.xml",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "한국은행은 AI 확산의 임금 영향이 고용과 달리 뚜렷하지 않다고 밝혔다.",
+            "quote": "AI 확산이 임금에 미치는 영향은 고용과 달리 뚜렷하지 않았다.",
+            "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?menuNo=200433&nttId=10094258",
+            "year": 2025
+          },
+          {
+            "text": "KDI는 장기 시나리오에서 직종 간 임금불평등이 소폭 개선되거나 현 수준을 유지할 수 있다고 추정했다.",
+            "quote": "이에 따라 고임금 직종의 임금상승률이 둔화되는 임금압축 현상이 나타나 직종 간 임금불평등은 지니 계수 기준 소폭 개선되거나 현 수준을 유지할 것으로 예상",
+            "url": "https://www.kdi.re.kr/share/pressView?bd_no=53322",
+            "year": 2026
+          }
+        ],
+        "missing": "AI 도입 전후를 개인·기업 단위로 추적해 한국의 소득·자산 격차에 귀속시키는 장기 증거는 확인하지 못했다.",
+        "leads": "",
+        "title": "소득·자산 격차의 현재 상태",
+        "kind": "주장 검증",
+        "claim": "AI가 이미 한국의 임금·소득 격차를 확대했다.",
+        "dropped": [],
+        "idx": 2,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "사실 아님",
+        "reason": "연산 인프라는 필요하지만 그것만으로 확산 효과가 생기지는 않는다. 한국의 중소기업 AI 활용은 국제적으로 낮은 편이며, OECD는 역량 부족을 가장 중요한 장벽으로 지적했고 KDI도 다른 디지털 기술과 결합할 때 성과가 나타났다고 분석했다.",
+        "support": [
+          {
+            "text": "과기정통부는 AI 컴퓨팅 수요에 대응하기 위해 고성능 GPU 자원을 확충하는 계획을 발표했다.",
+            "quote": "By the first half of 2026, the government aims to secure its advanced GPU resources to 18,000 units.",
+            "url": "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&mPid=2&nttSeqNo=1092",
+            "year": 2025
+          }
+        ],
+        "against": [
+          {
+            "text": "OECD는 한국 중소기업의 AI 이용률이 독일보다 낮고 역량 부족이 가장 중요한 도입 장벽이라고 밝혔다.",
+            "quote": "only 31% of SMEs in Korea are using AI, compared to over 50% in Germany",
+            "url": "https://www.oecd.org/en/publications/artificial-intelligence-and-the-labour-market-in-korea_68ab1a5a-en.html",
+            "year": 2025
+          },
+          {
+            "text": "KDI는 AI가 단독 도입될 때보다 다른 디지털 기술과 결합될 때 의미 있는 성과가 나타났다고 분석했다.",
+            "quote": "AI가 단독으로 도입될 때보다 IoT·모바일·빅테이터 등 다른 4차 산업혁명 기술과 결합될 때 비로소 의미 있는 성과가 나타난다는 점임.",
+            "url": "https://www.kdi.re.kr/share/pressView?bd_no=53322",
+            "year": 2026
+          }
+        ],
+        "missing": "공공 GPU 투자별 이용자·중소기업 생산성·지역별 수혜를 평가한 결과는 확인하지 못했다.",
+        "leads": "",
+        "title": "인프라만으로 격차를 줄일 수 있는가",
+        "kind": "주장 검증",
+        "claim": "한국은 GPU와 모델 인프라에 투자하기만 하면 AI 격차를 줄일 수 있다.",
+        "dropped": [],
+        "idx": 3,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "사실 아님",
+        "reason": "AI 개발자가 필요한 영역은 작지만, AI와 함께 일하는 대다수에게 개발 역량이 필수라는 근거는 없다. OECD는 고노출 직무에서 관리·업무과정·사회적 역량 수요가 크다고 분석했으며, 현장 실험에서는 보조도구가 특히 초보·저숙련 노동자의 생산성을 높였다.",
+        "support": [
+          {
+            "text": "OECD는 AI와 함께 일할 대부분의 노동자가 AI 기술이나 작동지식을 필요로 하지는 않을 것이라고 밝혔다.",
+            "quote": "Most workers who will work with AI are unlikely to need any AI skills or even knowledge of how AI systems function.",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/04/artificial-intelligence-and-the-changing-demand-for-skills-in-the-labour-market_861a23ea/88684e36-en.pdf",
+            "year": 2024
+          },
+          {
+            "text": "NBER 현장연구는 생성형 AI 보조도구 접근이 고객지원 노동자의 시간당 해결 건수를 평균 14% 높였다고 보고했다.",
+            "quote": "Access to the tool increases productivity, as measured by issues resolved per hour, by 14% on average,",
+            "url": "https://www.nber.org/papers/w31161",
+            "year": 2023
+          }
+        ],
+        "against": [
+          {
+            "text": "OECD는 AI 고노출 직무에서 관리, 업무과정, 사회적 역량이 많이 요구된다고 분석했다.",
+            "quote": "The most demanded skills in occupations with high AI exposure are management, business processes and social skills.",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/04/artificial-intelligence-and-the-changing-demand-for-skills-in-the-labour-market_861a23ea/88684e36-en.pdf",
+            "year": 2024
+          },
+          {
+            "text": "NBER 연구는 생산성 효과가 최저 숙련 집단에서 가장 크고 최고 숙련 집단에서는 증가가 없었다고 보고했다.",
+            "quote": "the productivity impact of AI assistance is most pronounced for workers in the lowest skill quintile (leftmost side), who see a 35 percent increase in resolutions per hour. In contrast, AI assistance does not lead to any productivity increase for the most skilled workers (rightmost side).",
+            "url": "https://doi.org/10.3386/w31161",
+            "year": 2023
+          }
+        ],
+        "missing": "이 생산성 실험은 고객지원 업무 사례이므로 모든 직업·개인에게 같은 효과가 난다고 일반화할 수 없다.",
+        "leads": "",
+        "title": "개인이 갖춰야 할 역량",
+        "kind": "주장 검증",
+        "claim": "AI 시대에 적응하려면 대부분의 개인이 AI 개발자가 되어야 한다.",
+        "dropped": [],
+        "idx": 4,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "stats": {
+    "tokens": 46390,
+    "seconds": 67.7,
+    "calls": {
+      "search_web": 12,
+      "read_video": 0
+    },
+    "budget": {
+      "search_web": 28,
+      "read_video": 2
+    },
+    "models": {
+      "single": "gpt-5.6-terra"
+    }
+  }
+}

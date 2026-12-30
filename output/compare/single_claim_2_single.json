@@ -1,0 +1,97 @@
+{
+  "question": "\"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?",
+  "result": {
+    "answer": "이 말은 전 구글 X 최고사업책임자 **모 가댓(Mo Gawdat)**이 한 발언이다. 그는 새 일자리가 생긴다는 기대를 부정하며 “All of the jobs are going away”라고 말했다. [1]\n\n다만 이 전망을 사실로 볼 근거는 없다. ILO는 생성형 AI 노출이 있어도 인간의 투입이 필요해 대다수 일자리는 **소멸보다 변화**할 가능성이 크다고 분석했고, OECD도 지금까지 AI 노출이 총고용·임금의 감소로 이어졌다는 집계 증거는 없다고 봤다. 즉 일부 직무의 대체·채용 충격 경고는 타당할 수 있으나, ‘모든 일자리’라는 표현은 근거보다 큰 단정이다. [2]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "영상 자막은 이 발언을 전 구글 X 최고사업책임자 모 가댓(Mo Gawdat)의 말로 명시하고, 그의 직접 발언으로 “All of the jobs are going away”를 싣고 있다. 이는 그의 전망 발언이 실제로 있었는지를 확인하는 1차 자료다.",
+        "support": [
+          {
+            "text": "영상에서 모 가댓은 새 대체 일자리가 생길 것이라는 기대를 부정하며 모든 일자리가 사라진다고 말했다.",
+            "quote": "I'm saying not gonna happen. Okay? All of the jobs are going away.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": 2026
+          }
+        ],
+        "against": [],
+        "missing": "해당 포럼의 원본 전체 영상·공식 속기록은 이번 확인 자료에 포함되지 않았지만, 질문의 문구는 제공된 영상 자막에서 직접 확인된다.",
+        "leads": "",
+        "title": "발언자 확인",
+        "kind": "발언 확인",
+        "claim": "‘모든 일자리가 사라진다’고 말한 사람은 전 구글 X 최고사업책임자 모 가댓이다.",
+        "dropped": [],
+        "idx": 0,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": [
+          "1"
+        ]
+      },
+      {
+        "verdict": "사실 아님",
+        "reason": "모 가댓의 발언은 장기 전망이지만, ILO의 2025년 전 세계 직무 분석은 인간 투입이 계속 필요해 대부분의 일자리가 소멸보다 변화할 것이라고 결론낸다. OECD도 현재까지 AI 노출이 총고용·임금의 부정적 결과로 이어졌다는 집계 증거를 찾지 못했으며, 향후 기술 발전 때문에 불확실성은 남아 있다. 따라서 일부 직무·산업의 대체와 고용 충격 가능성은 근거가 있어도 ‘모든 일자리’라는 단정에는 근거가 없다.",
+        "support": [
+          {
+            "text": "IMF는 전 세계 고용의 약 40%가 AI에 노출되며, AI가 일부 일자리는 대체하고 다른 일자리는 보완할 수 있다고 분석했다.",
+            "quote": "AI promises to increase productivity while threatening to replace humans in some jobs and to complement them in others.\n\nAlmost 40 percent of global employment is exposed to AI",
+            "url": "https://www.elibrary.imf.org/view/journals/006/2024/001/article-A001-en.xml",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "ILO는 인간의 투입이 계속 필요하므로 생성형 AI의 가장 가능한 영향은 일자리 소멸이 아니라 일자리 변화라고 밝혔다.",
+            "quote": "One in four workers across the world are in an occupation with some degree of GenAI exposure, but because of the continued need for human input, most jobs will be transformed rather than made redundant.",
+            "url": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+            "year": 2025
+          },
+          {
+            "text": "OECD는 역사 자료에서 AI 노출이 총고용이나 임금의 부정적 결과로 이어졌다는 증거를 찾지 못했다고 밝혔다.",
+            "quote": "analysis of historical data does not suggest that AI exposure has led to negative employment or wage outcomes on aggregate so far.",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/10/who-will-be-the-workers-most-affected-by-ai_fb7fcccd/14dc6f89-en.pdf",
+            "year": 2024
+          }
+        ],
+        "missing": "‘모든 일자리’가 사라질 시점·경로를 검증할 관측 자료는 없으며, 장기 예측은 AI 성능뿐 아니라 도입 비용, 규제, 노동 수요와 제도에 좌우된다.",
+        "leads": "",
+        "title": "모든 일자리 소멸 전망",
+        "kind": "주장 검증",
+        "claim": "AI가 모든 일자리를 사라지게 한다.",
+        "dropped": [
+          {
+            "text": "ILO 분석은 세계 고용의 4분의 1이 생성형 AI에 어느 정도 노출돼 있다고 평가했다.",
+            "quote": "Globally, one in four workers are in an occupation with some GenAI exposure.",
+            "url": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+            "year": 2025,
+            "side": "support",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 1,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      }
+    ],
+    "warnings": []
+  },
+  "stats": {
+    "tokens": 25222,
+    "seconds": 24.8,
+    "calls": {
+      "search_web": 5,
+      "read_video": 1
+    },
+    "budget": {
+      "search_web": 8,
+      "read_video": 2
+    },
+    "models": {
+      "single": "gpt-5.6-terra"
+    }
+  }
+}

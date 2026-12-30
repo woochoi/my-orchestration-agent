@@ -1,0 +1,369 @@
+{
+  "question": "한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?",
+  "plan_reason": "질문의 두 갈래는 반도체가 주는 공급망상 영향력과, 상위 AI 계층에서의 해외 의존이라는 별개의 사실 주장이다. 둘은 동시에 성립할 수 있으므로 각각 검증한다.",
+  "checks": [
+    "한국의 메모리·파운드리 등 반도체 역량이 AI 가치사슬에서 해외 기업·국가를 상대로 실질적인 협상력으로 작용하는가?",
+    "한국의 AI 서비스·모델·클라우드 핵심 계층이 해외 기업의 기술과 인프라에 크게 의존하는가?"
+  ],
+  "saw_videos": false,
+  "wants_strategy": false,
+  "tasks": [
+    {
+      "title": "한국 반도체 역량의 AI 협상력 검증",
+      "kind": "주장 검증",
+      "claim": "한국의 반도체 산업 역량은 AI 시대에 한국이 해외 기업과 국가를 상대로 의미 있는 협상력을 갖게 한다.",
+      "brief": "AI용 메모리(HBM 포함), 메모리, 파운드리·장비 공급망에서 한국 기업의 시장 지위와 대체 가능성, 실제 공급계약·수출통제·정책 협상에서 나타난 영향력을 조사해 판정하라. 반도체 역량이 곧바로 AI 플랫폼 지배력이나 국가 전략 자율성으로 이어지지 않는다는 반대 근거도 함께 찾는다.",
+      "exclude": "한국의 클라우드·기초모델 해외 의존도 및 개인·기업의 대응 전략은 다루지 않는다.",
+      "videos": [
+        5
+      ]
+    },
+    {
+      "title": "한국 AI 상위 계층의 해외 의존 검증",
+      "kind": "주장 검증",
+      "claim": "한국은 AI의 기초모델과 클라우드 인프라에서 해외 기업에 크게 의존하는 디지털 하청 구조에 놓여 있다.",
+      "brief": "‘디지털 하청’은 기초모델, 대규모 AI 컴퓨팅·클라우드, 플랫폼·배포 계층의 해외 의존으로 구체화해 검증하라. 한국의 국산 모델·클라우드·데이터·서비스 사업이 어느 정도 자립적 선택지와 부가가치를 갖는지, 그리고 해외 의존이 실제로 큰지에 대한 최신 시장·정책·기술 근거를 찬반 모두 조사해 판정하라.",
+      "exclude": "반도체 공급망 자체의 협상력, 그리고 한국이 취해야 할 정책 처방은 다루지 않는다.",
+      "videos": []
+    }
+  ],
+  "todo": [],
+  "fixes": {},
+  "round": 1,
+  "cards": [
+    {
+      "verdict": "과장",
+      "reason": "한국 기업은 AI용 HBM과 D램에서 매우 큰 점유율을 보유하고, SK하이닉스는 TSMC와 차세대 HBM 공동개발 양해각서도 맺었다. 따라서 AI 칩 공급망의 기업 간 거래에서는 가격·물량·공동개발 조건을 협상할 실질적 지위가 있다. 그러나 미국의 역외 수출통제와 해외 장비 의존, 중국 생산·수출 집중 때문에 그 산업 지위가 한국 정부의 독자적 국가 협상력으로 곧바로 전환된다고 보기는 어렵다.",
+      "support": [
+        {
+          "text": "한국 기업의 2024년 HBM 시장 점유율은 약 90%였다고 보고서는 제시한다.",
+          "quote": "2024년 세계 메모리반도체 시장(매출액)에서 한국(삼성+SK하이닉스)의 시장점유율은 D램 약 70%, 낸드플래시 약 50%이며, HBM은 약 90%를 기록",
+          "url": "https://www.kiet.re.kr/upload/futbrief/43/1C600F913F_1747181608116_43.pdf",
+          "year": 2025
+        },
+        {
+          "text": "SK하이닉스와 삼성전자의 2023년 HBM 점유율은 각각 약 47.5%였고, 마이크론은 약 5%였다고 집계됐다.",
+          "quote": "Per TrendForce’s data, the three major HBM manufacturers held market shares are as follows: In 2023, SK Hynix and Samsung each held around 47.5%, while Micron’s share was roughly 5%.",
+          "url": "https://www.trendforce.com/news/2024/04/24/news-amid-foundry-overcapacity-competition-for-hbm-intensifies-rapidly/",
+          "year": 2024
+        },
+        {
+          "text": "SK하이닉스는 차세대 HBM 생산 및 첨단 패키징 협력을 위해 TSMC와 양해각서를 체결했다.",
+          "quote": "SK Hynix announced on April 19th that the company has recently signed a memorandum of understanding with TSMC for collaboration to produce next-generation HBM and enhance logic and HBM integration through advanced packaging technology.",
+          "url": "https://www.trendforce.com/news/2024/04/24/news-amid-foundry-overcapacity-competition-for-hbm-intensifies-rapidly/",
+          "year": 2024
+        }
+      ],
+      "against": [
+        {
+          "text": "미국과 동맹국의 기술 통제는 한국 기업이 중국 내 설비에 투자·업그레이드·배치할 수 있는 범위를 제한한다고 평가됐다.",
+          "quote": "Expanding technology controls imposed by the United States and allied economies are increasingly shaping where Korean firms can invest, upgrade, and deploy advanced manufacturing capabilities.",
+          "url": "https://www.amro-asia.org/wp-content/uploads/2026/03/Korea-ACV-2025-SI-1.pdf",
+          "year": 2026
+        },
+        {
+          "text": "한국 반도체 제조장비 산업은 노광·측정·이온주입·식각·검사 장비 등을 포함한 여러 부문에서 해외 공급원 의존도가 높다고 분석됐다.",
+          "quote": "Korea’s semiconductor manufacturing equipment industry is highly dependent on foreign sources, with significant trade deficits in more than half of the product categories within 13 sectors, including photolithography, measurement, ion implantation, etching, and test equipment.",
+          "url": "https://www.kiep.go.kr/galleryDownload.es?bid=0007&list_no=11219&seq=1",
+          "year": null
+        }
+      ],
+      "missing": "한국 정부가 HBM·메모리 공급 우위를 지렛대로 삼아 해외 정부로부터 관세·수출허가·수출통제의 구체적 양보를 실제로 얻었다는 1차 자료는 찾지 못했다. TSMC와의 사례도 공급계약이 아니라 공동개발 양해각서다.",
+      "leads": "",
+      "dropped": [
+        {
+          "text": "중국(홍콩 포함)은 지난 10년간 한국 반도체 수출의 약 60%를 흡수했고, 삼성전자와 SK하이닉스의 중국 본토 메모리 생산능력 비중은 각사 세계 생산의 약 30~40%로 추정됐다.",
+          "quote": "China (including Hong Kong) has consistently absorbed around 60 percent of Korea’s semiconductor exports over the past decade, reflecting its role as both a final market and an assembly hub within regional value chains (Figure A1.4). At the same time, a substantial share of Korean memory manufacturing capacity is located in mainland China, including major DRAM and NAND facilities operated by Samsung Electronics and SK Hynix, which together account for an estimated 30–40 percent of their respective global output.",
+          "url": "https://www.amro-asia.org/wp-content/uploads/2026/03/Korea-ACV-2025-SI-1.pdf",
+          "year": 2026,
+          "side": "against",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 0,
+      "title": "한국 반도체 역량의 AI 협상력 검증",
+      "kind": "주장 검증",
+      "claim": "한국의 반도체 산업 역량은 AI 시대에 한국이 해외 기업과 국가를 상대로 의미 있는 협상력을 갖게 한다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 반도체 산업 역량은 AI 시대에 한국이 해외 기업과 국가를 상대로 의미 있는 협상력을 갖게 한다.\n[지시] AI용 메모리(HBM 포함), 메모리, 파운드리·장비 공급망에서 한국 기업의 시장 지위와 대체 가능성, 실제 공급계약·수출통제·정책 협상에서 나타난 영향력을 조사해 판정하라. 반도체 역량이 곧바로 AI 플랫폼 지배력이나 국가 전략 자율성으로 이어지지 않는다는 반대 근거도 함께 찾는다.\n[다루지 않을 범위] 한국의 클라우드·기초모델 해외 의존도 및 개인·기업의 대응 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 AI 상위 계층의 해외 의존 검증\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 5번: AI 기업이 최고 성능 모델을 누구에게 줄지 고르면서 'AI 계급화'가 시작됐다. 한국은 반도체라는 협상 카드와 현금이 있어 따라갈 수 있다",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 20314,
+      "start": 1798611569.099621,
+      "end": 1798611591.253577,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "클라우드·대규모 컴퓨팅에서는 해외 CSP 의존이 매우 크다. 공정위 보고서의 2021년 IaaS·PaaS 점유율에서 AWS·MS·구글 합계는 80.6%였고, 2023년 이용 비중 조사에서도 해외 CSP 이용 비중이 높았다. 그러나 국내에도 복수의 독자 기반모델과 CSP가 존재하며, 기초모델·플랫폼·배포까지 한국이 전반적으로 ‘디지털 하청’이라고 단정할 만큼의 최신 이용·매출·부가가치 자료는 확인되지 않았다.",
+      "support": [
+        {
+          "text": "공정위 조사상 2021년 국내 IaaS·PaaS에서 AWS·MS·구글 점유율은 각각 62.1%, 12.0%, 6.5%였다.",
+          "quote": "표 45. 주요 CSP별 점유율 (IaaS·PaaS 기준)\n\n| 아마존웹서비스 | 마이크로소프트 | 구글 | 네이버클라우드 | 소계 |\n| --- | --- | --- | --- | --- |\n| 62.1% | 12.0% | 6.5% | 7.0% | 87.6% |\n\n* 출처: 공정위",
+          "url": "https://repokr.github.io/doc/GenAI2024.pdf",
+          "year": 2024
+        },
+        {
+          "text": "과기정통부의 2023년 조사에서는 AWS·MS·구글의 클라우드 서비스 이용 비중이 각각 60.2%, 24.0%, 19.9%로 집계됐다.",
+          "quote": "표 46. 주요 클라우드 서비스 이용 비중\n\n(클라우드 이용 사업자 171개 회사 대상, 복수 응답)\n\n| 아마존웹서비스 | 마이크로소프트 | 구글 | 네이버클라우드 | KT클라우드 | NHN클라우드 |\n| --- | --- | --- | --- | --- | --- |\n| 60.2% | 24.0% | 19.9% | 20.5% | 8.2% | 7.0% |\n\n* 출처: 과학기술정보통신부",
+          "url": "https://repokr.github.io/doc/GenAI2024.pdf",
+          "year": 2024
+        },
+        {
+          "text": "공정위는 글로벌 CSP가 국내 CSP보다 AI 반도체 인프라 구축과 AI 기능 확장에서 상대적 우위라고 평가했다.",
+          "quote": "현재 국내 AI 시장에서도 글로벌 CSP의 점유율이 높고, 그 경쟁에\n필요한 AI 반도체 등 인프라 구축과 AI 기능 확장 등에서 글로벌 CSP가 국내 CSP보다 상대적 우위79에 있는 점을 고려할 때, 글로벌 CSP 간 경쟁이 활발한 가운데, 국내 CSP도 그 경쟁에 같이 참여하고 있다고 평가할 수 있다.",
+          "url": "https://repokr.github.io/doc/GenAI2024.pdf",
+          "year": 2024
+        },
+        {
+          "text": "국가 R&D 최종보고서는 국내 AI 컴퓨팅 인프라 확보율이 낮고 관련 기술에서 해외 수입 의존이 크다고 기술한다.",
+          "quote": "현재 AI반도체 및 HW/SW 인프라를 포함한 AI컴퓨팅 분야는 미래 수요 대비 국내 인프라 확보율이 매우 낮으며, 선진국 대비 뒤처진 관련 기술력으로 대부분 해외 수입에 의존",
+          "url": "https://scienceon.kisti.re.kr/srch/selectPORSrchReport.do?cn=TRKO202500001876",
+          "year": 2024
+        }
+      ],
+      "against": [
+        {
+          "text": "과기정통부는 한국에 하이퍼클로바X, 엑사원 2.0, 가우스 등 다수의 독자 파운데이션 모델이 있다고 밝혔다.",
+          "quote": "우리나라의 경우 하이퍼클로바X(네이버, ’23.8), 엑사원 2.0(LG AI 연구원, ’23.7), 가우스(삼성전자, ’23.11), 코난LLM(코난테크놀로지, ’23.8), 바르코(엔씨소프트, ‘23.7) 등 다수의 독자 파운데이션 모델을 보유하고 있는 상황입니다.",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148928248",
+          "year": 2024
+        },
+        {
+          "text": "공정위 보고서에는 네이버클라우드·KT클라우드·NHN클라우드가 국내 시장에 참여하고, 이들 국내 CSP의 2023년 클라우드 서비스 매출도 제시돼 있다.",
+          "quote": "표 43. 국내 CSP의 클라우드 서비스 매출액\n\n(단위: 백만 원)\n\n| 구분 | 네이버클라우드 | KT클라우드 | NHN클라우드 |\n| --- | --- | --- | --- |\n| 2022년 | 990,928 | 411,462 | 80,787 |\n| 2023년 | 1,048,758 | 636,318 | 98,791 |\n\n* 출처: 각 사 사업보고서\n** 네이버클라우드 감사보고서상 IT 서비스 매출, KT클라우드 감사보고서상 서비스 제공 수익, NHN클라우드 감사보고서상 클라우드 매출 금액을 기재",
+          "url": "https://repokr.github.io/doc/GenAI2024.pdf",
+          "year": 2024
+        },
+        {
+          "text": "공정위는 국내 CSP가 글로벌 CSP와의 경쟁에 참여하고 있다고 평가했다.",
+          "quote": "현재 국내 AI 시장에서도 글로벌 CSP의 점유율이 높고, 그 경쟁에\n필요한 AI 반도체 등 인프라 구축과 AI 기능 확장 등에서 글로벌 CSP가 국내 CSP보다 상대적 우위79에 있는 점을 고려할 때, 글로벌 CSP 간 경쟁이 활발한 가운데, 국내 CSP도 그 경쟁에 같이 참여하고 있다고 평가할 수 있다.",
+          "url": "https://repokr.github.io/doc/GenAI2024.pdf",
+          "year": 2024
+        }
+      ],
+      "missing": "국내외 기초모델의 실제 사용량·매출·성능 비교, AI용 클라우드만 분리한 최신 점유율, 국내 데이터의 학습·보관·통제 비중, 플랫폼·앱스토어·배포 계층의 해외 의존과 국내 사업의 부가가치를 같은 기준으로 계량한 최신 원자료는 찾지 못했다. 따라서 ‘디지털 하청’이라는 전체 가치사슬 판정은 클라우드 인프라 근거보다 넓다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 1,
+      "title": "한국 AI 상위 계층의 해외 의존 검증",
+      "kind": "주장 검증",
+      "claim": "한국은 AI의 기초모델과 클라우드 인프라에서 해외 기업에 크게 의존하는 디지털 하청 구조에 놓여 있다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 AI의 기초모델과 클라우드 인프라에서 해외 기업에 크게 의존하는 디지털 하청 구조에 놓여 있다.\n[지시] ‘디지털 하청’은 기초모델, 대규모 AI 컴퓨팅·클라우드, 플랫폼·배포 계층의 해외 의존으로 구체화해 검증하라. 한국의 국산 모델·클라우드·데이터·서비스 사업이 어느 정도 자립적 선택지와 부가가치를 갖는지, 그리고 해외 의존이 실제로 큰지에 대한 최신 시장·정책·기술 근거를 찬반 모두 조사해 판정하라.\n[다루지 않을 범위] 반도체 공급망 자체의 협상력, 그리고 한국이 취해야 할 정책 처방은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 반도체 역량의 AI 협상력 검증\n[관련 영상] 없음",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 18,
+      "tokens": 18319,
+      "start": 1798611569.100229,
+      "end": 1798611591.4768589,
+      "problems": [],
+      "loose_numbers": [
+        "2021",
+        "80.6"
+      ]
+    }
+  ],
+  "review_note": "두 기획 질문은 각각 주장 1과 2가 직접 판정했으며, 남은 불확실성은 검색에서 확인되지 않은 자료를 다시 찾게 하는 과제로 만들지 않는다.",
+  "findings": [],
+  "result": {
+    "answer": "둘 중 하나로 단정하기보다, 한국은 AI 메모리 공급망에서는 기업 차원의 실질적 협상 지위를 갖지만 그것이 정부의 독자적 국가 협상력으로 자동 전환된다고 보기는 어렵습니다. [1] 반면 클라우드와 대규모 컴퓨팅의 해외 의존은 크지만, 국내 독자 기반모델과 CSP도 있어 한국 전체를 ‘디지털 하청’ 구조라고 단정하기에도 근거가 부족합니다. [2] 따라서 반도체 강점과 디지털 인프라 의존이 공존한다는 평가는 근거가 있으나, 이를 한국의 독자적 국가 협상력 또는 전반적 디지털 하청 구조로 단정하는 것은 과장입니다. [1][2]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "과장",
+        "reason": "한국 기업은 AI용 HBM과 D램에서 매우 큰 점유율을 보유하고, SK하이닉스는 TSMC와 차세대 HBM 공동개발 양해각서도 맺었다. 따라서 AI 칩 공급망의 기업 간 거래에서는 가격·물량·공동개발 조건을 협상할 실질적 지위가 있다. 그러나 미국의 역외 수출통제와 해외 장비 의존, 중국 생산·수출 집중 때문에 그 산업 지위가 한국 정부의 독자적 국가 협상력으로 곧바로 전환된다고 보기는 어렵다.",
+        "support": [
+          {
+            "text": "한국 기업의 2024년 HBM 시장 점유율은 약 90%였다고 보고서는 제시한다.",
+            "quote": "2024년 세계 메모리반도체 시장(매출액)에서 한국(삼성+SK하이닉스)의 시장점유율은 D램 약 70%, 낸드플래시 약 50%이며, HBM은 약 90%를 기록",
+            "url": "https://www.kiet.re.kr/upload/futbrief/43/1C600F913F_1747181608116_43.pdf",
+            "year": 2025
+          },
+          {
+            "text": "SK하이닉스와 삼성전자의 2023년 HBM 점유율은 각각 약 47.5%였고, 마이크론은 약 5%였다고 집계됐다.",
+            "quote": "Per TrendForce’s data, the three major HBM manufacturers held market shares are as follows: In 2023, SK Hynix and Samsung each held around 47.5%, while Micron’s share was roughly 5%.",
+            "url": "https://www.trendforce.com/news/2024/04/24/news-amid-foundry-overcapacity-competition-for-hbm-intensifies-rapidly/",
+            "year": 2024
+          },
+          {
+            "text": "SK하이닉스는 차세대 HBM 생산 및 첨단 패키징 협력을 위해 TSMC와 양해각서를 체결했다.",
+            "quote": "SK Hynix announced on April 19th that the company has recently signed a memorandum of understanding with TSMC for collaboration to produce next-generation HBM and enhance logic and HBM integration through advanced packaging technology.",
+            "url": "https://www.trendforce.com/news/2024/04/24/news-amid-foundry-overcapacity-competition-for-hbm-intensifies-rapidly/",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "미국과 동맹국의 기술 통제는 한국 기업이 중국 내 설비에 투자·업그레이드·배치할 수 있는 범위를 제한한다고 평가됐다.",
+            "quote": "Expanding technology controls imposed by the United States and allied economies are increasingly shaping where Korean firms can invest, upgrade, and deploy advanced manufacturing capabilities.",
+            "url": "https://www.amro-asia.org/wp-content/uploads/2026/03/Korea-ACV-2025-SI-1.pdf",
+            "year": 2026
+          },
+          {
+            "text": "한국 반도체 제조장비 산업은 노광·측정·이온주입·식각·검사 장비 등을 포함한 여러 부문에서 해외 공급원 의존도가 높다고 분석됐다.",
+            "quote": "Korea’s semiconductor manufacturing equipment industry is highly dependent on foreign sources, with significant trade deficits in more than half of the product categories within 13 sectors, including photolithography, measurement, ion implantation, etching, and test equipment.",
+            "url": "https://www.kiep.go.kr/galleryDownload.es?bid=0007&list_no=11219&seq=1",
+            "year": null
+          }
+        ],
+        "missing": "한국 정부가 HBM·메모리 공급 우위를 지렛대로 삼아 해외 정부로부터 관세·수출허가·수출통제의 구체적 양보를 실제로 얻었다는 1차 자료는 찾지 못했다. TSMC와의 사례도 공급계약이 아니라 공동개발 양해각서다.",
+        "leads": "",
+        "dropped": [
+          {
+            "text": "중국(홍콩 포함)은 지난 10년간 한국 반도체 수출의 약 60%를 흡수했고, 삼성전자와 SK하이닉스의 중국 본토 메모리 생산능력 비중은 각사 세계 생산의 약 30~40%로 추정됐다.",
+            "quote": "China (including Hong Kong) has consistently absorbed around 60 percent of Korea’s semiconductor exports over the past decade, reflecting its role as both a final market and an assembly hub within regional value chains (Figure A1.4). At the same time, a substantial share of Korean memory manufacturing capacity is located in mainland China, including major DRAM and NAND facilities operated by Samsung Electronics and SK Hynix, which together account for an estimated 30–40 percent of their respective global output.",
+            "url": "https://www.amro-asia.org/wp-content/uploads/2026/03/Korea-ACV-2025-SI-1.pdf",
+            "year": 2026,
+            "side": "against",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 0,
+        "title": "한국 반도체 역량의 AI 협상력 검증",
+        "kind": "주장 검증",
+        "claim": "한국의 반도체 산업 역량은 AI 시대에 한국이 해외 기업과 국가를 상대로 의미 있는 협상력을 갖게 한다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 반도체 산업 역량은 AI 시대에 한국이 해외 기업과 국가를 상대로 의미 있는 협상력을 갖게 한다.\n[지시] AI용 메모리(HBM 포함), 메모리, 파운드리·장비 공급망에서 한국 기업의 시장 지위와 대체 가능성, 실제 공급계약·수출통제·정책 협상에서 나타난 영향력을 조사해 판정하라. 반도체 역량이 곧바로 AI 플랫폼 지배력이나 국가 전략 자율성으로 이어지지 않는다는 반대 근거도 함께 찾는다.\n[다루지 않을 범위] 한국의 클라우드·기초모델 해외 의존도 및 개인·기업의 대응 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 AI 상위 계층의 해외 의존 검증\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 5번: AI 기업이 최고 성능 모델을 누구에게 줄지 고르면서 'AI 계급화'가 시작됐다. 한국은 반도체라는 협상 카드와 현금이 있어 따라갈 수 있다",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 20314,
+        "start": 1798611569.099621,
+        "end": 1798611591.253577,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "클라우드·대규모 컴퓨팅에서는 해외 CSP 의존이 매우 크다. 공정위 보고서의 2021년 IaaS·PaaS 점유율에서 AWS·MS·구글 합계는 80.6%였고, 2023년 이용 비중 조사에서도 해외 CSP 이용 비중이 높았다. 그러나 국내에도 복수의 독자 기반모델과 CSP가 존재하며, 기초모델·플랫폼·배포까지 한국이 전반적으로 ‘디지털 하청’이라고 단정할 만큼의 최신 이용·매출·부가가치 자료는 확인되지 않았다.",
+        "support": [
+          {
+            "text": "공정위 조사상 2021년 국내 IaaS·PaaS에서 AWS·MS·구글 점유율은 각각 62.1%, 12.0%, 6.5%였다.",
+            "quote": "표 45. 주요 CSP별 점유율 (IaaS·PaaS 기준)\n\n| 아마존웹서비스 | 마이크로소프트 | 구글 | 네이버클라우드 | 소계 |\n| --- | --- | --- | --- | --- |\n| 62.1% | 12.0% | 6.5% | 7.0% | 87.6% |\n\n* 출처: 공정위",
+            "url": "https://repokr.github.io/doc/GenAI2024.pdf",
+            "year": 2024
+          },
+          {
+            "text": "과기정통부의 2023년 조사에서는 AWS·MS·구글의 클라우드 서비스 이용 비중이 각각 60.2%, 24.0%, 19.9%로 집계됐다.",
+            "quote": "표 46. 주요 클라우드 서비스 이용 비중\n\n(클라우드 이용 사업자 171개 회사 대상, 복수 응답)\n\n| 아마존웹서비스 | 마이크로소프트 | 구글 | 네이버클라우드 | KT클라우드 | NHN클라우드 |\n| --- | --- | --- | --- | --- | --- |\n| 60.2% | 24.0% | 19.9% | 20.5% | 8.2% | 7.0% |\n\n* 출처: 과학기술정보통신부",
+            "url": "https://repokr.github.io/doc/GenAI2024.pdf",
+            "year": 2024
+          },
+          {
+            "text": "공정위는 글로벌 CSP가 국내 CSP보다 AI 반도체 인프라 구축과 AI 기능 확장에서 상대적 우위라고 평가했다.",
+            "quote": "현재 국내 AI 시장에서도 글로벌 CSP의 점유율이 높고, 그 경쟁에\n필요한 AI 반도체 등 인프라 구축과 AI 기능 확장 등에서 글로벌 CSP가 국내 CSP보다 상대적 우위79에 있는 점을 고려할 때, 글로벌 CSP 간 경쟁이 활발한 가운데, 국내 CSP도 그 경쟁에 같이 참여하고 있다고 평가할 수 있다.",
+            "url": "https://repokr.github.io/doc/GenAI2024.pdf",
+            "year": 2024
+          },
+          {
+            "text": "국가 R&D 최종보고서는 국내 AI 컴퓨팅 인프라 확보율이 낮고 관련 기술에서 해외 수입 의존이 크다고 기술한다.",
+            "quote": "현재 AI반도체 및 HW/SW 인프라를 포함한 AI컴퓨팅 분야는 미래 수요 대비 국내 인프라 확보율이 매우 낮으며, 선진국 대비 뒤처진 관련 기술력으로 대부분 해외 수입에 의존",
+            "url": "https://scienceon.kisti.re.kr/srch/selectPORSrchReport.do?cn=TRKO202500001876",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "과기정통부는 한국에 하이퍼클로바X, 엑사원 2.0, 가우스 등 다수의 독자 파운데이션 모델이 있다고 밝혔다.",
+            "quote": "우리나라의 경우 하이퍼클로바X(네이버, ’23.8), 엑사원 2.0(LG AI 연구원, ’23.7), 가우스(삼성전자, ’23.11), 코난LLM(코난테크놀로지, ’23.8), 바르코(엔씨소프트, ‘23.7) 등 다수의 독자 파운데이션 모델을 보유하고 있는 상황입니다.",
+            "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148928248",
+            "year": 2024
+          },
+          {
+            "text": "공정위 보고서에는 네이버클라우드·KT클라우드·NHN클라우드가 국내 시장에 참여하고, 이들 국내 CSP의 2023년 클라우드 서비스 매출도 제시돼 있다.",
+            "quote": "표 43. 국내 CSP의 클라우드 서비스 매출액\n\n(단위: 백만 원)\n\n| 구분 | 네이버클라우드 | KT클라우드 | NHN클라우드 |\n| --- | --- | --- | --- |\n| 2022년 | 990,928 | 411,462 | 80,787 |\n| 2023년 | 1,048,758 | 636,318 | 98,791 |\n\n* 출처: 각 사 사업보고서\n** 네이버클라우드 감사보고서상 IT 서비스 매출, KT클라우드 감사보고서상 서비스 제공 수익, NHN클라우드 감사보고서상 클라우드 매출 금액을 기재",
+            "url": "https://repokr.github.io/doc/GenAI2024.pdf",
+            "year": 2024
+          },
+          {
+            "text": "공정위는 국내 CSP가 글로벌 CSP와의 경쟁에 참여하고 있다고 평가했다.",
+            "quote": "현재 국내 AI 시장에서도 글로벌 CSP의 점유율이 높고, 그 경쟁에\n필요한 AI 반도체 등 인프라 구축과 AI 기능 확장 등에서 글로벌 CSP가 국내 CSP보다 상대적 우위79에 있는 점을 고려할 때, 글로벌 CSP 간 경쟁이 활발한 가운데, 국내 CSP도 그 경쟁에 같이 참여하고 있다고 평가할 수 있다.",
+            "url": "https://repokr.github.io/doc/GenAI2024.pdf",
+            "year": 2024
+          }
+        ],
+        "missing": "국내외 기초모델의 실제 사용량·매출·성능 비교, AI용 클라우드만 분리한 최신 점유율, 국내 데이터의 학습·보관·통제 비중, 플랫폼·앱스토어·배포 계층의 해외 의존과 국내 사업의 부가가치를 같은 기준으로 계량한 최신 원자료는 찾지 못했다. 따라서 ‘디지털 하청’이라는 전체 가치사슬 판정은 클라우드 인프라 근거보다 넓다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 1,
+        "title": "한국 AI 상위 계층의 해외 의존 검증",
+        "kind": "주장 검증",
+        "claim": "한국은 AI의 기초모델과 클라우드 인프라에서 해외 기업에 크게 의존하는 디지털 하청 구조에 놓여 있다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국은 반도체를 가진 덕분에 AI 시대에 협상력을 갖는가, 아니면 디지털 하청이 되는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국은 AI의 기초모델과 클라우드 인프라에서 해외 기업에 크게 의존하는 디지털 하청 구조에 놓여 있다.\n[지시] ‘디지털 하청’은 기초모델, 대규모 AI 컴퓨팅·클라우드, 플랫폼·배포 계층의 해외 의존으로 구체화해 검증하라. 한국의 국산 모델·클라우드·데이터·서비스 사업이 어느 정도 자립적 선택지와 부가가치를 갖는지, 그리고 해외 의존이 실제로 큰지에 대한 최신 시장·정책·기술 근거를 찬반 모두 조사해 판정하라.\n[다루지 않을 범위] 반도체 공급망 자체의 협상력, 그리고 한국이 취해야 할 정책 처방은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 반도체 역량의 AI 협상력 검증\n[관련 영상] 없음",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 18,
+        "tokens": 18319,
+        "start": 1798611569.100229,
+        "end": 1798611591.4768589,
+        "problems": [],
+        "loose_numbers": [
+          "2021",
+          "80.6"
+        ]
+      }
+    ],
+    "warnings": [],
+    "revised": [
+      "판정과 다른 문장: 따라서 현재 평가는 반도체 강점과 디지털 인프라 의존이 공존하는 상태라는 것이며, 어느 한쪽으로의 단정은 판단 보류가 타당합니다. [1][2] (판정: [1] 과장, [2] 과장)"
+    ],
+    "first_answer": "둘 중 하나로 단정하기보다, 한국은 AI 메모리 공급망에서는 기업 차원의 실질적 협상 지위를 갖지만 그것이 정부의 독자적 국가 협상력으로 자동 전환된다고 보기는 어렵습니다. [1] 반면 클라우드와 대규모 컴퓨팅의 해외 의존은 크지만, 국내 독자 기반모델과 CSP도 있어 한국 전체를 ‘디지털 하청’ 구조라고 단정하기에도 근거가 부족합니다. [2] 따라서 현재 평가는 반도체 강점과 디지털 인프라 의존이 공존하는 상태라는 것이며, 어느 한쪽으로의 단정은 판단 보류가 타당합니다. [1][2]"
+  },
+  "log": [
+    "① 기획  과제 2개",
+    "     1. 한국 반도체 역량의 AI 협상력 검증",
+    "     2. 한국 AI 상위 계층의 해외 의존 검증",
+    "   ② 워커 1 [과장] 검색 4, 자막 0, 찬성 3, 반대 2, 버린 근거 1, 22초",
+    "   ② 워커 2 [과장] 검색 4, 자막 0, 찬성 4, 반대 3, 버린 근거 0, 22초",
+    "③ 점검  다시 맡김 0개, 새 과제 0개 | 두 기획 질문은 각각 주장 1과 2가 직접 판정했으며, 남은 불확실성은 검색에서 확인되지 않은 자료를 다시 찾게 하는 과제로 만들지 않는다.",
+    "④ 종합  주장 2개, 전략 0개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798611557.7660291,
+      "end": 1798611569.097613
+    },
+    {
+      "name": "review",
+      "start": 1798611591.477571,
+      "end": 1798611600.411375
+    },
+    {
+      "name": "synthesize",
+      "start": 1798611600.41201,
+      "end": 1798611604.1007922
+    }
+  ],
+  "stats": {
+    "tokens": 52546,
+    "seconds": 49.2,
+    "calls": {
+      "search_web": 8,
+      "read_video": 0
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-terra",
+      "used": [
+        "gpt-5.6-terra"
+      ]
+    }
+  }
+}

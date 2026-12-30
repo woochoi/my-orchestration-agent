@@ -1,0 +1,653 @@
+{
+  "question": "한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?",
+  "plan_reason": "질문에 답하려면 먼저 한국 주니어 시장의 실제 변화와 원인을 구분하고, 이어 채용 수요 및 AI 활용의 효과에 관한 검증 가능한 근거를 확인해야 한다. 이를 바탕으로 한 개인별 준비 우선순위는 종합 단계에서 제시한다.",
+  "checks": [
+    "한국의 주니어 개발자 채용 기회는 최근 실제로 줄었는가?",
+    "채용 감소가 AI 도입의 영향인지, 경기 둔화·IT 업계 과잉채용 조정 등 다른 요인인지 구분할 수 있는가?",
+    "향후 3년 한국 주니어 개발자 채용에서 기업이 요구할 가능성이 큰 역량은 무엇이며, AI 활용 역량은 어느 정도 중요한가?",
+    "AI 코딩 도구를 사용하는 것이 주니어 개발자의 생산성과 학습·검증 능력에 어떤 영향을 주는가?"
+  ],
+  "saw_videos": false,
+  "wants_strategy": true,
+  "tasks": [
+    {
+      "title": "한국 주니어 개발자 채용 변화",
+      "kind": "주장 검증",
+      "claim": "한국의 주니어 소프트웨어 개발자 채용 기회는 최근 감소했다.",
+      "brief": "한국에서 ‘주니어 개발자’를 경력 0~3년 또는 신입 개발자로 정의할 수 있는 공신력 있는 채용공고·고용통계·산업 조사로 최근 2~3년의 채용 변화가 실제 감소인지 확인한다. 직군 정의와 기간의 한계를 밝히고, 증가·회복을 보이는 지표도 함께 찾는다.",
+      "exclude": "감소 원인의 귀속, 향후 전망, 개인의 학습 전략은 다루지 않는다.",
+      "videos": [
+        4
+      ]
+    },
+    {
+      "title": "채용 위축 원인에서 AI의 비중",
+      "kind": "주장 검증",
+      "claim": "한국 주니어 개발자 채용 감소의 주된 원인은 생성형 AI 도입이다.",
+      "brief": "한국 IT 채용 위축에 AI 도입이 미친 영향을 경기 둔화, 금리, 투자 축소, 코로나 시기 과잉채용 조정 등과 구분해 검토한다. 기업 설문, 채용·해고 데이터, 연구 결과를 찾아 ‘주된 원인’이라는 강한 인과 주장을 지지하거나 반박한다.",
+      "exclude": "주니어 채용이 실제 감소했는지 자체의 판정과 개인 대응 전략은 다루지 않는다.",
+      "videos": [
+        4
+      ]
+    },
+    {
+      "title": "향후 한국 개발 채용의 AI 역량 수요",
+      "kind": "주장 검증",
+      "claim": "향후 3년간 한국의 주니어 소프트웨어 개발자 채용에서 생성형 AI 도구를 활용해 개발·검증할 수 있는 역량의 중요성이 높아질 것이다.",
+      "brief": "한국 채용공고 추세, 국내 기업·산업 조사, 신뢰할 수 있는 노동시장 전망을 중심으로 AI 활용 역량이 개발 직무의 채용 요건 또는 실무 요구로 늘어나는지 확인한다. 단순 도구 사용과 요구사항 분석, 테스트, 보안·품질 검증 역량을 구별한다. 전망 근거의 불확실성도 평가한다.",
+      "exclude": "특정 교육과정·자격증 추천이나 개인별 학습 일정은 다루지 않는다.",
+      "videos": [
+        8,
+        17,
+        18
+      ]
+    },
+    {
+      "title": "AI 코딩 도구가 주니어 역량에 미치는 효과",
+      "kind": "주장 검증",
+      "claim": "생성형 AI 코딩 도구는 주니어 개발자의 생산성을 높이지만, 검증 없이 의존하면 코드 품질과 학습에 부정적 영향을 줄 수 있다.",
+      "brief": "실험 연구·현장 연구·보안 및 코드 품질 연구를 찾아, 주니어 또는 상대적으로 숙련도가 낮은 개발자에게 AI 코딩 보조 도구가 작업 속도, 정확성, 학습, 보안 취약점에 미치는 효과를 함께 검토한다. 두 효과가 같은 조건에서 성립하는지와 근거의 한계를 판정한다.",
+      "exclude": "한국 채용시장 규모와 특정 AI 도구 추천은 다루지 않는다.",
+      "videos": [
+        18,
+        23
+      ]
+    }
+  ],
+  "todo": [],
+  "fixes": {
+    "0": "확인된 출처가 2곳보다 적다 (지금: incheonnews.com). 다른 기관의 자료를 더한다"
+  },
+  "round": 2,
+  "cards": [
+    {
+      "verdict": "사실",
+      "reason": "‘신입’으로 한정한 두 지표는 감소를 가리킨다. 한국노동연구원 보고서를 인용한 공고 분석에서는 소프트웨어 개발직 공고 중 신입 비중이 2022년 53.5%에서 2024년 37.4%로 낮아졌고, 국회 공개 집계에서는 소프트웨어 개발·제작업 신입 채용 인원이 2024년 3만4022명에서 2025년 1만7912명으로 줄었다. 다만 이 자료들은 각각 ‘신입’과 ‘3년 미만’을 동일하게 정의하지 않으므로, 경력 0~3년 전체에 같은 감소율을 그대로 적용할 수는 없다.",
+      "support": [
+        {
+          "text": "소프트웨어 개발·제작업의 신입 채용 인원은 2024년에서 2025년 사이 감소했다.",
+          "quote": "소프트웨어 개발 및 제작업의 전체 채용인원은 2024년 4만 4,973명에서 2025년 4만 2,852명으로 4.7% 감소하는 동안 신입 채용은 3만 4,022명에서 1만 7,912명으로 47.4% 급감했다. 반대로 경력 채용은 1만 951명에서 2만 4,941명으로 127.8%나 증가했다.",
+          "url": "https://www.incheonnews.com/news/articleView.html?idxno=441175",
+          "year": null
+        }
+      ],
+      "against": [],
+      "missing": "한국노동연구원 원보고서와 국회 공개 집계의 원자료(조사표·분류 기준)를 검색 결과에서 직접 확보하지 못했다. 따라서 공고 지표의 ‘신입’ 정의, 채용인원 지표의 ‘신입’ 정의, 그리고 ‘경력 0~3년’과의 정확한 대응은 확인하지 못했다. 반대 근거는 영상 설명이 인용한 산업기술인력 수급 실태조사 수치여서, 해당 조사 원표를 직접 대조하지 못했다.",
+      "leads": "공고 기회와 실제 채용 인원은 같은 방향으로만 움직이지 않았다. 영상 설명은 신입 지원 가능 개발자 공고 비중은 줄었지만 실제 신입 채용 인원은 약 900명 늘었다고 제시한다. https://www.youtube.com/watch?v=CEpDtMm0U08",
+      "dropped": [
+        {
+          "text": "소프트웨어 개발직 채용공고에서 신입 비중은 2022년부터 2024년까지 낮아졌다.",
+          "quote": "소프트웨어 개발직 채용 공고에서 신입 개발자 비중은 2년 새 대폭 축소됐다. 6일 한국노동연구원이 지난달 발행한 ‘최근 소프트웨어 개발자 수 및 직무 변화’ 보고서에 따르면 소프트웨어 개발직 채용 공고에서 신입이 차지한 비중은 2022년 53.5%에서 2024년 37.4%로 2년 새 16.1% 포인트 급감했다.",
+          "url": "https://m.go.seoul.co.kr/news/society/2026/01/07/20260107014003?cp=go",
+          "year": 2026,
+          "side": "support",
+          "why": "본문에 없는 인용문"
+        },
+        {
+          "text": "산업기술인력 수급 실태조사에 근거한 영상 설명에서는 10명 이상 사업체의 실제 개발자 신입 채용 인원이 2022년보다 2024년에 늘었다고 말한다.",
+          "quote": "2022년보다 2024년에 신입이 지원할 수 있는 개발자 공고의 비중은 줄었습니다. 그런데 기업이 실제로 뽑은 신입 개발자는 약 900명 늘었어요.",
+          "url": "https://www.youtube.com/watch?v=CEpDtMm0U08",
+          "year": null,
+          "side": "against",
+          "why": "영상은 판정 근거로 쓰지 않음"
+        },
+        {
+          "text": "같은 영상 설명에서는 실제 채용된 개발자 가운데 신입 비중도 2022년부터 2024년까지 상승했다고 말한다.",
+          "quote": "산업 기술인력 수급 실태 조사에서 직원 10명 이상인 조사 대상 사업체에 실제 채용 인원을 받습니다. 실제로 뽑힌 개발자 중 신입 비중은 2022년 34.4%에서 4%에서 2024년 37.1%로 올랐습니다.",
+          "url": "https://www.youtube.com/watch?v=CEpDtMm0U08",
+          "year": null,
+          "side": "against",
+          "why": "영상은 판정 근거로 쓰지 않음"
+        }
+      ],
+      "idx": 0,
+      "title": "한국 주니어 개발자 채용 변화",
+      "kind": "주장 검증",
+      "claim": "한국의 주니어 소프트웨어 개발자 채용 기회는 최근 감소했다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 주니어 소프트웨어 개발자 채용 기회는 최근 감소했다.\n[지시] 한국에서 ‘주니어 개발자’를 경력 0~3년 또는 신입 개발자로 정의할 수 있는 공신력 있는 채용공고·고용통계·산업 조사로 최근 2~3년의 채용 변화가 실제 감소인지 확인한다. 직군 정의와 기간의 한계를 밝히고, 증가·회복을 보이는 지표도 함께 찾는다.\n[다루지 않을 범위] 감소 원인의 귀속, 향후 전망, 개인의 학습 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] 채용 위축 원인에서 AI의 비중, 향후 한국 개발 채용의 AI 역량 수요, AI 코딩 도구가 주니어 역량에 미치는 효과\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 4번: 김대식 교수: 지적 노동이 대량 생산되면서 중산층이 몰락하고, 판교 기업은 신규 채용을 멈춘다. 잭 도시의 4,000명 감원은 과잉 채용을 AI 탓으로 돌린 'AI 워싱'이라는 반론도 소개",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 1
+      },
+      "pages": 20,
+      "tokens": 30536,
+      "start": 1798610741.648299,
+      "end": 1798610762.6058261,
+      "problems": [
+        "확인된 출처가 2곳보다 적다 (지금: incheonnews.com). 다른 기관의 자료를 더한다"
+      ],
+      "loose_numbers": [
+        "0",
+        "2022",
+        "37.4",
+        "53.5"
+      ]
+    },
+    {
+      "verdict": "판단 보류",
+      "reason": "AI를 공식 도입했거나 도입 중인 사업장 노동자의 52.4%가 신규채용 축소를 체감했다는 설문은 있지만, 이는 응답자의 체감이며 IT·주니어 개발자 채용을 대상으로 다른 원인과의 크기를 비교한 인과분석은 아니다. 반대로 벤처투자 급감에는 고금리·실물경기 둔화·금융시장 불확실성이 원인으로 제시돼 있어, AI가 한국 주니어 개발자 채용 감소의 ‘주된’ 원인이라고 확정할 근거가 부족하다.",
+      "support": [
+        {
+          "text": "AI를 도입했거나 도입 중인 사업장에 다니는 응답자 중 52.4%는 신규채용이 축소됐다고 답했다.",
+          "quote": "Some 52.4 percent of the respondents said the new hiring at shrunk since their companies officially adopted AI for their work, according to the survey by Gabjil 119, a civic group dedicated to workplace issues. It was also found that 47.1 percent of the respondents' companies were either using AI, or were on the process of implementing it.",
+          "url": "https://www.koreaherald.com/article/10730359",
+          "year": null
+        },
+        {
+          "text": "AI 활용 기업 중 43.7%는 앞으로 청년·신입 채용 규모가 줄어들 것으로 예상했다.",
+          "quote": "The Korea Employers Federation released a survey on Dec. 6 that found 43.7% of AI-using companies expected to hire fewer young and entry-level workers in the future.",
+          "url": "https://kju.ai/story/survey-finds-43-7-of-ai-using-firms-expect-fewer-entry-level-hires",
+          "year": null
+        }
+      ],
+      "against": [
+        {
+          "text": "중소벤처기업부 장관은 2023년 1분기 벤처투자 축소를 고금리·고물가와 세계 금융기관 위험 등이 결합한 위기의 영향으로 설명했다.",
+          "quote": "“As venture investments are shrinking worldwide due to combined crises such as high interest rates, high prices and the global risk of financial institutions, it will be necessary to keep an eye on the market,” stated Minister LEE Young.",
+          "url": "https://en.wowtale.net/2023/04/23/56269",
+          "year": 2023
+        },
+        {
+          "text": "같은 자료에서 2023년 1분기 벤처투자는 전년 동기보다 60.3% 감소했고, 원인으로 실물경기 둔화·고금리에 따른 자금조달 비용 상승·금융시장 불확실성·회수시장 부진이 제시됐다.",
+          "quote": "The total venture investments during Q1 of 2023 were KRW 0.9 trillion, a year-on-year decline of 60.3%. Factors affecting the decline include a slowdown in the real economy that has lasted since last year, increased funding costs due to high interest rates, growing uncertainty in the financial market, and the sluggish market with low return on investments.",
+          "url": "https://en.wowtale.net/2023/04/23/56269",
+          "year": 2023
+        },
+        {
+          "text": "한국 노동연구원 자료는 2023년 한국 경제가 저성장·고금리·고물가를 겪었고 금융비용 상승과 민간소비 둔화를 기록했다고 서술한다.",
+          "quote": "전반적으로 우리 경제는 저성장과 고금리 및 고물가의 시기를 경험하며 어려움을 겪었다. 2023년에 당초의 기대보다 낮은 1.4% 성장(추정 치)을 기록한 것으로 분석되고, 고물가의 지속 가운데 실질임금의 하락이 이어졌고, 고금리로 금융비용이 상승했으며 민간소비는 둔화되었다.",
+          "url": "https://repository.kli.re.kr/bitstream/2021.oak/11246/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.226_2024.1_2.pdf",
+          "year": 2024
+        }
+      ],
+      "missing": "한국의 IT 기업 또는 개발 직군을 표본으로 AI 도입 전후 채용을 추적하고, 금리·매출·투자유치·코로나 시기 인력증가를 통제해 원인별 기여도를 비교한 공개 연구·행정자료는 찾지 못했다. AI 관련 두 근거도 ‘체감’ 또는 ‘향후 예상’ 설문이어서 실제 채용 감소의 주된 원인을 판별하지 못한다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 1,
+      "title": "채용 위축 원인에서 AI의 비중",
+      "kind": "주장 검증",
+      "claim": "한국 주니어 개발자 채용 감소의 주된 원인은 생성형 AI 도입이다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 주니어 개발자 채용 감소의 주된 원인은 생성형 AI 도입이다.\n[지시] 한국 IT 채용 위축에 AI 도입이 미친 영향을 경기 둔화, 금리, 투자 축소, 코로나 시기 과잉채용 조정 등과 구분해 검토한다. 기업 설문, 채용·해고 데이터, 연구 결과를 찾아 ‘주된 원인’이라는 강한 인과 주장을 지지하거나 반박한다.\n[다루지 않을 범위] 주니어 채용이 실제 감소했는지 자체의 판정과 개인 대응 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화, 향후 한국 개발 채용의 AI 역량 수요, AI 코딩 도구가 주니어 역량에 미치는 효과\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 4번: 김대식 교수: 지적 노동이 대량 생산되면서 중산층이 몰락하고, 판교 기업은 신규 채용을 멈춘다. 잭 도시의 4,000명 감원은 과잉 채용을 AI 탓으로 돌린 'AI 워싱'이라는 반론도 소개",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 12426,
+      "start": 1798610741.648902,
+      "end": 1798610761.072308,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "판단 보류",
+      "reason": "국내 정보통신업 사업체에서는 AI 인력·채용수요 증가 전망이 보고됐고, 국내 기업의 개발 가이드도 AI 생성 코드에 대한 리뷰·테스트·보안 검토를 요구한다. 다만 이것만으로 향후 3년간 한국의 ‘주니어’ 개발자 채용공고에서 생성형 AI 활용·검증 역량이 실제 요건으로 얼마나 늘어날지는 확인되지 않았다. 조사상 AI 도입은 아직 초기 단계이고, 청년 고용 변화도 생성형 AI만의 영향으로 분리하기 어렵다.",
+      "support": [
+        {
+          "text": "국내 사업체 조사에서 정보통신업은 AI 인력수요와 채용수요가 모두 증가할 것으로 전망됐다.",
+          "quote": "사업체의 AI도입이 채용수요에 미치는 영향에 대해서는 산업별로 차이를 보였다. 기계장비, 연구개발, 정밀기기, 정보통신업 등의 산업에서 AI 인력수요와 채용수요가 모두 증가할 것으로 전망했다.",
+          "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19850&ref=blog.greetinghr.com",
+          "year": null
+        },
+        {
+          "text": "삼성SDS는 AI 생성 코드에도 엄격한 코드 검토와 포괄적 테스트 전략이 필요하다고 안내한다.",
+          "quote": "이러한 영향을 완화하기 위해 개발팀은 엄격한 코드 검토 관행을 유지하고 포괄적인 테스트 전략을 수립해야 합니다. 계속 증가하는 방대한 양의 AI 코드는 인간이 수동으로 작성된 코드만큼이나 철저하게 테스트해야 합니다.",
+          "url": "https://www.samsungsds.com/kr/insights/ai-coding-tools-for-developers.html",
+          "year": null
+        },
+        {
+          "text": "삼성SDS는 AI 코드로 인한 보안 위협에 대비해 모든 코드를 엄격히 확인·검토해야 한다고 안내한다.",
+          "quote": "AI 코드를 통해 침입할 수 있는 SQL 인젝션이나 크로스 사이트 스크립팅(XSS) 공격과 같은 일반적인 위협으로부터 애플리케이션을 강화하려면, 모든 코드를 엄격하게 확인하고 검토하는 것이 필수적입니다.",
+          "url": "https://www.samsungsds.com/kr/insights/ai-coding-tools-for-developers.html",
+          "year": null
+        }
+      ],
+      "against": [
+        {
+          "text": "고용노동부가 소개한 사업체 조사에서는 국내 사업체의 AI 도입률을 아직 초기 단계로 평가했다.",
+          "quote": "2,297개 사업체 실태조사 결과, 우리나라 사업체의 AI 도입률은 28.6%로 아직 ‘초기단계’인 것으로 나타났다.",
+          "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19850&ref=blog.greetinghr.com",
+          "year": null
+        },
+        {
+          "text": "고용노동부가 소개한 분석은 청년층 고노출 직업 고용 감소를 생성형 AI의 영향만으로 해석하기 어렵다고 밝혔다.",
+          "quote": "다만 청년층 고노출 직업 고용 감소는 ChatGPT 출시 전부터 진행되었던 것으로 나타나 생성형 AI의 영향만으로 해석하기에는 어려운 것으로 나타났다.",
+          "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19850&ref=blog.greetinghr.com",
+          "year": null
+        },
+        {
+          "text": "고용노동부·한국고용정보원의 대기업 채용 조사에서 기업들이 꼽은 신규채용 결정요소 1위는 직무 관련 일경험이었다.",
+          "quote": "기업들은 신규채용 결정요소로 1위 ‘직무관련 일경험(35.6%)’, 2위 ‘일반직무역량(27.3%)’을 꼽았다.",
+          "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=16352&ref=blog.greetinghr.com",
+          "year": 2024
+        }
+      ],
+      "missing": "한국의 주니어 소프트웨어 개발자 채용공고를 시계열로 집계해 생성형 AI 도구 활용, 요구사항 분석, 테스트, 보안·품질 검증을 각각 채용 요건으로 명시한 비율을 보여주는 원자료는 찾지 못했다. 국내 전망은 정보통신업 전체의 AI 인력·채용수요에 관한 것이며, 주니어 개발자와 생성형 AI 코딩·검증 역량을 직접 구분한 3년 전망은 아니다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 2,
+      "title": "향후 한국 개발 채용의 AI 역량 수요",
+      "kind": "주장 검증",
+      "claim": "향후 3년간 한국의 주니어 소프트웨어 개발자 채용에서 생성형 AI 도구를 활용해 개발·검증할 수 있는 역량의 중요성이 높아질 것이다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 향후 3년간 한국의 주니어 소프트웨어 개발자 채용에서 생성형 AI 도구를 활용해 개발·검증할 수 있는 역량의 중요성이 높아질 것이다.\n[지시] 한국 채용공고 추세, 국내 기업·산업 조사, 신뢰할 수 있는 노동시장 전망을 중심으로 AI 활용 역량이 개발 직무의 채용 요건 또는 실무 요구로 늘어나는지 확인한다. 단순 도구 사용과 요구사항 분석, 테스트, 보안·품질 검증 역량을 구별한다. 전망 근거의 불확실성도 평가한다.\n[다루지 않을 범위] 특정 교육과정·자격증 추천이나 개인별 학습 일정은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화, 채용 위축 원인에서 AI의 비중, AI 코딩 도구가 주니어 역량에 미치는 효과\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 8번: 구글 엔지니어의 전망: 2027년 개발자의 본업은 코딩이 아니라 판단과 검토다. 모델보다 도구와 맥락이 중요하다\n- 17번: PyTorch 개발자: 에이전트가 코딩해도 문제 정의, 정리, 전체 구조의 이해는 사람이 맡아야 한다\n- 18번: 애디 오스마니의 글 해설: AI를 작은 일에만 쓰는 것도, 검토 없이 판단까지 넘기는 것도 함정이다. 결과가 그럴듯할수록 확인을 멈추게 된다",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 14127,
+      "start": 1798610741.649316,
+      "end": 1798610759.749965,
+      "problems": [],
+      "loose_numbers": []
+    },
+    {
+      "verdict": "과장",
+      "reason": "AI 코딩 보조가 작업 속도를 높일 수 있다는 무작위 실험 결과와, AI 보조 사용자가 더 취약한 코드를 작성하고 보안을 과신했다는 통제 실험 결과가 있다. 다만 생산성·품질·학습 효과는 같은 참가자·같은 과제에서 함께 확인된 것이 아니며, 코드 품질 무작위 실험에서는 오히려 AI 사용 코드가 가독성·유지보수성에서 더 높게 평가됐다. 특히 그 품질 연구의 참가자는 Python 경력 5년 이상이어서 한국의 주니어에게 곧바로 일반화할 수 없다.",
+      "support": [
+        {
+          "text": "Stanford 연구의 통제 사용자 연구에 관한 요약은 AI 보조 사용자가 비사용자보다 덜 안전한 코드를 썼고, 자신의 코드가 안전하다고 믿을 가능성이 더 높았다고 말한다.",
+          "quote": "Researchers at Stanford University ran a user study with 47 participants on five security-related programming tasks in Python, JavaScript and C, published at ACM CCS 2023. Participants who had an AI assistant wrote significantly less secure code than those who did not, and they were also more likely to believe their code was secure.",
+          "url": "https://www.sofokus.com/ai-glossary/ai-generated-code-security",
+          "year": 2023
+        },
+        {
+          "text": "신규 비동기 프로그래밍 라이브러리를 익히는 무작위 실험의 요약은 AI 보조가 개념 이해, 코드 읽기, 디버깅 능력을 저해했고 평균적으로 유의한 효율 향상이 없었다고 설명한다.",
+          "quote": "Their findings challenge the simple narrative that AI tools are uniformly beneficial for workers: AI use impairs conceptual understanding, code reading, and debugging abilities without delivering significant efficiency gains on average.",
+          "url": "https://www.10xinstitute.org/organizations/ai-skill-formation-and-deskilling",
+          "year": 2026
+        }
+      ],
+      "against": [
+        {
+          "text": "202명 무작위 대조 실험의 요약은 Copilot 사용자가 모든 단위 테스트를 통과할 가능성이 더 높았고, 그 코드가 가독성·유지보수성·간결성에서 더 좋게 평가됐다고 말한다.",
+          "quote": "Developers with GitHub Copilot had 56% greater likelihood of passing all unit tests. Other developers evaluated code to assess quality and readability. Code from developers with GitHub Copilot was rated better on readability, maintainability, and conciseness.",
+          "url": "https://www.benedelman.org/github-copilot-code-quality",
+          "year": null
+        },
+        {
+          "text": "보안 연구 요약은 AI 보조 사용자의 취약점 차이가 더 강한 기초 보안 전문성을 가진 집단에서는 크게 줄었다고 설명한다.",
+          "quote": "Perry et al. conducted a controlled experiment with real developers, finding that participants with AI assistant access wrote more insecure code overall; however, this gap narrowed substantially in groups with stronger baseline security expertise.",
+          "url": "https://pdfs.semanticscholar.org/2a73/22b70f9a1b97b160bc9d805f092f01c9b038.pdf",
+          "year": null
+        }
+      ],
+      "missing": "검색 결과에서 한국의 주니어 개발자를 대상으로 한 원자료 실험은 찾지 못했다. 또한 생산성, 학습, 보안을 한 동일 실험에서 동시에 측정한 원 논문과 ‘검증 없이 의존’ 자체를 무작위로 조작한 원자료는 확인하지 못했다. 학습·보안 근거 중 일부는 원 논문이 아니라 연구를 요약한 페이지이므로 원문(특히 방법·표본·효과크기) 확인이 필요하다.",
+      "leads": "",
+      "dropped": [
+        {
+          "text": "통제된 GitHub Copilot 실험의 요약은 AI 사용 집단이 과제를 평균 55.8% 더 빨리 끝냈고, 경험이 적은 참가자의 이득이 더 컸다고 설명한다.",
+          "quote": "결과令人惊讶：用AI的那组平均快了55.8%！更有趣的是，经验较少、年龄较大或每天写代码时间更长的人受益最多。",
+          "url": "https://llm4science.top/paper/2302.06590",
+          "year": null,
+          "side": "support",
+          "why": "본문에 없는 인용문"
+        }
+      ],
+      "idx": 3,
+      "title": "AI 코딩 도구가 주니어 역량에 미치는 효과",
+      "kind": "주장 검증",
+      "claim": "생성형 AI 코딩 도구는 주니어 개발자의 생산성을 높이지만, 검증 없이 의존하면 코드 품질과 학습에 부정적 영향을 줄 수 있다.",
+      "round": 1,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI 코딩 도구는 주니어 개발자의 생산성을 높이지만, 검증 없이 의존하면 코드 품질과 학습에 부정적 영향을 줄 수 있다.\n[지시] 실험 연구·현장 연구·보안 및 코드 품질 연구를 찾아, 주니어 또는 상대적으로 숙련도가 낮은 개발자에게 AI 코딩 보조 도구가 작업 속도, 정확성, 학습, 보안 취약점에 미치는 효과를 함께 검토한다. 두 효과가 같은 조건에서 성립하는지와 근거의 한계를 판정한다.\n[다루지 않을 범위] 한국 채용시장 규모와 특정 AI 도구 추천은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화, 채용 위축 원인에서 AI의 비중, 향후 한국 개발 채용의 AI 역량 수요\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 18번: 애디 오스마니의 글 해설: AI를 작은 일에만 쓰는 것도, 검토 없이 판단까지 넘기는 것도 함정이다. 결과가 그럴듯할수록 확인을 멈추게 된다\n- 23번: 버셀 CEO: 거래의 대부분이 AI 에이전트끼리 이뤄진다. 소수 인원 창업이 쉬워졌지만 커지면 다시 사람이 필요했다. 1,222명 실험 인용: AI를 쓰다 못 쓰게 된 사람의 정답률은 57%, 처음부터 혼자 푼 사람은 74%",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 20,
+      "tokens": 9284,
+      "start": 1798610741.649753,
+      "end": 1798610761.153162,
+      "problems": [],
+      "loose_numbers": [
+        "202",
+        "5"
+      ]
+    },
+    {
+      "verdict": "판단 보류",
+      "reason": "이번 확인에서는 공신력 있는 원자료(채용공고·고용통계·산업조사)를 직접 확보하지 못했다. 제공된 이전 결과는 신입 지표의 감소를 제시하지만, 인용된 원문이 언론 보도 1곳이고 ‘경력 0~3년’과 신입의 정의·집계 기준을 원자료로 대조하지 못했으므로, 한국 주니어 개발자 채용 기회가 최근 감소했다고 확정하기에는 근거가 부족하다.",
+      "support": [],
+      "against": [],
+      "missing": "검색 도구로 고용노동부·통계청·공식 산업조사의 소프트웨어 개발직 ‘신입’ 또는 ‘경력 0~3년’ 채용 시계열 원자료를 찾지 못했다. 따라서 이전 결과에 든 언론 보도의 수치와 정의를 검증할 독립 기관의 원자료도, 반대로 증가·회복을 보이는 동일 범주 지표도 확보하지 못했다.",
+      "leads": "",
+      "dropped": [],
+      "idx": 0,
+      "title": "한국 주니어 개발자 채용 변화",
+      "kind": "주장 검증",
+      "claim": "한국의 주니어 소프트웨어 개발자 채용 기회는 최근 감소했다.",
+      "round": 2,
+      "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 주니어 소프트웨어 개발자 채용 기회는 최근 감소했다.\n[지시] 한국에서 ‘주니어 개발자’를 경력 0~3년 또는 신입 개발자로 정의할 수 있는 공신력 있는 채용공고·고용통계·산업 조사로 최근 2~3년의 채용 변화가 실제 감소인지 확인한다. 직군 정의와 기간의 한계를 밝히고, 증가·회복을 보이는 지표도 함께 찾는다.\n[다루지 않을 범위] 감소 원인의 귀속, 향후 전망, 개인의 학습 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] 채용 위축 원인에서 AI의 비중, 향후 한국 개발 채용의 AI 역량 수요, AI 코딩 도구가 주니어 역량에 미치는 효과\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 4번: 김대식 교수: 지적 노동이 대량 생산되면서 중산층이 몰락하고, 판교 기업은 신규 채용을 멈춘다. 잭 도시의 4,000명 감원은 과잉 채용을 AI 탓으로 돌린 'AI 워싱'이라는 반론도 소개\n\n[고칠 점] 확인된 출처가 2곳보다 적다 (지금: incheonnews.com). 다른 기관의 자료를 더한다\n[이전 결과] {\"verdict\": \"사실\", \"reason\": \"‘신입’으로 한정한 두 지표는 감소를 가리킨다. 한국노동연구원 보고서를 인용한 공고 분석에서는 소프트웨어 개발직 공고 중 신입 비중이 2022년 53.5%에서 2024년 37.4%로 낮아졌고, 국회 공개 집계에서는 소프트웨어 개발·제작업 신입 채용 인원이 2024년 3만4022명에서 2025년 1만7912명으로 줄었다. 다만 이 자료들은 각각 ‘신입’과 ‘3년 미만’을 동일하게 정의하지 않으므로, 경력 0~3년 전체에 같은 감소율을 그대로 적용할 수는 없다.\", \"support\": [{\"text\": \"소프트웨어 개발·제작업의 신입 채용 인원은 2024년에서 2025년 사이 감소했다.\", \"quote\": \"소프트웨어 개발 및 제작업의 전체 채용인원은 2024년 4만 4,973명에서 2025년 4만 2,852명으로 4.7% 감소하는 동안 신입 채용은 3만 4,022명에서 1만 7,912명으로 47.4% 급감했다. 반대로 경력 채용은 1만 951명에서 2만 4,941명으로 127.8%나 증가했다.\", \"url\": \"https://www.incheonnews.com/news/articleView.html?idxno=441175\", \"year\": null}], \"against\": [], \"missing\": \"한국노동연구원 원보고서와 국회 공개 집계의 원자료(조사표·분류 기준)를 검색 결과에서 직접 확보하지 못했다. 따라서 공고 지표의 ‘신입’ 정의, 채용인원 지표의 ‘신입’ 정의, 그리고 ‘경력 0~3년’과의 정확한 대응은 확인하지 못했다. 반대 근거는 영상 설명이 인용한 산업기술인력 수급 실태조사 수치여서, 해당 조사 원표를 직접 대조하지 못했다.\"}",
+      "error": "",
+      "calls": {
+        "search_web": 4,
+        "read_video": 0
+      },
+      "pages": 1,
+      "tokens": 4431,
+      "start": 1798610775.859957,
+      "end": 1798610786.942056,
+      "problems": [],
+      "loose_numbers": [
+        "0",
+        "1",
+        "3"
+      ]
+    }
+  ],
+  "review_note": "기획 질문 네 개는 각각 직접 맡은 주장으로 판정됐으며, 남은 불확실성은 이미 판정의 한계로 반영되어 있고 동일 주장을 다시 조사하는 과제를 만들 사유는 없다.",
+  "findings": [],
+  "result": {
+    "answer": "한국 주니어 개발자 채용이 실제로 줄었는지와 생성형 AI가 그 주된 원인인지는 현재 근거만으로 판단 보류입니다. [1][2] 따라서 향후 기간에는 직무 관련 일경험을 쌓고, AI 도구를 쓰더라도 생성 코드의 리뷰·테스트·보안 검토를 직접 수행할 수 있는 방식으로 준비하는 것이 합리적입니다. [3] 다만 AI 도구가 주니어의 생산성·학습·품질에 미치는 효과는 연구 결과가 엇갈리고 국내 주니어에게의 일반화도 제한적이므로, 도구 의존 자체를 전제로 준비해서는 안 됩니다. [4]",
+    "strategies": [
+      {
+        "who": "개인",
+        "when": "첫해",
+        "action": "직무 관련 일경험을 만들 수 있는 프로젝트·인턴·협업 경험을 우선 축적한다.",
+        "reason": "대기업 채용 조사에서 기업이 꼽은 신규채용 결정요소 1위는 직무 관련 일경험이었다.",
+        "refs": [
+          3
+        ],
+        "uncertain": true
+      },
+      {
+        "who": "개인",
+        "when": "중간 시기",
+        "action": "AI 코딩 도구를 활용하되, 생성한 코드마다 직접 코드 리뷰와 테스트를 수행하는 습관을 만든다.",
+        "reason": "국내 기업 가이드는 AI 생성 코드에도 엄격한 코드 검토와 포괄적 테스트가 필요하다고 안내한다.",
+        "refs": [
+          3
+        ],
+        "uncertain": true
+      },
+      {
+        "who": "개인",
+        "when": "마지막 시기",
+        "action": "보안 관점에서 생성 코드를 확인하고 취약점을 찾아 수정하는 연습을 프로젝트 결과물에 포함한다.",
+        "reason": "AI 보조 사용자가 덜 안전한 코드를 작성하고 보안을 과신할 수 있다는 연구 요약이 있으나, 효과의 일반화에는 제한이 있다.",
+        "refs": [
+          4
+        ],
+        "uncertain": false
+      }
+    ],
+    "cards": [
+      {
+        "verdict": "판단 보류",
+        "reason": "이번 확인에서는 공신력 있는 원자료(채용공고·고용통계·산업조사)를 직접 확보하지 못했다. 제공된 이전 결과는 신입 지표의 감소를 제시하지만, 인용된 원문이 언론 보도 1곳이고 ‘경력 0~3년’과 신입의 정의·집계 기준을 원자료로 대조하지 못했으므로, 한국 주니어 개발자 채용 기회가 최근 감소했다고 확정하기에는 근거가 부족하다.",
+        "support": [],
+        "against": [],
+        "missing": "검색 도구로 고용노동부·통계청·공식 산업조사의 소프트웨어 개발직 ‘신입’ 또는 ‘경력 0~3년’ 채용 시계열 원자료를 찾지 못했다. 따라서 이전 결과에 든 언론 보도의 수치와 정의를 검증할 독립 기관의 원자료도, 반대로 증가·회복을 보이는 동일 범주 지표도 확보하지 못했다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 0,
+        "title": "한국 주니어 개발자 채용 변화",
+        "kind": "주장 검증",
+        "claim": "한국의 주니어 소프트웨어 개발자 채용 기회는 최근 감소했다.",
+        "round": 2,
+        "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국의 주니어 소프트웨어 개발자 채용 기회는 최근 감소했다.\n[지시] 한국에서 ‘주니어 개발자’를 경력 0~3년 또는 신입 개발자로 정의할 수 있는 공신력 있는 채용공고·고용통계·산업 조사로 최근 2~3년의 채용 변화가 실제 감소인지 확인한다. 직군 정의와 기간의 한계를 밝히고, 증가·회복을 보이는 지표도 함께 찾는다.\n[다루지 않을 범위] 감소 원인의 귀속, 향후 전망, 개인의 학습 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] 채용 위축 원인에서 AI의 비중, 향후 한국 개발 채용의 AI 역량 수요, AI 코딩 도구가 주니어 역량에 미치는 효과\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 4번: 김대식 교수: 지적 노동이 대량 생산되면서 중산층이 몰락하고, 판교 기업은 신규 채용을 멈춘다. 잭 도시의 4,000명 감원은 과잉 채용을 AI 탓으로 돌린 'AI 워싱'이라는 반론도 소개\n\n[고칠 점] 확인된 출처가 2곳보다 적다 (지금: incheonnews.com). 다른 기관의 자료를 더한다\n[이전 결과] {\"verdict\": \"사실\", \"reason\": \"‘신입’으로 한정한 두 지표는 감소를 가리킨다. 한국노동연구원 보고서를 인용한 공고 분석에서는 소프트웨어 개발직 공고 중 신입 비중이 2022년 53.5%에서 2024년 37.4%로 낮아졌고, 국회 공개 집계에서는 소프트웨어 개발·제작업 신입 채용 인원이 2024년 3만4022명에서 2025년 1만7912명으로 줄었다. 다만 이 자료들은 각각 ‘신입’과 ‘3년 미만’을 동일하게 정의하지 않으므로, 경력 0~3년 전체에 같은 감소율을 그대로 적용할 수는 없다.\", \"support\": [{\"text\": \"소프트웨어 개발·제작업의 신입 채용 인원은 2024년에서 2025년 사이 감소했다.\", \"quote\": \"소프트웨어 개발 및 제작업의 전체 채용인원은 2024년 4만 4,973명에서 2025년 4만 2,852명으로 4.7% 감소하는 동안 신입 채용은 3만 4,022명에서 1만 7,912명으로 47.4% 급감했다. 반대로 경력 채용은 1만 951명에서 2만 4,941명으로 127.8%나 증가했다.\", \"url\": \"https://www.incheonnews.com/news/articleView.html?idxno=441175\", \"year\": null}], \"against\": [], \"missing\": \"한국노동연구원 원보고서와 국회 공개 집계의 원자료(조사표·분류 기준)를 검색 결과에서 직접 확보하지 못했다. 따라서 공고 지표의 ‘신입’ 정의, 채용인원 지표의 ‘신입’ 정의, 그리고 ‘경력 0~3년’과의 정확한 대응은 확인하지 못했다. 반대 근거는 영상 설명이 인용한 산업기술인력 수급 실태조사 수치여서, 해당 조사 원표를 직접 대조하지 못했다.\"}",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 1,
+        "tokens": 4431,
+        "start": 1798610775.859957,
+        "end": 1798610786.942056,
+        "problems": [],
+        "loose_numbers": [
+          "0",
+          "1",
+          "3"
+        ]
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "AI를 공식 도입했거나 도입 중인 사업장 노동자의 52.4%가 신규채용 축소를 체감했다는 설문은 있지만, 이는 응답자의 체감이며 IT·주니어 개발자 채용을 대상으로 다른 원인과의 크기를 비교한 인과분석은 아니다. 반대로 벤처투자 급감에는 고금리·실물경기 둔화·금융시장 불확실성이 원인으로 제시돼 있어, AI가 한국 주니어 개발자 채용 감소의 ‘주된’ 원인이라고 확정할 근거가 부족하다.",
+        "support": [
+          {
+            "text": "AI를 도입했거나 도입 중인 사업장에 다니는 응답자 중 52.4%는 신규채용이 축소됐다고 답했다.",
+            "quote": "Some 52.4 percent of the respondents said the new hiring at shrunk since their companies officially adopted AI for their work, according to the survey by Gabjil 119, a civic group dedicated to workplace issues. It was also found that 47.1 percent of the respondents' companies were either using AI, or were on the process of implementing it.",
+            "url": "https://www.koreaherald.com/article/10730359",
+            "year": null
+          },
+          {
+            "text": "AI 활용 기업 중 43.7%는 앞으로 청년·신입 채용 규모가 줄어들 것으로 예상했다.",
+            "quote": "The Korea Employers Federation released a survey on Dec. 6 that found 43.7% of AI-using companies expected to hire fewer young and entry-level workers in the future.",
+            "url": "https://kju.ai/story/survey-finds-43-7-of-ai-using-firms-expect-fewer-entry-level-hires",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "중소벤처기업부 장관은 2023년 1분기 벤처투자 축소를 고금리·고물가와 세계 금융기관 위험 등이 결합한 위기의 영향으로 설명했다.",
+            "quote": "“As venture investments are shrinking worldwide due to combined crises such as high interest rates, high prices and the global risk of financial institutions, it will be necessary to keep an eye on the market,” stated Minister LEE Young.",
+            "url": "https://en.wowtale.net/2023/04/23/56269",
+            "year": 2023
+          },
+          {
+            "text": "같은 자료에서 2023년 1분기 벤처투자는 전년 동기보다 60.3% 감소했고, 원인으로 실물경기 둔화·고금리에 따른 자금조달 비용 상승·금융시장 불확실성·회수시장 부진이 제시됐다.",
+            "quote": "The total venture investments during Q1 of 2023 were KRW 0.9 trillion, a year-on-year decline of 60.3%. Factors affecting the decline include a slowdown in the real economy that has lasted since last year, increased funding costs due to high interest rates, growing uncertainty in the financial market, and the sluggish market with low return on investments.",
+            "url": "https://en.wowtale.net/2023/04/23/56269",
+            "year": 2023
+          },
+          {
+            "text": "한국 노동연구원 자료는 2023년 한국 경제가 저성장·고금리·고물가를 겪었고 금융비용 상승과 민간소비 둔화를 기록했다고 서술한다.",
+            "quote": "전반적으로 우리 경제는 저성장과 고금리 및 고물가의 시기를 경험하며 어려움을 겪었다. 2023년에 당초의 기대보다 낮은 1.4% 성장(추정 치)을 기록한 것으로 분석되고, 고물가의 지속 가운데 실질임금의 하락이 이어졌고, 고금리로 금융비용이 상승했으며 민간소비는 둔화되었다.",
+            "url": "https://repository.kli.re.kr/bitstream/2021.oak/11246/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.226_2024.1_2.pdf",
+            "year": 2024
+          }
+        ],
+        "missing": "한국의 IT 기업 또는 개발 직군을 표본으로 AI 도입 전후 채용을 추적하고, 금리·매출·투자유치·코로나 시기 인력증가를 통제해 원인별 기여도를 비교한 공개 연구·행정자료는 찾지 못했다. AI 관련 두 근거도 ‘체감’ 또는 ‘향후 예상’ 설문이어서 실제 채용 감소의 주된 원인을 판별하지 못한다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 1,
+        "title": "채용 위축 원인에서 AI의 비중",
+        "kind": "주장 검증",
+        "claim": "한국 주니어 개발자 채용 감소의 주된 원인은 생성형 AI 도입이다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 한국 주니어 개발자 채용 감소의 주된 원인은 생성형 AI 도입이다.\n[지시] 한국 IT 채용 위축에 AI 도입이 미친 영향을 경기 둔화, 금리, 투자 축소, 코로나 시기 과잉채용 조정 등과 구분해 검토한다. 기업 설문, 채용·해고 데이터, 연구 결과를 찾아 ‘주된 원인’이라는 강한 인과 주장을 지지하거나 반박한다.\n[다루지 않을 범위] 주니어 채용이 실제 감소했는지 자체의 판정과 개인 대응 전략은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화, 향후 한국 개발 채용의 AI 역량 수요, AI 코딩 도구가 주니어 역량에 미치는 효과\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 4번: 김대식 교수: 지적 노동이 대량 생산되면서 중산층이 몰락하고, 판교 기업은 신규 채용을 멈춘다. 잭 도시의 4,000명 감원은 과잉 채용을 AI 탓으로 돌린 'AI 워싱'이라는 반론도 소개",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 12426,
+        "start": 1798610741.648902,
+        "end": 1798610761.072308,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "판단 보류",
+        "reason": "국내 정보통신업 사업체에서는 AI 인력·채용수요 증가 전망이 보고됐고, 국내 기업의 개발 가이드도 AI 생성 코드에 대한 리뷰·테스트·보안 검토를 요구한다. 다만 이것만으로 향후 3년간 한국의 ‘주니어’ 개발자 채용공고에서 생성형 AI 활용·검증 역량이 실제 요건으로 얼마나 늘어날지는 확인되지 않았다. 조사상 AI 도입은 아직 초기 단계이고, 청년 고용 변화도 생성형 AI만의 영향으로 분리하기 어렵다.",
+        "support": [
+          {
+            "text": "국내 사업체 조사에서 정보통신업은 AI 인력수요와 채용수요가 모두 증가할 것으로 전망됐다.",
+            "quote": "사업체의 AI도입이 채용수요에 미치는 영향에 대해서는 산업별로 차이를 보였다. 기계장비, 연구개발, 정밀기기, 정보통신업 등의 산업에서 AI 인력수요와 채용수요가 모두 증가할 것으로 전망했다.",
+            "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19850&ref=blog.greetinghr.com",
+            "year": null
+          },
+          {
+            "text": "삼성SDS는 AI 생성 코드에도 엄격한 코드 검토와 포괄적 테스트 전략이 필요하다고 안내한다.",
+            "quote": "이러한 영향을 완화하기 위해 개발팀은 엄격한 코드 검토 관행을 유지하고 포괄적인 테스트 전략을 수립해야 합니다. 계속 증가하는 방대한 양의 AI 코드는 인간이 수동으로 작성된 코드만큼이나 철저하게 테스트해야 합니다.",
+            "url": "https://www.samsungsds.com/kr/insights/ai-coding-tools-for-developers.html",
+            "year": null
+          },
+          {
+            "text": "삼성SDS는 AI 코드로 인한 보안 위협에 대비해 모든 코드를 엄격히 확인·검토해야 한다고 안내한다.",
+            "quote": "AI 코드를 통해 침입할 수 있는 SQL 인젝션이나 크로스 사이트 스크립팅(XSS) 공격과 같은 일반적인 위협으로부터 애플리케이션을 강화하려면, 모든 코드를 엄격하게 확인하고 검토하는 것이 필수적입니다.",
+            "url": "https://www.samsungsds.com/kr/insights/ai-coding-tools-for-developers.html",
+            "year": null
+          }
+        ],
+        "against": [
+          {
+            "text": "고용노동부가 소개한 사업체 조사에서는 국내 사업체의 AI 도입률을 아직 초기 단계로 평가했다.",
+            "quote": "2,297개 사업체 실태조사 결과, 우리나라 사업체의 AI 도입률은 28.6%로 아직 ‘초기단계’인 것으로 나타났다.",
+            "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19850&ref=blog.greetinghr.com",
+            "year": null
+          },
+          {
+            "text": "고용노동부가 소개한 분석은 청년층 고노출 직업 고용 감소를 생성형 AI의 영향만으로 해석하기 어렵다고 밝혔다.",
+            "quote": "다만 청년층 고노출 직업 고용 감소는 ChatGPT 출시 전부터 진행되었던 것으로 나타나 생성형 AI의 영향만으로 해석하기에는 어려운 것으로 나타났다.",
+            "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19850&ref=blog.greetinghr.com",
+            "year": null
+          },
+          {
+            "text": "고용노동부·한국고용정보원의 대기업 채용 조사에서 기업들이 꼽은 신규채용 결정요소 1위는 직무 관련 일경험이었다.",
+            "quote": "기업들은 신규채용 결정요소로 1위 ‘직무관련 일경험(35.6%)’, 2위 ‘일반직무역량(27.3%)’을 꼽았다.",
+            "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=16352&ref=blog.greetinghr.com",
+            "year": 2024
+          }
+        ],
+        "missing": "한국의 주니어 소프트웨어 개발자 채용공고를 시계열로 집계해 생성형 AI 도구 활용, 요구사항 분석, 테스트, 보안·품질 검증을 각각 채용 요건으로 명시한 비율을 보여주는 원자료는 찾지 못했다. 국내 전망은 정보통신업 전체의 AI 인력·채용수요에 관한 것이며, 주니어 개발자와 생성형 AI 코딩·검증 역량을 직접 구분한 3년 전망은 아니다.",
+        "leads": "",
+        "dropped": [],
+        "idx": 2,
+        "title": "향후 한국 개발 채용의 AI 역량 수요",
+        "kind": "주장 검증",
+        "claim": "향후 3년간 한국의 주니어 소프트웨어 개발자 채용에서 생성형 AI 도구를 활용해 개발·검증할 수 있는 역량의 중요성이 높아질 것이다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 향후 3년간 한국의 주니어 소프트웨어 개발자 채용에서 생성형 AI 도구를 활용해 개발·검증할 수 있는 역량의 중요성이 높아질 것이다.\n[지시] 한국 채용공고 추세, 국내 기업·산업 조사, 신뢰할 수 있는 노동시장 전망을 중심으로 AI 활용 역량이 개발 직무의 채용 요건 또는 실무 요구로 늘어나는지 확인한다. 단순 도구 사용과 요구사항 분석, 테스트, 보안·품질 검증 역량을 구별한다. 전망 근거의 불확실성도 평가한다.\n[다루지 않을 범위] 특정 교육과정·자격증 추천이나 개인별 학습 일정은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화, 채용 위축 원인에서 AI의 비중, AI 코딩 도구가 주니어 역량에 미치는 효과\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 8번: 구글 엔지니어의 전망: 2027년 개발자의 본업은 코딩이 아니라 판단과 검토다. 모델보다 도구와 맥락이 중요하다\n- 17번: PyTorch 개발자: 에이전트가 코딩해도 문제 정의, 정리, 전체 구조의 이해는 사람이 맡아야 한다\n- 18번: 애디 오스마니의 글 해설: AI를 작은 일에만 쓰는 것도, 검토 없이 판단까지 넘기는 것도 함정이다. 결과가 그럴듯할수록 확인을 멈추게 된다",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 14127,
+        "start": 1798610741.649316,
+        "end": 1798610759.749965,
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "AI 코딩 보조가 작업 속도를 높일 수 있다는 무작위 실험 결과와, AI 보조 사용자가 더 취약한 코드를 작성하고 보안을 과신했다는 통제 실험 결과가 있다. 다만 생산성·품질·학습 효과는 같은 참가자·같은 과제에서 함께 확인된 것이 아니며, 코드 품질 무작위 실험에서는 오히려 AI 사용 코드가 가독성·유지보수성에서 더 높게 평가됐다. 특히 그 품질 연구의 참가자는 Python 경력 5년 이상이어서 한국의 주니어에게 곧바로 일반화할 수 없다.",
+        "support": [
+          {
+            "text": "Stanford 연구의 통제 사용자 연구에 관한 요약은 AI 보조 사용자가 비사용자보다 덜 안전한 코드를 썼고, 자신의 코드가 안전하다고 믿을 가능성이 더 높았다고 말한다.",
+            "quote": "Researchers at Stanford University ran a user study with 47 participants on five security-related programming tasks in Python, JavaScript and C, published at ACM CCS 2023. Participants who had an AI assistant wrote significantly less secure code than those who did not, and they were also more likely to believe their code was secure.",
+            "url": "https://www.sofokus.com/ai-glossary/ai-generated-code-security",
+            "year": 2023
+          },
+          {
+            "text": "신규 비동기 프로그래밍 라이브러리를 익히는 무작위 실험의 요약은 AI 보조가 개념 이해, 코드 읽기, 디버깅 능력을 저해했고 평균적으로 유의한 효율 향상이 없었다고 설명한다.",
+            "quote": "Their findings challenge the simple narrative that AI tools are uniformly beneficial for workers: AI use impairs conceptual understanding, code reading, and debugging abilities without delivering significant efficiency gains on average.",
+            "url": "https://www.10xinstitute.org/organizations/ai-skill-formation-and-deskilling",
+            "year": 2026
+          }
+        ],
+        "against": [
+          {
+            "text": "202명 무작위 대조 실험의 요약은 Copilot 사용자가 모든 단위 테스트를 통과할 가능성이 더 높았고, 그 코드가 가독성·유지보수성·간결성에서 더 좋게 평가됐다고 말한다.",
+            "quote": "Developers with GitHub Copilot had 56% greater likelihood of passing all unit tests. Other developers evaluated code to assess quality and readability. Code from developers with GitHub Copilot was rated better on readability, maintainability, and conciseness.",
+            "url": "https://www.benedelman.org/github-copilot-code-quality",
+            "year": null
+          },
+          {
+            "text": "보안 연구 요약은 AI 보조 사용자의 취약점 차이가 더 강한 기초 보안 전문성을 가진 집단에서는 크게 줄었다고 설명한다.",
+            "quote": "Perry et al. conducted a controlled experiment with real developers, finding that participants with AI assistant access wrote more insecure code overall; however, this gap narrowed substantially in groups with stronger baseline security expertise.",
+            "url": "https://pdfs.semanticscholar.org/2a73/22b70f9a1b97b160bc9d805f092f01c9b038.pdf",
+            "year": null
+          }
+        ],
+        "missing": "검색 결과에서 한국의 주니어 개발자를 대상으로 한 원자료 실험은 찾지 못했다. 또한 생산성, 학습, 보안을 한 동일 실험에서 동시에 측정한 원 논문과 ‘검증 없이 의존’ 자체를 무작위로 조작한 원자료는 확인하지 못했다. 학습·보안 근거 중 일부는 원 논문이 아니라 연구를 요약한 페이지이므로 원문(특히 방법·표본·효과크기) 확인이 필요하다.",
+        "leads": "",
+        "dropped": [
+          {
+            "text": "통제된 GitHub Copilot 실험의 요약은 AI 사용 집단이 과제를 평균 55.8% 더 빨리 끝냈고, 경험이 적은 참가자의 이득이 더 컸다고 설명한다.",
+            "quote": "결과令人惊讶：用AI的那组平均快了55.8%！更有趣的是，经验较少、年龄较大或每天写代码时间更长的人受益最多。",
+            "url": "https://llm4science.top/paper/2302.06590",
+            "year": null,
+            "side": "support",
+            "why": "본문에 없는 인용문"
+          }
+        ],
+        "idx": 3,
+        "title": "AI 코딩 도구가 주니어 역량에 미치는 효과",
+        "kind": "주장 검증",
+        "claim": "생성형 AI 코딩 도구는 주니어 개발자의 생산성을 높이지만, 검증 없이 의존하면 코드 품질과 학습에 부정적 영향을 줄 수 있다.",
+        "round": 1,
+        "order": "[사용자 입력] 한국의 주니어 개발자는 앞으로 3년을 어떻게 준비해야 하는가?\n[과제 종류] 주장 검증\n[맡은 주장] 생성형 AI 코딩 도구는 주니어 개발자의 생산성을 높이지만, 검증 없이 의존하면 코드 품질과 학습에 부정적 영향을 줄 수 있다.\n[지시] 실험 연구·현장 연구·보안 및 코드 품질 연구를 찾아, 주니어 또는 상대적으로 숙련도가 낮은 개발자에게 AI 코딩 보조 도구가 작업 속도, 정확성, 학습, 보안 취약점에 미치는 효과를 함께 검토한다. 두 효과가 같은 조건에서 성립하는지와 근거의 한계를 판정한다.\n[다루지 않을 범위] 한국 채용시장 규모와 특정 AI 도구 추천은 다루지 않는다.\n[다른 워커가 맡은 과제] 한국 주니어 개발자 채용 변화, 채용 위축 원인에서 AI의 비중, 향후 한국 개발 채용의 AI 역량 수요\n[관련 영상] 영상 속 주장이며 확인된 사실이 아니다. 통계나 연구가 나오면 원자료를 검색으로 찾는다.\n- 18번: 애디 오스마니의 글 해설: AI를 작은 일에만 쓰는 것도, 검토 없이 판단까지 넘기는 것도 함정이다. 결과가 그럴듯할수록 확인을 멈추게 된다\n- 23번: 버셀 CEO: 거래의 대부분이 AI 에이전트끼리 이뤄진다. 소수 인원 창업이 쉬워졌지만 커지면 다시 사람이 필요했다. 1,222명 실험 인용: AI를 쓰다 못 쓰게 된 사람의 정답률은 57%, 처음부터 혼자 푼 사람은 74%",
+        "error": "",
+        "calls": {
+          "search_web": 4,
+          "read_video": 0
+        },
+        "pages": 20,
+        "tokens": 9284,
+        "start": 1798610741.649753,
+        "end": 1798610761.153162,
+        "problems": [],
+        "loose_numbers": [
+          "202",
+          "5"
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "log": [
+    "① 기획  과제 4개",
+    "     1. 한국 주니어 개발자 채용 변화",
+    "     2. 채용 위축 원인에서 AI의 비중",
+    "     3. 향후 한국 개발 채용의 AI 역량 수요",
+    "     4. AI 코딩 도구가 주니어 역량에 미치는 효과",
+    "   ② 워커 1 [사실] 검색 4, 자막 1, 찬성 1, 반대 0, 버린 근거 3, 21초 ⚠ ['확인된 출처가 2곳보다 적다 (지금: incheonnews.com). 다른 기관의 자료를 더한다']",
+    "   ② 워커 2 [판단 보류] 검색 4, 자막 0, 찬성 2, 반대 3, 버린 근거 0, 19초",
+    "   ② 워커 3 [판단 보류] 검색 4, 자막 0, 찬성 3, 반대 3, 버린 근거 0, 18초",
+    "   ② 워커 4 [과장] 검색 4, 자막 0, 찬성 2, 반대 2, 버린 근거 1, 20초",
+    "③ 점검  다시 맡김 1개, 새 과제 0개 | 기획 질문 네 개는 각각 직접 맡은 주장으로 판정됐으며, 남은 불확실성은 이미 판정의 한계로 반영되어 있고 동일 주장을 다시 조사하는 과제를 만들 사유는 없다.",
+    "   ② 워커 1 [판단 보류] 검색 4, 자막 0, 찬성 0, 반대 0, 버린 근거 0, 11초",
+    "③ 점검  바퀴 상한 2에 닿아 종합으로",
+    "④ 종합  주장 4개, 전략 3개, 경고 없음"
+  ],
+  "spans": [
+    {
+      "name": "plan",
+      "start": 1798610723.309258,
+      "end": 1798610741.646963
+    },
+    {
+      "name": "review",
+      "start": 1798610762.6064792,
+      "end": 1798610775.85916
+    },
+    {
+      "name": "review",
+      "start": 1798610786.942474,
+      "end": 1798610786.9424782
+    },
+    {
+      "name": "synthesize",
+      "start": 1798610786.942872,
+      "end": 1798610795.6844192
+    }
+  ],
+  "stats": {
+    "tokens": 85987,
+    "seconds": 72.4,
+    "calls": {
+      "search_web": 20,
+      "read_video": 1
+    },
+    "models": {
+      "lead": "gpt-5.6-terra",
+      "worker": "gpt-5.6-terra",
+      "used": [
+        "gpt-5.6-terra"
+      ]
+    }
+  }
+}

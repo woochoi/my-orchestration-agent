@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langchain-anthropic
+exa-py
+langgraph
+python-dotenv
+streamlit
+altair

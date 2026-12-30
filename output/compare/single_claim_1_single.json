@@ -1,0 +1,103 @@
+{
+  "question": "\"모든 일자리가 사라진다\"는 말은 누가 했고, 근거가 있는가?",
+  "result": {
+    "answer": "이 말은 전 구글 X 최고사업책임자 모 가댓(Mo Gawdat)이 했습니다. 그는 실제로 “All of the jobs are going away”라고 말했습니다.[1] 다만 AI가 일부 직무·일자리를 크게 바꿀 가능성에는 근거가 있어도, ILO는 대체보다 직무 변형이 더 흔할 것으로 보고 WEF는 2030년 순일자리 증가를 전망합니다. 그래서 ‘모든 일자리’가 사라진다는 단정은 과장입니다.[2]",
+    "strategies": [],
+    "cards": [
+      {
+        "verdict": "사실",
+        "reason": "영상 자막은 이 발언을 전 구글 X 최고사업책임자(CBO) 모 가댓(Mo Gawdat)의 말로 소개하고, 가댓 본인의 발화로 “All of the jobs are going away”를 담고 있다. 이는 발언자와 발언 내용의 확인일 뿐, 전망 자체의 타당성을 뜻하지는 않는다.",
+        "support": [
+          {
+            "text": "영상 자막은 해당 발언을 모 가댓의 말로 소개한다.",
+            "quote": "That is what Mo Gawdat, the former Chief Business Officer at Google X, says.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null
+          },
+          {
+            "text": "가댓은 모든 일자리가 사라질 것이라고 직접 말했다.",
+            "quote": "I'm saying not gonna happen. Okay? All of the jobs are going away.",
+            "url": "https://www.youtube.com/watch?v=fbXMAM73wHE",
+            "year": null
+          }
+        ],
+        "against": [],
+        "missing": "",
+        "leads": "",
+        "title": "발언자 확인",
+        "kind": "발언 확인",
+        "claim": "전 구글 X 최고사업책임자 모 가댓은 ‘모든 일자리가 사라질 것’이라고 말했다.",
+        "dropped": [],
+        "idx": 0,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": []
+      },
+      {
+        "verdict": "과장",
+        "reason": "AI가 일부 직무와 일자리를 대체하거나 큰 변화를 일으킬 근거는 있다. 그러나 ILO는 대부분의 일자리가 인간의 관여 때문에 대체보다 변형될 가능성이 크다고 보며, WEF의 2030년 전망도 순일자리 증가를 제시한다. 따라서 ‘모든 일자리’가 사라진다는 단정은 현재 근거의 범위를 넘는다.",
+        "support": [
+          {
+            "text": "KDI는 기술적으로는 2030년 현재 형태 일자리 약 90%에서 직무의 90% 이상 자동화가 가능할 수 있다고 추정했다.",
+            "quote": "이르면 2030년에는 현재 형태의 일자리의 약 90%에서 직무의 90% 이상을 자동화할 수 있을 것으로 추정된다.",
+            "url": "https://www.kdi.re.kr/research/reportView?pub_no=18370",
+            "year": 2023
+          },
+          {
+            "text": "한국고용정보원 조사에서 전문가들은 사무·판매·장치기계조립·단순노무 직군의 대체 가능성을 높게 응답했다.",
+            "quote": "사무종사자, 판매종사자, 장치기계조립, 단순노무 직군에서 대체 가능성이 높을 것(61~80%)으로 응답했다.",
+            "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=17235",
+            "year": 2024
+          }
+        ],
+        "against": [
+          {
+            "text": "ILO 연구는 전 세계 고용의 4분의 1이 생성형 AI에 어느 정도 노출되지만, 인간의 입력이 계속 필요해 대체보다 직무 변형이 더 흔할 것으로 본다.",
+            "quote": "One in four workers across the world are in an occupation with some degree of GenAI exposure, but because of the continued need for human input, most jobs will be transformed rather than made redundant.",
+            "url": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update?utm=",
+            "year": 2025
+          },
+          {
+            "text": "WEF의 고용주 설문 기반 전망은 2030년까지 1억7천만 개 일자리 창출과 9천2백만 개 일자리 소멸, 순 7천8백만 개 증가를 제시한다.",
+            "quote": "This is expected to entail the creation of new jobs equivalent to 14% of today’s total employment, amounting to 170 million jobs. However, this growth is expected to be offset by the displacement of the equivalent of 8% (or 92 million) of current jobs, resulting in net growth of 7% of total employment, or 78 million jobs.",
+            "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025",
+            "year": 2025
+          }
+        ],
+        "missing": "장기 미래의 실제 고용 결과는 아직 관측할 수 없다. KDI·WEF 자료는 각각 기술적 자동화 가능성과 고용주 전망에 기반하므로, 실제 일자리 소멸을 확정하는 증거는 아니다.",
+        "leads": "",
+        "title": "‘모든 일자리 소멸’ 전망",
+        "kind": "주장 검증",
+        "claim": "AI 때문에 모든 일자리가 사라질 것이다.",
+        "dropped": [],
+        "idx": 1,
+        "round": 1,
+        "error": "",
+        "problems": [],
+        "loose_numbers": [
+          "1",
+          "2",
+          "4",
+          "9"
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "stats": {
+    "tokens": 44810,
+    "seconds": 32.8,
+    "calls": {
+      "search_web": 4,
+      "read_video": 1
+    },
+    "budget": {
+      "search_web": 8,
+      "read_video": 2
+    },
+    "models": {
+      "single": "gpt-5.6-terra"
+    }
+  }
+}
