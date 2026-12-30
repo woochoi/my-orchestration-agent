@@ -217,24 +217,156 @@ def follow(question: str, office) -> dict:
     return out
 
 
+SIDES = {"team": "팀", "single": "단일"}
+OFFICIAL = "기관 자료(%)"
+# 화면에 그릴 지표: 이름, 단위, 읽는 법
+SCORES = [("찬반 모두 있는 주장(%)", "%", "높을수록 좋음 · 한쪽 근거만 모으지 않았는지"),
+          ("원문에 있는 인용문(%)", "%", "높을수록 좋음 · 근거를 지어내지 않았는지"),
+          ("출처 도메인 수", "곳", "많을수록 넓게 찾음"),
+          (OFFICIAL, "%", "높을수록 좋음 · 정부, 연구 기관, 논문 등"),
+          ("토큰", "", "적을수록 좋음 · 비용"),
+          ("시간(초)", "초", "짧을수록 좋음")]
+
+
+def mean(values) -> float | None:
+    v = [x for x in values if x is not None]
+    return sum(v) / len(v) if v else None
+
+
+def num(v, key: str, unit: str = "") -> str:
+    if v is None:
+        return "없음"
+    whole = float(v).is_integer() or key.endswith("(%)") or key in ("토큰", "시간(초)")
+    return (f"{int(v + 0.5):,}" if whole else f"{v:.1f}") + unit
+
+
+def gap(a, b, key: str) -> str:
+    """팀이 단일보다 얼마나 많은지"""
+    if a is None or b is None:
+        return ""
+    if key in ("토큰", "시간(초)"):
+        return f"{a / b:.1f}배"
+    d = int(a + 0.5) - int(b + 0.5) if key.endswith("(%)") else a - b
+    return "같음" if not d else f"{d:+d}%p" if key.endswith("(%)") else f"{d:+.1f}"
+
+
+def side_colors() -> list:
+    return ["#338ced", "#e76624"] if st.context.theme.type == "dark" else ["#257de0", "#f47230"]
+
+
+def score_chart(data: list, order: list, key: str):
+    """질문마다 팀과 단일의 평균(막대)과 회차별 값(점)"""
+    dark = st.context.theme.type == "dark"
+    ink, ring = ("#d4d4d4", "#0e1117") if dark else ("#404040", "#ffffff")
+    top = max(d["끝"] for d in data) or 1
+    base = alt.Chart(alt.Data(values=[{k: v for k, v in d.items() if k != "값"} for d in data])).encode(
+        y=alt.Y("질문:N", sort=order, title=None, axis=alt.Axis(labelLimit=110, ticks=False, domain=False)),
+        yOffset=alt.YOffset("방식:N", sort=list(SIDES.values()), scale=alt.Scale(paddingInner=0.12)))
+    x = lambda f: alt.X(f, title=None, axis=None, scale=alt.Scale(domain=[0, top * 1.3], nice=False))
+    tip = ["질문:N", "방식:N", alt.Tooltip("평균 표시:N", title="평균"), alt.Tooltip("회차별:N", title="회차별")]
+    bars = base.mark_bar(cornerRadiusEnd=4).encode(
+        x=x("평균:Q"), tooltip=tip,
+        color=alt.Color("방식:N", legend=None, scale=alt.Scale(
+            domain=list(SIDES.values()), range=side_colors())))
+    each = alt.Data(values=[{**d, "값": v} for d in data for v in d["값"]])
+    dots = base.properties(data=each).mark_circle(size=45, color=ink, stroke=ring, strokeWidth=1.5, opacity=1).encode(x=x("값:Q"), tooltip=tip)
+    text = base.mark_text(align="left", dx=8, color=ink).encode(x=x("끝:Q"), text="평균 표시:N")
+    st.altair_chart((bars + dots + text).properties(height=210), width="stretch", key=f"chart_{key}")
+
+
+def show_side(out: dict, label: str):
+    r = out["result"]
+    st.markdown(f"#### {label}")
+    st.caption(f"{out['stats']['tokens']:,} 토큰 · {out['stats']['seconds']:.0f}초 · 검색 {out['stats']['calls']['search_web']}번")
+    st.markdown("**판정한 주장**")
+    for c in r["cards"]:
+        st.markdown(f"{c['idx'] + 1}. {esc(c['claim'])} :{COLOR[c['verdict']]}-badge[{c['verdict']}]  \n"
+                    f"뒷받침 {len(c['support'])}개 · 반박 {len(c['against'])}개" + (" · ⚠️ 점검에 걸림" if c["problems"] else ""))
+    st.markdown("**답변**")
+    st.markdown(esc(r["answer"].replace("**", "")))
+    if r["strategies"]:
+        st.markdown("**전략**")
+        for s in r["strategies"]:
+            st.markdown(f"- {esc(s['who'])}{' (' + esc(s['when']) + ')' if s['when'] else ''}: {esc(s['action'])}")
+
+
 def show_compare():
     path = g.ROOT / "output" / "compare.json"
     if not path.exists():
         st.info("compare.py 를 실행하면 비교 결과가 여기에 나옵니다.")
         return
     d = json.loads(path.read_text(encoding="utf-8"))
-    st.caption(f"팀과 단일 에이전트 모두 {d['model']}. 단일 에이전트의 검색 예산은 같은 회차의 팀이 실제로 쓴 횟수입니다. 입력마다 평균입니다.")
-    keys = ["찬반 모두 있는 주장(%)", "원문에 있는 인용문(%)", "출처 도메인 수", "토큰", "시간(초)"]
+    read = json.loads((g.ROOT / "data" / "compare_judgments.json").read_text(encoding="utf-8"))["inputs"]
+    question = {i["id"]: i["input"] for i in INPUTS}
+    ids = list(dict.fromkeys(r["input"] for r in d["rows"]))
+    name = {i: read.get(i, {}).get("name", i) for i in ids}
+    runs = {i: [r for r in d["rows"] if r["input"] == i] for i in ids}
+
+    def values(i: str, side: str, key: str) -> list:
+        if key == OFFICIAL:   # 회차별로 나누지 않고 센 값이다
+            a, b = read.get(i, {}).get("official", {}).get(side, (0, 0))
+            return [100 * a / b] if b else []
+        return [r[side][key] for r in runs[i] if r[side][key] is not None]
+
+    def total(side: str, key: str) -> float | None:
+        if key == OFFICIAL:
+            pairs = [read[i]["official"][side] for i in ids if i in read]
+            return 100 * sum(a for a, _ in pairs) / sum(b for _, b in pairs) if pairs else None
+        return mean(v for i in ids for v in values(i, side, key))
+
+    st.subheader("한눈에 보기")
+    st.markdown("넓은 질문에서는 **팀**이 근거를 더 넓게 모으고 찬반을 모두 챙겼습니다. "
+                "좁은 질문에서는 **단일 에이전트**가 더 적은 비용으로 비슷한 답을 냈습니다.")
+    st.table([{"질문": question.get(i, i), "더 나은 쪽": f"**{read[i]['better']}**", "이유": read[i]["why"]} for i in ids if i in read])
+    st.caption("더 나은 쪽은 수치로 계산한 것이 아니라 결과물을 직접 읽고 내린 판단입니다.")
+
+    st.subheader("성능 비교")
+    blue, orange = side_colors()
+    st.html(f"<span style='color:{blue}'>■</span> 팀 &emsp; <span style='color:{orange}'>■</span> 단일 에이전트 &emsp; ● 회차별 값 (막대는 평균)")
+    for start_at in (0, 3):
+        for col, (key, unit, hint) in zip(st.columns(3, gap="large"), SCORES[start_at:start_at + 3]):
+            with col.container(border=True):
+                a, b = total("team", key), total("single", key)
+                st.markdown(f"**{key.partition('(')[0]}**")
+                st.caption(hint)
+                st.markdown(f"전체 &nbsp; 팀 **{num(a, key, unit)}** · 단일 **{num(b, key, unit)}** ({gap(a, b, key)})")
+                data = []
+                for i in ids:
+                    for side, label in SIDES.items():
+                        if v := values(i, side, key):
+                            data.append({"질문": name[i], "방식": label, "평균": mean(v), "값": v, "끝": max(v),
+                                         "평균 표시": num(mean(v), key, unit), "회차별": " / ".join(num(x, key, unit) for x in v)})
+                if data:
+                    score_chart(data, [name[i] for i in ids], key)
+    st.caption("괄호 안은 단일과 견준 팀의 값입니다. 기관 자료는 회차를 나누지 않고 도메인으로 대략 센 값이라 점이 하나입니다.")
+
+    st.subheader("질문별로 자세히 보기")
+    pick = st.segmented_control("질문", ids, default=ids[0], required=True, format_func=name.get, key="compare_input")
+    st.markdown(f"**{esc(question.get(pick, pick))}**")
     rows = []
-    for name in dict.fromkeys(r["input"] for r in d["rows"]):
-        runs = [r for r in d["rows"] if r["input"] == name]
-        for side, label in (("team", "팀"), ("single", "단일")):
-            row = {"입력": name, "방식": label}
-            for k in keys:
-                v = [r[side][k] for r in runs if r[side][k] is not None]
-                row[k] = f"{int(sum(v) / len(v) + 0.5):,}" if v and k != "출처 도메인 수" else f"{sum(v) / len(v):.1f}" if v else "없음"
-            rows.append(row)
+    for key in [*runs[pick][0]["team"], OFFICIAL]:
+        row, avg = {"지표": key}, {}
+        for side, label in SIDES.items():
+            for r in runs[pick]:
+                row[f"{label} {r['run']}회"] = "–" if key == OFFICIAL else num(r[side][key], key)
+            avg[side] = mean(values(pick, side, key))
+            row[f"{label} 평균"] = f"**{num(avg[side], key)}**"
+        rows.append(row | {"팀이 단일보다": gap(avg["team"], avg["single"], key)})
     st.table(rows)
+
+    files = {r["run"]: [g.ROOT / "output" / "compare" / f"{pick}_{r['run']}_{side}.json" for side in SIDES] for r in runs[pick]}
+    if files := {n: p for n, p in files.items() if all(f.exists() for f in p)}:
+        with st.expander("두 방식의 판정과 답변을 나란히 보기"):
+            n = st.radio("회차", list(files), format_func=lambda n: f"{n}회차", horizontal=True, key=f"compare_run_{pick}")
+            for col, label, f in zip(st.columns(2, gap="large"), ("팀", "단일 에이전트"), files[n]):
+                with col:
+                    show_side(json.loads(f.read_text(encoding="utf-8")), label)
+
+    with st.expander("비교 조건과 해석할 때 주의할 점"):
+        st.markdown(f"- 팀과 단일 에이전트 모두 `{d['model']}`을 쓰고, 도구와 규칙, 점검 코드도 같습니다.\n"
+                    "- 단일 에이전트의 검색 예산은 같은 회차의 팀이 실제로 쓴 횟수입니다.\n"
+                    f"- 단일은 검색을 평균 {num(total('single', '검색'), '')}번, 팀은 {num(total('team', '검색'), '')}번 썼습니다. 출처 수 차이의 일부는 여기서 나옵니다.\n"
+                    f"- 질문마다 {len(runs[ids[0]])}번뿐이라 작은 차이는 우연일 수 있습니다.")
 
 
 def start(question: str):
