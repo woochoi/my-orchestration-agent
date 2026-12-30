@@ -16,6 +16,8 @@ python compare.py             # 단일 에이전트와 비교 (저장된 결과�
 python test_graph.py          # API 를 부르지 않는 테스트
 ```
 
+데모 화면에는 워커가 일하는 모습을 보여 주는 픽셀 오피스가 함께 나온다. 끄려면 `AGENT_VISUALIZER=0 streamlit run app.py`로 실행한다.
+
 영상 자막 전문은 저장소에 올리지 않았다. 영상을 확인하는 과제에서 자막을 새로 받으려면 `summarize` CLI가 필요하고, 나머지는 없어도 동작한다.
 
 | 파일 | 하는 일 |
@@ -25,6 +27,9 @@ python test_graph.py          # API 를 부르지 않는 테스트
 | [baseline.py](baseline.py) | 같은 조건의 단일 에이전트 |
 | [compare.py](compare.py) | 지표 계산과 비교 |
 | [app.py](app.py) | 데모 화면 |
+| [office_view.py](office_view.py) | 픽셀 오피스를 데모 화면에 넣고, 저장된 실행을 다시 볼 기록으로 바꿈 |
+| [agent_visualizer.py](agent_visualizer.py), [office.html](office.html) | 실행 기록과 오피스 화면. 아래 스킬에서 복사했다 |
+| [.claude/skills/agent-visualizer/](.claude/skills/agent-visualizer/) | 에이전트 실행을 픽셀 오피스로 보여 주는 Claude Code 스킬. 이미지 출처와 라이선스는 [SOURCE.md](.claude/skills/agent-visualizer/assets/SOURCE.md)에 있다 |
 | [data/inputs.json](data/inputs.json) | 입력 4개와 사람이 나눠 본 분업 |
 | [output/](output/) | 실행 기록, 결과물, 화면 캡처 |
 
@@ -115,6 +120,7 @@ flowchart TD
 
 - `cards`는 이어 붙이는 목록(`operator.add`)이라 다시 맡긴 결과가 처음 결과를 덮어쓰지 않는다. 종합에는 나중 결과를 쓴다.
 - 카드마다 받은 지시, 검색 횟수, 토큰, 시작과 끝 시각을 **코드가** 기록한다.
+- 데모 화면에서는 단계의 시작과 끝, 워커가 도구를 부르는 순간도 코드가 기록해 픽셀 오피스에 보여 준다. 기록하려고 모델을 더 부르지 않으며, `compare.py`에서는 기록하지 않는다.
 - 워커 한 명이 실패해도 나머지 결과로 계속 진행하고, 실패한 과제는 화면에 표시한다.
 - 평소에는 판단을 맡는 코디네이터에 `gpt-5.6-terra`, 일을 많이 하는 워커에 `gpt-5.6-luna`를 쓴다. OpenAI 한도에 걸리면 Claude로 이어서 처리한다.
 
@@ -179,9 +185,9 @@ flowchart TD
 
 아래 1~5번은 `full` 입력을 데모 화면에서 실제로 실행한 한 번의 기록이다. 워커 6명, 검색 24번, 약 11만 토큰, 72초가 걸렸다.
 
-**1) 실행 중.** 코디네이터가 나눈 과제 6개를 워커 6명이 동시에 처리한다.
+**1) 픽셀 오피스.** 코디네이터가 나눈 과제 6개를 워커 6명이 동시에 처리한다. '팀 실행'을 누르면 이 화면이 실시간으로 움직이고, 끝난 뒤에는 '픽셀 오피스로 다시 보기'로 재생한다. 아래는 저장된 실행을 다시 본 화면이다.
 
-![워커 6명이 동시에 일하는 화면](output/screenshots/1_running.jpg)
+![워커 6명이 동시에 일하는 픽셀 오피스](output/screenshots/1_running.jpg)
 
 **2) 결과와 과제 목록.** 왼쪽은 답변과 검증표, 오른쪽은 과제마다 나온 판정이다. "판정과 다른 문장 1개를 찾아 고쳤습니다"도 이 실행에서 나왔다.
 
@@ -206,6 +212,10 @@ flowchart TD
 **7) 단일 에이전트와 비교.**
 
 ![비교 표](output/screenshots/7_compare.jpg)
+
+**8) 점검 뒤 추가한 워커.** 픽셀 오피스를 연동한 뒤 `single_claim`을 실제로 실행한 기록이다. 코디네이터가 점검에서 추가 조사 1건을 배정해 워커 3이 나중에 출발했다. 연동한 뒤의 실행은 검색할 때마다 횟수가 기록된다. 연동 전의 실행인 1번은 합계만 남아 있어 워커가 일을 마칠 때 횟수가 나온다.
+
+![추가 조사를 맡은 워커 3이 일하는 픽셀 오피스](output/screenshots/8_office_extra.jpg)
 
 ### 공들인 부분
 

@@ -1,6 +1,7 @@
 """데모 화면. 실행: streamlit run app.py
 입력을 넣으면 팀이 기획부터 종합까지 일하는 과정과, 워커마다 받은 일과 돌려준 결과를 보여 준다."""
 import json
+import os
 import re
 import time
 
@@ -8,11 +9,13 @@ import altair as alt
 import streamlit as st
 
 import graph as g
+import office_view
 
 COLOR = {"사실": "green", "과장": "orange", "사실 아님": "red", "판단 보류": "gray"}
 ROLE = {"코디네이터": "#64748b", "워커": "#2563eb", "추가한 워커": "#0d9488", "다시 맡은 워커": "#ea580c"}
 STEP = {"plan": "① 기획", "review": "③ 점검", "synthesize": "④ 종합"}
 DEMO = g.ROOT / "output" / "demo"
+OFFICE = os.environ.get("AGENT_VISUALIZER", "1") != "0"   # 0 이면 픽셀 오피스를 끈다
 INPUTS = json.loads((g.ROOT / "data" / "inputs.json").read_text(encoding="utf-8"))["inputs"]
 
 
@@ -175,9 +178,30 @@ def show_workers(out: dict):
 def run_live(question: str) -> dict:
     """팀을 돌리면서 끝난 단계부터 화면에 그린다."""
     st.subheader(esc(question))
+    office = office_view.open_office(g.ROOT / ".agent-runs") if OFFICE else None
+    if office:
+        st.iframe(office.url + "#embed", height=office_view.HEIGHT)
+    try:
+        out = follow(question, office)
+        if office:
+            office.emit("finish", label="보고서 완성", chars=len(out["result"]["answer"]))
+            out["office"] = office_view.read(office.path)   # 저장해 두면 나중에 그대로 다시 볼 수 있다
+    except BaseException:   # 사용자가 화면을 새로 고쳐 중단된 때도 기록한다
+        if office:
+            office.emit("failed", label="실행 중단")
+        raise
+    finally:
+        if office:
+            office.close()
+    DEMO.mkdir(parents=True, exist_ok=True)
+    (DEMO / f"{time.strftime('%m%d_%H%M%S')}.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+    return out
+
+
+def follow(question: str, office) -> dict:
     with st.status("① 코디네이터가 과제를 나누는 중", expanded=True) as status:
         area, out = st.empty(), {}
-        for out in g.stream_team(question):
+        for out in g.stream_team(question, office):
             left = len(out["todo"]) - sum(c["round"] == out["round"] for c in out["cards"])
             if left > 0:
                 now = f"② 워커 {left}명이 {'동시에 ' if left > 1 else ''}일하는 중 ({out['round']}바퀴)"
@@ -189,8 +213,6 @@ def run_live(question: str) -> dict:
             with area.container():
                 show_plan(out)
         status.update(label="끝났습니다", state="complete")
-    DEMO.mkdir(parents=True, exist_ok=True)
-    (DEMO / f"{time.strftime('%m%d_%H%M%S')}.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     return out
 
 
@@ -254,6 +276,8 @@ tab_run, tab_compare = st.tabs(["팀 실행", "단일 에이전트와 비교"])
 with tab_run:
     if out := st.session_state.get("out"):
         st.subheader(esc(out["question"]))
+        if OFFICE and st.toggle("🏢 픽셀 오피스로 다시 보기", key="replay", help="저장된 기록을 재생합니다. API를 다시 부르지 않습니다."):
+            st.iframe(office_view.replay_html(out), height=office_view.HEIGHT)
         result, process = st.columns([1, 1], gap="large")
         with result:
             show_result(out)

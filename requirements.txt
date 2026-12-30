@@ -4,5 +4,5 @@ langchain-anthropic
 exa-py
 langgraph
 python-dotenv
-streamlit
+streamlit>=1.69
 altair
